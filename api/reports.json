@@ -1,6 +1,6 @@
 {
-  "version": 129,
-  "lastUpdated": "2026-11-28T04:44:50.295Z",
+  "version": 130,
+  "lastUpdated": "2026-11-29T22:58:13.364Z",
   "reports": [
     {
       "id": "1",
@@ -6172,6 +6172,45 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "161",
+      "slug": "accidental-payment-app-refund-scam",
+      "title": "Accidental Payment App Refund Scam",
+      "summary": "Scammers send a victim money through Venmo, Cash App, or Zelle, claim it was sent \"by mistake,\" and ask for it back — but the original payment was funded with a stolen card or hacked account and later gets reversed, leaving the victim out the money they \"refunded.\"",
+      "category": "Shopping Scam",
+      "firstReported": "2026-07-09",
+      "relatedScams": [
+        "Online Marketplace Buyer Scam",
+        "Mystery Shopper Check Scam",
+        "Mail Theft Check Washing/Check Cooking Scam"
+      ],
+      "safetyTips": [
+        "Never return an unexpected payment directly to the sender; instead contact the payment app's official support team and let them handle reversing the transaction",
+        "Treat any payment funded with a stolen card or hacked account as reversible later, even if it currently shows as \"completed\" in your balance",
+        "Report suspected accidental-payment scams to the payment app, the FTC at ReportFraud.ftc.gov, and the FBI's IC3"
+      ],
+      "datePublished": "2026-11-29T22:57:43.875Z",
+      "howItWorks": "A scammer transfers money to a stranger's payment app account using a stolen credit card, a compromised bank account, or a hacked payment-app account, then messages the recipient claiming the payment was sent \"by accident\" and pleading or demanding that it be sent back. Feeling obligated to be honest, the victim sends the requested amount back out of their own funds. Days or weeks later, the real account holder discovers the unauthorized charge and reports it as fraud, so the platform reverses the original \"accidental\" payment, pulling those funds back out of the victim's balance or linked bank account. Because the victim's return payment was voluntary, it is not reversible, so the victim ends up having sent real money to the scammer while the original \"payment\" they received evaporates.",
+      "redFlags": [
+        "Unexpected money from a stranger appears in your Venmo, Cash App, or Zelle account with no prior transaction or order",
+        "The sender messages you (often through the app's note field) claiming the payment was accidental and pressuring you to send money back quickly",
+        "If someone pressures you to send money back immediately or ignore official steps, treat it as a red flag"
+      ],
+      "realExamples": [
+        "Venmo's own User Agreement explicitly names and describes the 'Accidental Payment' scam, warning users not to return unexpected payments directly to strangers.",
+        "The U.S. Secret Service's holiday season advisory lists 'accidental payment scams' as one of six scam categories, describing criminals sending money through a payment app, claiming it was transferred by mistake, and asking for it to be returned.",
+        "Security researchers describe cases where a scammer funds a payment with a stolen credit card or compromised account, the victim sends back the requested amount, and the original payment is later reversed once the real account owner reports the fraud, leaving the victim out hundreds or thousands of dollars."
+      ],
+      "source": "Newsweek, \"US Secret Service Issues Cyber Warning for Black Friday,\" https://www.newsweek.com/us-secret-service-issues-cyber-warning-for-black-friday-12772715; Bitdefender, \"Venmo accidental payment scam explained,\" https://www.bitdefender.com/en-us/blog/hotforsecurity/venmo-accidental-payment-scam",
+      "spreadPlatforms": [
+        "Venmo",
+        "Cash App",
+        "Zelle",
+        "Online Marketplaces",
+        "Text Messages"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
