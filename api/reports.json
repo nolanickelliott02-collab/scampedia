@@ -1,6 +1,6 @@
 {
-  "version": 130,
-  "lastUpdated": "2026-11-29T22:58:13.364Z",
+  "version": 131,
+  "lastUpdated": "2026-12-01T07:33:23.286Z",
   "reports": [
     {
       "id": "1",
@@ -6209,6 +6209,48 @@
         "Zelle",
         "Online Marketplaces",
         "Text Messages"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "162",
+      "slug": "psychic-fortune-teller-curse-removal-scam",
+      "title": "Psychic/Fortune Teller \"Curse Removal\" Scam",
+      "summary": "Self-described psychics, mediums, or \"spiritual advisors\" tell paying clients they are cursed or surrounded by dark energy, then demand escalating payments — cash, Zelle, Cash App, jewelry, or luxury items — to perform rituals that supposedly lift the curse.",
+      "category": "Phone Scam",
+      "firstReported": "2022-09-23",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "AI Chatbot Romance Scam",
+        "Advance Fee Loan Scam"
+      ],
+      "safetyTips": [
+        "Treat any claim of a curse, dark energy, or spiritual blockage that requires payment to remove as a scam red flag and end the session",
+        "Never send money via gift cards, Cash App, Zelle, or similar peer-to-peer apps to a psychic or spiritual advisor",
+        "Refuse any request to hand over personal items, photos, or valuables such as jewelry supposedly needed to complete a ritual, especially if told they will be \"returned later\"",
+        "Be wary if a reader threatens reputational damage or personal repercussions for not complying with further requests",
+        "If you've already paid or handed over items, report the business to law enforcement, as seen in cases pursued by local district attorneys"
+      ],
+      "datePublished": "2026-12-01T07:32:49.390Z",
+      "howItWorks": "A victim books a psychic/tarot reading, often advertised as a storefront business or found online. During the session the reader claims to sense a powerful curse, dark aura, or spiritual blockage threatening the victim's love life, health, family, or finances, and says it can only be removed through a costly ritual, candles, or special service. Once the victim pays, the reader typically discovers new \"complications\" requiring further payments, and may request increasingly personal information, photos, or valuable items such as jewelry, supposedly needed to complete the ritual, often telling the victim their belongings will be returned later even though they never are. Payments are pushed toward hard-to-trace methods like cash, Zelle, Cash App, or gift cards rather than traceable business payment systems.",
+      "redFlags": [
+        "A reader claims you are cursed, blocked from love or money, or in danger and that it can only be fixed by paying for a ritual, cleansing, or special service",
+        "Requests for payment via cash, gift cards, Cash App, Zelle, or other hard-to-trace methods instead of a transparent, published price and normal payment method",
+        "Escalating demands for money, personal photos, or valuable items (jewelry, clothing, concert tickets, gift cards) to complete a ritual",
+        "Being told that handing over personal items or money is necessary \"to complete the ritual,\" with promises the items will be returned later",
+        "Threats of reputational damage or personal repercussions if additional items or money are not provided"
+      ],
+      "realExamples": [
+        "Montgomery County, Pennsylvania prosecutors charged two operators of a psychic shop, Jenkintown Psychic Visions, with theft and fortunetelling-related felonies after allegedly convincing one customer she was under a curse threatening her marriage, business, and family, and taking roughly $595,959 from her between September 2022 and August 2023 through demands for money and luxury items including jewelry, cash, clothing, concert tickets, and gift cards.",
+        "A second victim of the same Pennsylvania psychic shop was asked to provide increasingly personal photos and items, including a Chanel purse, and lost about $18,000 after being told there would be reputational damage and personal repercussions if she didn't comply.",
+        "Investigators obtained financial records from Cash App, Zelle, and a credit union confirming the victims' funds had been transferred to the defendants' personal accounts."
+      ],
+      "source": "NBC News, https://www.nbcnews.com/news/us-news/2-arrested-fortune-telling-scheme-duped-victims-60000-officials-say-rcna236829",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "In-Person",
+        "Social Media",
+        "Email"
       ],
       "isAIDiscovered": true
     }
