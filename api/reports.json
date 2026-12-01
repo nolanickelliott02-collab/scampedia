@@ -1,6 +1,6 @@
 {
-  "version": 131,
-  "lastUpdated": "2026-12-01T07:33:23.286Z",
+  "version": 132,
+  "lastUpdated": "2026-12-01T11:55:12.133Z",
   "reports": [
     {
       "id": "1",
@@ -6253,6 +6253,44 @@
         "Email"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "163",
+      "slug": "cyber-enabled-strategic-cargo-theft-scam",
+      "title": "Cyber-Enabled Strategic Cargo Theft Scam",
+      "summary": "Criminal groups hack into freight brokers' and trucking companies' computer systems and load-board accounts, then use the hijacked identities to bid on and steal real, high-value shipments before reselling them. The FBI says this \"strategic\" cargo theft has surged, with 2025 losses in the US and Canada rising sharply over the prior year.",
+      "category": "Delivery Scam",
+      "firstReported": "2024-01-01",
+      "relatedScams": [
+        "Fake Employee Self-Service Website Payroll Diversion Scam"
+      ],
+      "safetyTips": [
+        "Independently verify any carrier broker agreement, service-rating notice, or account-change request using a secondary, previously known verification method rather than relying on contact information provided in the message",
+        "Scrutinize sender email domains closely for extra punctuation, added prefixes/suffixes, or subtle misspellings before clicking any links",
+        "Confirm load pickups, destination changes, and bills of lading directly with known contacts before releasing freight, and watch for unexpected double-brokering",
+        "Report suspected cyber-enabled cargo theft to the FBI's Internet Crime Complaint Center at ic3.gov or your local FBI field office, in addition to filing a police report for the stolen cargo"
+      ],
+      "datePublished": "2026-12-01T11:54:39.352Z",
+      "howItWorks": "The scheme starts when a threat actor compromises a freight broker's load-board account, then sends phishing emails that impersonate trusted businesses, offering a \"carrier broker agreement\" to review or asking the recipient to address poor service ratings. Clicking the embedded link downloads remote monitoring and management (RMM) software that gives the criminals control of the carrier's own computer systems and accounts. Posing as the now-compromised, legitimate carrier, the threat actors bid on and accept real shipments, then double-broker the load to partially unwitting drivers using manipulated bills of lading and altered delivery destinations. The cargo is cross-docked or transloaded to complicit drivers who redirect it from its intended destination and sell it, and in some cases the criminals reconnect with the original broker afterward to demand a ransom for the load's location.",
+      "redFlags": [
+        "Unsolicited email with a link to review or sign a \"carrier broker agreement\" or to respond to a service-rating complaint",
+        "A familiar-looking sender domain that is actually a lookalike with extra punctuation, an added prefix/suffix, or a misspelling",
+        "A carrier or broker's contact or account information changes suddenly and a load's bill of lading or delivery destination is altered mid-transit",
+        "A supposed carrier demands payment or a ransom to reveal the location of a load that has gone missing"
+      ],
+      "realExamples": [
+        "FBI/IC3 reports that in 2025 estimated cargo theft losses in the United States and Canada surged to nearly $725 million, a 60 percent increase from 2024, while confirmed cargo theft incidents increased 18 percent",
+        "The average value per theft rose 36 percent to $273,990, which the FBI attributes to criminals being more selective about targeting higher-value loads",
+        "The FBI describes a multi-step pattern: threat actors compromise broker load-board accounts, send phishing links that install RMM software on carrier systems, then use the hijacked carrier accounts to bid on and double-broker real loads"
+      ],
+      "source": "FBI/IC3 Public Service Announcement, \"Cyber-Enabled Strategic Cargo Theft Surging,\" https://www.ic3.gov/PSA/2026/PSA260430",
+      "spreadPlatforms": [
+        "Email",
+        "Online Load-Board Platforms",
+        "Phishing Links"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
