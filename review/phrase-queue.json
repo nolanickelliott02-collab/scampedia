@@ -449,6 +449,13 @@
       "entryTitle": "Cyber-Enabled Strategic Cargo Theft Scam",
       "proposedAt": "2026-12-01T11:55:12.132Z",
       "status": "pending"
+    },
+    {
+      "phrase": "crypto collateral",
+      "entryId": "164",
+      "entryTitle": "Fake European Venture Capitalist Crypto Collateral Scam",
+      "proposedAt": "2026-12-02T14:18:04.350Z",
+      "status": "pending"
     }
   ]
 }
