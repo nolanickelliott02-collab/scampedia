@@ -1,6 +1,6 @@
 {
-  "version": 132,
-  "lastUpdated": "2026-12-01T11:55:12.133Z",
+  "version": 133,
+  "lastUpdated": "2026-12-02T14:18:04.350Z",
   "reports": [
     {
       "id": "1",
@@ -6291,6 +6291,46 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "164",
+      "slug": "fake-european-venture-capitalist-crypto-collateral-scam",
+      "title": "Fake European Venture Capitalist Crypto Collateral Scam",
+      "summary": "Criminals pose as European venture capitalists offering to fund US tech startups, then after months of fake negotiations demand the founder prove crypto \"collateral\" and drain their wallet.",
+      "category": "Investment Scam",
+      "firstReported": "2026-12-02",
+      "relatedScams": [
+        "Crypto Investment Scam",
+        "Fictitious Crypto Recovery Law Firm Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Remember that legitimate investors prove they have funds to invest in you — founders should never be asked to prove their own crypto holdings as a funding condition",
+        "Never share private keys, send cryptocurrency as \"collateral,\" or connect a wallet to a site provided by an unverified investor",
+        "Independently verify a venture capital firm and individual investor through known industry databases and direct contact before any negotiation proceeds",
+        "Be skeptical of deals that move from email outreach to in-person overseas meetings and crypto demands without standard due diligence",
+        "Report suspected incidents to the FBI's Internet Crime Complaint Center (IC3.gov)"
+      ],
+      "datePublished": "2026-12-02T14:17:27.239Z",
+      "howItWorks": "According to an FBI Internet Crime Complaint Center (IC3) public service announcement, scammers comb publicly available information from investment websites and startup conferences to build lists of founders to target, then send unsolicited emails posing as European venture capitalists offering to invest. Over several months the fraudsters build apparent legitimacy by negotiating terms and exchanging NDAs, letters of intent, or convertible notes, then propose an in-person meeting, often in Amsterdam or Barcelona, to finalize the deal. At that point the \"investors\" tell the founder they must prove they hold cryptocurrency collateral worth at least 10% of the proposed investment, instructing them to hand over private keys, send funds to a wallet controlled by the criminals, or connect their wallet to a malicious site; once this happens, the wallet is emptied and the scammers disappear.",
+      "redFlags": [
+        "Unsolicited investment outreach from supposedly prestigious European venture capital contacts",
+        "A request to prove \"crypto collateral\" worth a percentage of the investment before funding closes",
+        "Pressure to hand over private keys, transfer crypto to a new wallet, or connect your wallet to an unfamiliar site",
+        "Insistence on finalizing the deal at an in-person meeting abroad, commonly cited as Amsterdam or Barcelona",
+        "Investment websites with false partnerships, fake awards, or fabricated biographies for the \"investors\""
+      ],
+      "realExamples": [
+        "An FBI public service announcement, issued on a Monday, warned that criminals impersonating European venture capitalists target US technology startups through fraudulent investment offers requiring founders to demonstrate cryptocurrency holdings worth at least 10% of the proposed financing",
+        "Reported pattern of fraudsters researching targets from public conference attendee lists and company websites, then spending months negotiating with signed paperwork before requesting travel to Amsterdam or Barcelona to finalize deals and demanding crypto proof of funds"
+      ],
+      "source": "BleepingComputer, https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "spreadPlatforms": [
+        "Email",
+        "In-person meetings",
+        "Fake investment websites"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
