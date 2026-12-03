@@ -1,0 +1,57 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "165",
+    "slug": "ev-charging-station-fake-qr-code-scam",
+    "title": "EV Charging Station Fake QR Code Scam",
+    "summary": "Scammers stick fraudulent QR code labels onto public electric vehicle charging stations, tricking drivers into scanning them to \"pay\" and instead stealing their payment card details on a fake website.",
+    "category": "Shopping Scam",
+    "firstReported": "2026-03-17",
+    "relatedScams": [
+      "QR Code Scam"
+    ],
+    "safetyTips": [
+      "Pay through the charging network's official app or by tapping a physical card/RFID reader instead of scanning any QR code at the station",
+      "Before scanning, check whether the QR sticker looks pasted on or tampered with compared to the rest of the unit",
+      "Contact the utility or charging network directly to confirm whether it uses QR codes for payment at all",
+      "If you already scanned a suspicious code and entered payment info, contact your card issuer immediately to dispute charges and request a new card",
+      "Report tampered chargers to the utility's customer service line and to local authorities so other drivers can be warned"
+    ],
+    "datePublished": "2026-12-03T18:42:10.766Z",
+    "howItWorks": "Criminals print a QR code sticker that looks like a legitimate payment prompt and place it directly over or next to the real QR code or payment terminal on a public EV charger. When a driver scans the sticker to pay for a charging session, they are sent to a convincing fake website that mimics the charging network's real payment page and are prompted to enter credit card numbers and other personal information, which is then captured by the scammer. Utilities have found multiple tampered chargers in the same city, suggesting organized placement of these stickers across a charging network rather than a single isolated incident.",
+    "redFlags": [
+      "A QR code sticker appears to be stuck on top of or next to a charger's screen or existing payment panel",
+      "The charging station operator says it never uses QR codes for payment at all",
+      "The linked page asks for full card number, expiration date, and CVV before letting you select a charging plan",
+      "The sticker looks slightly different in print quality, alignment, or color from the rest of the charger's signage",
+      "You're asked to pay by scanning a code instead of tapping a card reader or using the official charging network app"
+    ],
+    "realExamples": [
+      "Entergy warned customers that several of its electric vehicle charging stations across New Orleans had been found with fraudulent QR code stickers added by scammers, and said it does not use QR codes for payment at all.",
+      "Cybersecurity researchers describe this as a 'quishing' attack in which a fake QR sticker is placed over the real one on a public charger, sending drivers to a bogus payment site that mimics the charging operator's real site."
+    ],
+    "source": "WWL-TV / Yahoo News, \"Entergy warns of QR code phishing scam on EV charging stations,\" https://www.yahoo.com/news/articles/entergy-warns-qr-code-phishing-194206791.html",
+    "spreadPlatforms": [
+      "Physical signage/stickers",
+      "Text Messages",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "QR Code Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "QR Code Phishing Scam on EV Chargers"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.75,
+    "reasoning": "This is a specific application of the already-listed 'QR Code Scam' pattern (fraudulent QR stickers placed on payment terminals), here applied to EV chargers rather than parking meters or other surfaces; the underlying mechanism—fake QR code redirecting to phishing payment page—is identical to the existing generic entry."
+  },
+  "queuedAt": "2026-12-03T18:42:19.721Z"
+}
