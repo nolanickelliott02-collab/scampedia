@@ -1,6 +1,6 @@
 {
-  "version": 133,
-  "lastUpdated": "2026-12-02T14:18:04.350Z",
+  "version": 134,
+  "lastUpdated": "2026-12-04T23:37:59.847Z",
   "reports": [
     {
       "id": "1",
@@ -6329,6 +6329,44 @@
         "Email",
         "In-person meetings",
         "Fake investment websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "165",
+      "slug": "fake-dating-app-safety-verification-subscription-scam",
+      "title": "Fake Dating App \"Safety Verification\" Subscription Scam",
+      "summary": "Scammers posing as romantic matches on dating apps urge victims to \"verify\" their identity through a fake safety-check website, which instead harvests personal and credit card data and enrolls victims in costly recurring subscription charges.",
+      "category": "Romance Scam",
+      "firstReported": "2025-11-04",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "Catfishing Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Keep conversations with new matches inside the dating app or site itself rather than moving to a third-party site for 'verification'",
+        "Never submit your credit card number for an identity-verification request — be wary of any site asking for this under the guise of a safety check",
+        "Research any third-party verification or safety site independently before entering personal information",
+        "Report suspicious profiles pushing outside verification links directly to the dating platform and cease contact"
+      ],
+      "datePublished": "2026-12-04T23:37:21.402Z",
+      "howItWorks": "A fraudster approaches a victim on a dating app or social network and builds rapport, then at some point encourages the target to \"move to a safer platform\" or engage with a third-party verification site. Claiming it's needed to complete an identity check for the dating site, the scammer directs the victim to a site that asks them to enter their name, phone number, email address, and credit card data under the guise of becoming \"verified.\" Rather than being free, the registration enrolls the victim in a bogus \"secure dating\" service with recurring monthly charges, and the collected personal and financial data is also exposed to further exploitation. Unlike classic romance scams that focus on emotional manipulation and illicit transfers of money or investment, this scheme centers on harvesting identity data and generating recurring charges rather than the immediate extraction of funds.",
+      "redFlags": [
+        "A match insists you complete 'identity verification' through a link rather than the dating platform's own built-in safety tools",
+        "The 'verification' site asks for a credit card number as part of completing an identity check",
+        "You're encouraged to 'move to a safer platform' or a third-party verification site rather than staying on the dating app",
+        "Unexpected recurring monthly charges appear on your card statement from an unfamiliar 'secure dating' service after using a verification link"
+      ],
+      "realExamples": [
+        "The FBI issued alerts describing fraudsters who build rapport on dating apps, then direct victims to a third-party site offering identity verification, which instead leads to submission of credit card data and enrollment in a bogus 'secure dating' subscription service with recurring monthly charges.",
+        "Global Dating Insights reported in November 2025 that the FBI issued new alerts warning that online dating platforms are increasingly targeted by fraud schemes centered on fake identity-verification services rather than classic romance scams."
+      ],
+      "source": "Global Dating Insights, https://www.globaldatinginsights.com/featured/fake-verification-sites-and-scams-exploit-online-daters/",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Dating Websites",
+        "Encrypted Messaging Apps"
       ],
       "isAIDiscovered": true
     }
