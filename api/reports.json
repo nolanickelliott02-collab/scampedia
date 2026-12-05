@@ -1,6 +1,6 @@
 {
-  "version": 135,
-  "lastUpdated": "2026-12-05T04:19:25.154Z",
+  "version": 136,
+  "lastUpdated": "2026-12-05T22:55:23.936Z",
   "reports": [
     {
       "id": "1",
@@ -6410,6 +6410,45 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "167",
+      "slug": "secret-sister-holiday-gift-exchange-pyramid-scheme",
+      "title": "\"Secret Sister\" Holiday Gift Exchange Pyramid Scheme",
+      "summary": "A viral social media invitation promises participants dozens of gifts in return for sending just one, but it's actually an illegal pyramid scheme that collects personal information and leaves most participants empty-handed.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-12-13",
+      "relatedScams": [
+        "Blessing Loom / Circle Game Chain Letter Scam",
+        "Fake Charity / Disaster Relief Scam"
+      ],
+      "safetyTips": [
+        "Do not provide your name, address, or any personal information to unfamiliar online gift exchange invitations",
+        "Remember that any exchange promising you'll receive more than you give by recruiting others is an illegal pyramid scheme",
+        "Warn friends and family not to participate if you see the invitation circulating on social media, since your information may already be attached to a sender's list",
+        "Report these posts to the platform and to the FTC or BBB Scam Tracker instead of forwarding them"
+      ],
+      "datePublished": "2026-12-05T22:54:50.353Z",
+      "howItWorks": "The scheme starts with a convincing invitation, either by email or social media, to sign up for a program where participants send one gift (often $10 or a bottle of wine/bourbon) to a stranger and are promised up to 36 gifts in return. To join, the sign-up process asks for the participant's name, address, and other personal information, plus contact details for a few friends or family members who are then recruited into the chain. New participants are told to mail gifts to strangers higher up the chain while recruiting others below them to keep the pyramid growing, but once people stop signing up, the gift supply dries up and most participants never receive what they were promised. Variations have included wine or bourbon swaps, \"Secret Santa Dog\" exchanges, and online lists where people submit emails to be matched with a stranger to \"pay it forward.\"",
+      "redFlags": [
+        "An invitation claiming you'll receive many gifts (sometimes up to 36) in exchange for sending just one",
+        "Requests to hand over your name, address, and the personal information of friends or family to join",
+        "Pressure to recruit more people into the exchange to keep the chain going",
+        "The offer spreads via unsolicited social media posts or forwarded emails rather than from people you actually know",
+        "Promises framed as a fun 'Secret Santa' tradition but structured like a recruitment-based chain letter"
+      ],
+      "realExamples": [
+        "BBB warning that a 'Secret Santa' gift exchange among online friends you haven't met is a pyramid scheme and illegal, started by a convincing invitation asking for personal information.",
+        "The 'Secret Sister' posts became popular on Facebook after a viral post promising participants up to 36 gifts in exchange for sending one gift valued at $10.",
+        "BBB's 2025 'naughty list' of holiday scams again flagged social media gift exchanges, including the older 'Secret Sister' version and newer wine or bourbon swap versions, as schemes that encourage people to share personal information and send money or gifts to strangers."
+      ],
+      "source": "Better Business Bureau, https://www.bbb.org/holiday/scams/secret-sister-gift-exchange and Chattanooga Times Free Press, https://www.timesfreepress.com/news/2025/dec/13/bbbs-naughty-list-highlights-the-top-12-holiday/",
+      "spreadPlatforms": [
+        "Social Media",
+        "Email",
+        "Facebook"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
