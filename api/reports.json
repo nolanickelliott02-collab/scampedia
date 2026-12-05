@@ -1,6 +1,6 @@
 {
-  "version": 134,
-  "lastUpdated": "2026-12-04T23:37:59.847Z",
+  "version": 135,
+  "lastUpdated": "2026-12-05T04:19:25.154Z",
   "reports": [
     {
       "id": "1",
@@ -6369,6 +6369,47 @@
         "Encrypted Messaging Apps"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "166",
+      "slug": "trusted-person-cash-pickup-scam",
+      "title": "\"Trusted Person\" Cash Pickup Scam",
+      "summary": "Scammers create a fake emergency or fraud alert, then send an unwitting intermediary — like a rideshare driver or a fake \"government agent\" — to a victim's home to physically pick up cash, rather than asking for a wire transfer or gift cards.",
+      "category": "Phone Scam",
+      "firstReported": "2026-04-20",
+      "relatedScams": [
+        "Grandparent Emergency Scam",
+        "Gold Bar & Bulk Cash Courier Scam"
+      ],
+      "safetyTips": [
+        "Never withdraw cash in response to an unexpected call, text, or pop-up — legitimate businesses and agencies let you pay by credit or debit card",
+        "Hang up and independently verify any emergency claim by calling the family member or agency directly using a number you look up yourself",
+        "Don't click on computer or phone pop-ups claiming fraud alerts; contact your bank or Apple/Google directly through official channels",
+        "Never hand cash to a courier, rideshare driver, or anyone arriving at your home to 'collect a payment,' regardless of any code or ID they present",
+        "Talk to a trusted friend or family member before acting on any urgent payment demand"
+      ],
+      "datePublished": "2026-12-05T04:19:08.756Z",
+      "howItWorks": "The scam starts with either a panicked phone call claiming a family member is in an accident and urgently needs money, or a phone pop-up claiming fraudulent charges (such as on Apple Pay) with a toll-free number to call. Once the victim is on the phone, scammers keep them talking continuously to prevent them from hanging up and verifying the story with anyone else. The victim is instructed to withdraw a large sum of cash and then hand it over in person — not by mailing it or wiring it, but by giving it directly to someone who comes to their home or meets them nearby. In the reported cases, that pickup person was an Uber driver with no knowledge of the scam in one incident, and in another, someone posing as a \"government agent\" who offered a fake \"exclusive code\" as supposed proof of legitimacy to collect the cash at the victim's door.",
+      "redFlags": [
+        "Being told to withdraw a large amount of cash and hand it to a stranger in person",
+        "Being kept on the phone continuously so you can't verify the story with family or officials",
+        "A supposed 'government agent' or courier arriving at your home to collect a cash payment",
+        "An unexpected pop-up claiming fraudulent charges that directs you to call a toll-free number instead of your bank's official number",
+        "Urgency and pressure to resolve a 'fine' or emergency immediately with cash"
+      ],
+      "realExamples": [
+        "A Pennsylvania mother received a call claiming her out-of-state daughter had been in an accident and urgently needed $16,000; the cash was picked up by an Uber driver unknown to the victim while scammers kept her on the phone to prevent verification.",
+        "A Pennsylvania woman received an iPhone pop-up claiming fraudulent Apple Pay charges and directing her to call a toll-free number; she was instructed to withdraw $15,000 in cash, and a person posing as a government agent came to her home to collect it, offering a fake 'exclusive code' as proof of legitimacy.",
+        "The Pennsylvania Office of Attorney General reported that combined losses across the two cases exceeded $30,000."
+      ],
+      "source": "Pennsylvania Office of Attorney General, \"Attorney General Sunday Warns Pennsylvanians of Cash Scams Involving 'Trusted Person' Pickups,\" https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-warns-pennsylvanians-of-cash-scams-involving-trusted-person-pickups/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Text Messages",
+        "Phone Pop-up Notifications"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
