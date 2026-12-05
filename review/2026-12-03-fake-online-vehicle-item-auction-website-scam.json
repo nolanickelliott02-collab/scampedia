@@ -1,0 +1,63 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "165",
+    "slug": "fake-online-vehicle-item-auction-website-scam",
+    "title": "Fake Online Vehicle/Item Auction Website Scam",
+    "summary": "Scammers build slick fake auction websites — sometimes claiming to be government or police seized-property auctions — that let shoppers \"win\" steeply discounted cars, RVs, or equipment, then disappear after collecting a wire payment and personal ID documents.",
+    "category": "Shopping Scam",
+    "firstReported": "2022-01-07",
+    "relatedScams": [
+      "Online Marketplace Buyer Scam",
+      "Fake Online Store Scam",
+      "Fake Heavy Equipment & Vehicle Dealer Website Scam"
+    ],
+    "safetyTips": [
+      "Independently verify the seller's business address and licensing before bidding or paying anything",
+      "Run a reverse image search on listing photos to check if they were copied from a legitimate auction site",
+      "If an auction claims to be run by the government, contact that government agency directly to confirm it's real",
+      "Avoid wiring money to an unfamiliar auction site; use payment methods that offer fraud protection",
+      "Check BBB Scam Tracker and get a complete, signed sales agreement before sending any funds",
+      "Be wary of any site that demands your driver's license or other sensitive ID just to place a bid"
+    ],
+    "datePublished": "2026-12-03T18:39:57.640Z",
+    "howItWorks": "A fraudster sets up a professional-looking auction website, often using copied photos of vehicles, RVs, or equipment pulled from legitimate auction listings, and sometimes falsely claims affiliation with the government or law enforcement seized-property programs. To \"register\" and place a bid, shoppers are asked to send a copy of their driver's license and other personal information. After the shopper is told they won the item at a price far below market value, the site pressures them to wire money quickly, often claiming the deal must be verified or finalized fast or it will go to another bidder. Once the money is sent, the item is never delivered, the \"auction house\" becomes unreachable, and the victim is left out the money plus whatever personal data they handed over.",
+    "redFlags": [
+      "Prices that are far below market value for vehicles, RVs, or equipment",
+      "Being asked to send a copy of your driver's license just to register to bid",
+      "Pressure to wire money quickly to 'lock in' or 'verify' a winning bid",
+      "No verifiable business address or licensing information for the auctioneer",
+      "Claims of government, police, or 'seized property' affiliation that can't be confirmed by contacting the actual agency",
+      "Listing photos that turn up elsewhere online via a reverse image search"
+    ],
+    "realExamples": [
+      "BBB Scam Tracker reported a fraudulent auction website using a fake Rapid City, South Dakota address and copied vehicle photos; two reported victims lost nearly $48,000 combined after being pressured to wire payment before their purchase could be verified.",
+      "A Nashville-based site called AuctionTheBest.com let shoppers bid on vehicles and RVs; an Indiana buyer who bid on an RV found the company's listed office didn't exist and was told by investigators it was a total scam.",
+      "BBB Scam Tracker logged a report describing a fake 'auction house' (Repo Max Auction) that collected personal information to let a victim bid on vehicles, then demanded a wire transfer after declaring them the winning bidder."
+    ],
+    "source": "Better Business Bureau, https://www.bbb.org/article/scams/26574-bbb-scam-alert-dont-place-that-bid-be-sure-its-not-an-auction-scam ; KOLN/1011now, https://www.1011now.com/2026/07/07/scam-auction-website-uses-fake-south-dakota-address-bbb-says/",
+    "spreadPlatforms": [
+      "Websites",
+      "Search Engine Ads",
+      "Social Media"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Heavy Equipment & Vehicle Dealer Website Scam",
+    "novelty": "recurring",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Fake Vehicle Auction Scam",
+      "Infinity Auctions Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.75,
+    "reasoning": "This fake auction website scam (fake vehicle/RV/equipment listings, wire payment pressure, fake seized-property claims, no delivery) closely overlaps with the existing 'Fake Heavy Equipment & Vehicle Dealer Website Scam' and also resembles 'AI-Cloned Fake Vehicle Dealership Scam,' sharing the same core mechanics of fake listings, copied photos, and wire fraud for vehicles/equipment, making it a variant rather than a genuinely new pattern."
+  },
+  "queuedAt": "2026-12-03T18:40:04.849Z"
+}
