@@ -1,6 +1,6 @@
 {
-  "version": 136,
-  "lastUpdated": "2026-12-05T22:55:23.936Z",
+  "version": 137,
+  "lastUpdated": "2026-12-06T03:51:06.601Z",
   "reports": [
     {
       "id": "1",
@@ -6449,6 +6449,47 @@
         "Facebook"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "168",
+      "slug": "abusive-undistributed-long-term-capital-gains-form-2439-tax-scam",
+      "title": "Abusive Undistributed Long-Term Capital Gains (Form 2439) Tax Scam",
+      "summary": "Fraudulent tax promoters are pushing taxpayers to file overstated or completely fabricated IRS Form 2439 claims — a legitimate form meant for shareholders of certain investment funds or real estate trusts — to generate bogus refundable tax credits.",
+      "category": "Government Scam",
+      "firstReported": "2026-03-05",
+      "relatedScams": [
+        "Fake IRS Tax Refund Scam",
+        "Ghost Tax Preparer Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Only file Form 2439 if you actually received one from a legitimate investment fund or real estate investment trust reporting your share of undistributed capital gains",
+        "Verify any organization issuing a Form 2439 is a real, IRS-recognized investment fund or REIT before claiming the credit",
+        "Use a trusted, credentialed tax professional rather than following promoter pitches for exotic credits",
+        "Report suspected abusive tax schemes and suspicious preparers to the IRS at IRS.gov/SubmitATip"
+      ],
+      "datePublished": "2026-12-06T03:50:38.509Z",
+      "howItWorks": "Form 2439, \"Notice to Shareholder of Undistributed Long-Term Capital Gains,\" is a real IRS form that lets shareholders of certain investment funds or real estate trusts claim a refundable credit for taxes already paid on undistributed capital gains. Promoters are now convincing taxpayers to file this form improperly, either overstating the credit amount or fabricating the claim entirely, sometimes attaching it to organizations that are not legitimate investment funds or real estate trusts at all. In some cases scammers falsely tie the fake claims to real, well-known organizations to make them look credible.",
+      "redFlags": [
+        "A tax preparer or promoter suggests filing Form 2439 even though you don't hold shares in an investment fund or real estate trust",
+        "The claim is linked to an organization you cannot verify is a legitimate investment fund or REIT",
+        "A fake claim is tied to the name of a real, well-known organization to appear legitimate",
+        "Overstated or fabricated Form 2439 claims that could lead to refund delays, audits, penalties, or enforcement action"
+      ],
+      "realExamples": [
+        "The IRS reported identifying schemes involving overstated or fabricated Form 2439 claims, including claims tied to organizations that are not legitimate investment funds or real estate trusts",
+        "The IRS said it has also seen fake claims falsely linked to real, well-known organizations",
+        "The scheme was added as item #6 on the IRS's 2026 Dirty Dozen list, replacing a prior entry on fuel tax credit concerns, after the agency saw a rise in fabricated or inflated Form 2439 filings"
+      ],
+      "source": "IRS Newsroom, \"Dirty Dozen tax scams for 2026: IRS reminds taxpayers to watch out for dangerous threats\" (IR-2026-30), https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+      "spreadPlatforms": [
+        "Tax Preparers/Promoters",
+        "Email",
+        "Social Media",
+        "In-Person Tax Filing Services"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
