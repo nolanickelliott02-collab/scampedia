@@ -1,6 +1,6 @@
 {
-  "version": 139,
-  "lastUpdated": "2026-12-06T23:06:16.627Z",
+  "version": 141,
+  "lastUpdated": "2026-12-08T05:33:31.257Z",
   "reports": [
     {
       "id": "1",
@@ -6566,6 +6566,81 @@
       "source": "ConsumerAffairs: https://www.consumeraffairs.com/news/a-new-email-scam-is-targeting-small-business-owners-072026.html",
       "spreadPlatforms": [
         "Email"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "171",
+      "slug": "va-benefits-lookalike-phone-number-scam",
+      "title": "VA Benefits Lookalike Phone Number Scam",
+      "summary": "Scammers register phone numbers that look nearly identical to official VA benefits hotlines, banking on veterans misdialing a single digit and reaching a fraudulent call center instead.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-04",
+      "relatedScams": [
+        "\"Veterans Savings Program\" Postcard Scam",
+        "VA Disability Claims \"Pension Poaching\" Fee Scam"
+      ],
+      "safetyTips": [
+        "Only apply for VA benefits through VA.gov",
+        "Double-check any phone number for VA benefits character by character before dialing, or save the correct number from VA.gov in your contacts",
+        "Be wary if a postcard or offer tells you to contact them directly instead of referring you to the official VA website",
+        "Treat any request to pay money up front to get VA benefits as a red flag"
+      ],
+      "datePublished": "2026-12-08T05:30:54.028Z",
+      "howItWorks": "According to the FTC, scammers are now setting up phone numbers that look almost identical to real VA benefit hotlines, so that veterans who mistype or misdial the real number end up connecting to the scammer instead of the VA. In one documented case investigated by a local news I-Team, the real VA GI Bill hotline is 1-888-442-4551, while the fraudulent look-alike number is 1-888-442-4511. When reporters called the fake number, an AI assistant answered and offered a \"free medical device from the Medical Alert Center\" before asking for personal information. The FTC notes this works because scammers aren't reaching out to the victim first; instead they simply wait for someone to mistype the real hotline and have the fake number primed to answer and extract personal data or pressure the caller into paying upfront for benefits that are actually free. The FTC also warned about postcards advertising a \"veteran savings program\" that name real benefits like CHAMPVA or TRICARE for Life but tell recipients to call a phone number instead of going to the official VA website.",
+      "redFlags": [
+        "A phone number that is almost but not quite identical to the official VA hotline",
+        "An automated or AI assistant answering a government benefits line and immediately offering a free product or device",
+        "Being asked for personal information over a call you didn't intend to make",
+        "Any request to pay an upfront fee to receive or speed up VA benefits",
+        "A postcard or notice that names real benefits like CHAMPVA or TRICARE for Life but directs you to call a phone number instead of visiting the official VA website"
+      ],
+      "realExamples": [
+        "An Indiana television I-Team called a lookalike number (1-888-442-4511) for the VA GI Bill hotline and reached an AI assistant offering a free medical device from a 'Medical Alert Center' before being asked for personal information."
+      ],
+      "source": "WISH-TV, \"Fraudsters using fake hotline to steal VA benefits, FTC warns,\" https://www.wishtv.com/news/i-team/fraudsters-using-fake-hotline-to-steal-va-benefits-ftc-warns/",
+      "spreadPlatforms": [
+        "Phone",
+        "Social Media",
+        "Mail"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "172",
+      "slug": "fake-passport-renewal-website-scam",
+      "title": "Fake Passport Renewal Website Scam",
+      "summary": "Scammers build copycat websites that mimic the official travel.state.gov passport renewal page, charging travelers fake \"processing\" or \"expediting\" fees for a government application that is actually free.",
+      "category": "Government Scam",
+      "firstReported": "2026-10-21",
+      "relatedScams": [
+        "USCIS / Immigration Scam",
+        "Fake USPTO \"Trademark Verification Appointment\" Scam",
+        "Phishing Email Scam"
+      ],
+      "safetyTips": [
+        "Only use travel.state.gov to apply for, renew, or check the status of a U.S. passport",
+        "Remember the passport application form itself is free; the U.S. State Department never charges a fee to download or fill out passport forms",
+        "Double-check the website address before entering any personal or payment information, since copycat sites can closely resemble the real URL",
+        "Give yourself plenty of time before travel and check current processing times on travel.state.gov instead of searching for 'fast' third-party services",
+        "For passport photos, use a professional service like Walgreens or the post office rather than assembling your own application at home"
+      ],
+      "datePublished": "2026-12-08T05:33:05.434Z",
+      "howItWorks": "Travelers rushing to get a passport before an international trip search online and land on a third-party site designed to look like the real U.S. State Department passport portal. According to the BBB, these copycat sites have nothing to do with travel.state.gov, yet they charge visitors a fee just to access or fill out the passport application form, which is actually free to download directly from the government. The sites promise fast turnaround times and then take the traveler's money without ever delivering a passport, often disguising the charge as an \"expediting\" or \"processing\" fee.",
+      "redFlags": [
+        "A website charges a fee just to fill out or download the passport application form",
+        "The URL is not travel.state.gov or another .gov address and may closely resemble it, such as ending in '.com' instead of '.gov'",
+        "The site promises guaranteed fast turnaround for an extra 'expediting' or 'processing' fee",
+        "Urgent pressure to pay quickly because of an upcoming trip"
+      ],
+      "realExamples": [
+        "A consumer wrote to the BBB that they went to a site assuming it was travel.state.gov because it resembled the official site completely, including the URL, not noticing it ended in 'state.com' instead of 'state.gov'; they only realized it was fraudulent after submitting their application and payment, when the confirmation page language revealed the scam."
+      ],
+      "source": "Better Business Bureau / InvestigateTV via WFLX, https://www.wflx.com/2026/10/21/fake-passport-websites-are-charging-travelers-free-services/",
+      "spreadPlatforms": [
+        "Websites",
+        "Search Engine Ads",
+        "Social Media"
       ],
       "isAIDiscovered": true
     }
