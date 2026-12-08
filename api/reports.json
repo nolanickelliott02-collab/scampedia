@@ -1,6 +1,6 @@
 {
-  "version": 141,
-  "lastUpdated": "2026-12-08T05:33:31.257Z",
+  "version": 142,
+  "lastUpdated": "2026-12-08T08:09:59.441Z",
   "reports": [
     {
       "id": "1",
@@ -6643,6 +6643,47 @@
         "Social Media"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "173",
+      "slug": "ssa-pay-to-boost-benefit-increase-fee-scam",
+      "title": "SSA \"Pay-to-Boost\" Benefit Increase Fee Scam",
+      "summary": "Scammers offer to \"boost,\" \"unlock,\" or \"maximize\" a person's Social Security benefit amount in exchange for an upfront fee, even though SSA never increases benefits for payment.",
+      "category": "Government Scam",
+      "firstReported": "2026-09-21",
+      "relatedScams": [
+        "VA Disability Claims \"Pension Poaching\" Fee Scam",
+        "SSA Imposter Scam Using Real Employee Names and Fake Badges"
+      ],
+      "safetyTips": [
+        "Remember that SSA will never call to offer increased benefits in exchange for information or a fee from the claimant or beneficiary",
+        "Sign up for a personal my Social Security account at ssa.gov/myaccount to verify your earnings and monitor your benefits directly",
+        "Never pay a fee or provide personal information to anyone promising to raise your Social Security benefit",
+        "If you have questions about your benefits, hang up and call SSA directly at 1-800-772-1213",
+        "Report suspected scams at ssa.gov/scam rather than engaging with the offer"
+      ],
+      "datePublished": "2026-12-08T08:09:31.601Z",
+      "howItWorks": "According to an SSA payment scam alert, the scam usually begins with an unsolicited call, advertisement, letter, text, or social-media message claiming someone can \"boost,\" \"unlock,\" or \"maximize\" a person's Social Security benefits for an upfront fee. The victim receives an offer that appears to come from SSA to raise their benefit amount, and the pitch sounds legitimate because it often asks the person to first verify the benefits they currently receive, sometimes directing them to an official-looking website or form, before being told they must pay a processing or administrative fee to activate or process the increase. In reality, Social Security benefit amounts are calculated by law based on a person's earnings record and other factors, so they are not negotiated over the phone, and no one ever needs to claim the offer or pay fees to receive their correct benefit amount.",
+      "redFlags": [
+        "An unsolicited call, ad, letter, text, or social media message offers to increase your Social Security benefit amount",
+        "You're asked to pay a processing or administrative fee to \"unlock\" or \"claim\" a higher benefit",
+        "The offer asks you to first verify the benefits you currently receive before discussing the \"boost\"",
+        "You may be directed to an official-looking website or form to collect personal information, bank account details, or other PII"
+      ],
+      "realExamples": [
+        "An SSA September 21, 2026 payment scam alert describes victims receiving unsolicited calls, ads, letters, texts, or social-media messages claiming someone can boost, unlock, or maximize their Social Security benefit for an upfront fee.",
+        "The alert notes the offer often first asks the target to verify the benefits they currently receive, sometimes directing them to an official-looking website or form, making the pitch appear legitimate before the fee request."
+      ],
+      "source": "Social Security Administration Office of the Inspector General, https://oig.ssa.gov/scam-alerts/2026-09-21-don%E2%80%99t-pay-for-promises-of-increased-ssa-benefits/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Text Messages",
+        "Mail",
+        "Social Media",
+        "Online Advertisements"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
