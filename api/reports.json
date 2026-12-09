@@ -1,6 +1,6 @@
 {
-  "version": 142,
-  "lastUpdated": "2026-12-08T08:09:59.441Z",
+  "version": 143,
+  "lastUpdated": "2026-12-09T02:18:54.340Z",
   "reports": [
     {
       "id": "1",
@@ -6684,6 +6684,43 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "174",
+      "slug": "bogus-self-employment-tax-credit-scam",
+      "title": "Bogus \"Self-Employment Tax Credit\" Scam",
+      "summary": "Social media promoters and dishonest tax preparers falsely tell self-employed people and gig workers they can claim a huge \"Self-Employment Tax Credit\" worth up to $32,000 in COVID-19 relief money, but no such credit exists, and filing the claim triggers IRS review and risk.",
+      "category": "Government Scam",
+      "firstReported": "2025-02-27",
+      "relatedScams": [
+        "Fake IRS Tax Refund Scam",
+        "Ghost Tax Preparer Scam",
+        "Fake \"Tribal Tax Credit\" Scheme"
+      ],
+      "safetyTips": [
+        "Know that there is no broad \"Self-Employment Tax Credit\" — the real, narrower provision is the Credit for Sick Leave and Family Leave, available only for 2020 and 2021, not later tax years",
+        "Verify any credit promoted online directly through trusted sources like the IRS rather than trusting social media posts or promoters",
+        "Be aware that the IRS is closely reviewing claims filed under this provision, so filing such a claim is at the taxpayer's own risk",
+        "Follow trusted social media advice from the IRS, tax professionals, and other reputable sources rather than unverified posts"
+      ],
+      "datePublished": "2026-12-09T02:18:26.912Z",
+      "howItWorks": "Social media advice continues to circulate about a non-existent \"Self-Employment Tax Credit\" that's misleading taxpayers into filing false claims. Promoters market it as a way for self-employed people and gig workers to get big payments for the COVID-19 pandemic period. Similar to misleading marketing around the Employee Retention Credit, inaccurate information is circulated suggesting many people qualify for the tax credit and payments of up to $32,000 when they actually do not. In reality, the underlying credit being referred to in social media is not called the \"Self-Employment Tax Credit\" — it's a much more limited and technical credit called the Credits for Sick Leave and Family Leave. Many people simply do not qualify for these credits, and the IRS is closely reviewing claims coming in under this provision, so taxpayers filing claims do so at their own risk.",
+      "redFlags": [
+        "Promises of a specific, named \"Self-Employment Tax Credit\" worth up to $32,000",
+        "Claims that most self-employed people or gig workers automatically qualify, found mainly via social media",
+        "Comparisons or similarity to the earlier Employee Retention Credit hype used to suggest eligibility",
+        "Use of the name \"Self-Employment Tax Credit,\" which is not the name of any real credit"
+      ],
+      "realExamples": [
+        "Social media advice continues to circulate about a non-existent \"Self-Employment Tax Credit\" that's misleading taxpayers into filing false claims, with promoters marketing it as a way for self-employed people and gig workers to get big payments for the COVID-19 pandemic period, with inaccurate information suggesting many people qualify for payments of up to $32,000 when they actually do not."
+      ],
+      "source": "IRS, \"IR-2025-26: Dirty Dozen tax scams for 2025\" via GovDelivery, https://content.govdelivery.com/accounts/USIRS/bulletins/3d474dd",
+      "spreadPlatforms": [
+        "Social Media",
+        "Email",
+        "Word of Mouth via Tax Preparers"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
