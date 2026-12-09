@@ -554,6 +554,13 @@
       "entryTitle": "Bogus \"Self-Employment Tax Credit\" Scam",
       "proposedAt": "2026-12-09T02:18:54.339Z",
       "status": "pending"
+    },
+    {
+      "phrase": "verification call",
+      "entryId": "175",
+      "entryTitle": "Third-Party Energy Supplier Switching Scam",
+      "proposedAt": "2026-12-09T07:39:58.035Z",
+      "status": "pending"
     }
   ]
 }
