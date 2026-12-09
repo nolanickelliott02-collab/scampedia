@@ -1,6 +1,6 @@
 {
-  "version": 143,
-  "lastUpdated": "2026-12-09T02:18:54.340Z",
+  "version": 144,
+  "lastUpdated": "2026-12-09T07:39:58.036Z",
   "reports": [
     {
       "id": "1",
@@ -6721,6 +6721,49 @@
         "Word of Mouth via Tax Preparers"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "175",
+      "slug": "third-party-energy-supplier-switching-scam",
+      "title": "Third-Party Energy Supplier Switching Scam",
+      "summary": "Door-to-door and phone salespeople posing as representatives of a resident's regular utility trick or pressure people into switching to a third-party energy supplier, who then charges much higher rates than the actual utility.",
+      "category": "Government Scam",
+      "firstReported": "2025-06-12",
+      "relatedScams": [
+        "Utility Company Shutoff Scam",
+        "Solar / Clean Energy Home Improvement Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Never agree to switch your energy provider on the spot; ask for written information and take time to research the company first",
+        "Verify any salesperson's identity and company, and remember that Pepco, Washington Gas, and DC government will never send a representative to your door asking to check your bill",
+        "If you do a phone verification call to confirm a new contract, complete it alone without the salesperson present or coaching you",
+        "Check the return address on mailers to see whether they were actually sent by Pepco or Washington Gas before filling out any attached forms",
+        "Ask salespeople how long a cheaper rate will last, what the rate is after any introductory period, whether it's a term contract, and whether there's a cancellation fee",
+        "Report suspected deceptive or high-pressure sales tactics to the DC Office of the Attorney General's Office of Consumer Protection"
+      ],
+      "datePublished": "2026-12-09T07:39:27.430Z",
+      "howItWorks": "A salesperson for a company that is not the customer's regulated utility (such as Pepco or Washington Gas) shows up at the door, calls on the phone, sends mailers, or sets up a table at a community event like a farmers' market, and pressures or tricks the resident into agreeing to switch their electric or gas supplier. The salespeople often imply they work for or are affiliated with the actual utility company, rush the verification process, or coach the customer through the required independent confirmation call instead of letting them complete it on their own, all of which is against the rules for these sales. Once the switch goes through, the resident may find that the new third-party supplier charges significantly higher rates than their original utility, and canceling early can mean fees depending on the contract's terms.",
+      "redFlags": [
+        "A door-to-door, phone, or farmers'-market salesperson pressures you to switch energy suppliers on the spot",
+        "The salesperson won't clearly show a photo ID or identify their company, or claims to be from Pepco, Washington Gas, or DC government",
+        "You're coached or not allowed to complete the required independent verification call by yourself",
+        "Mailers labeled 'urgent' or designed to look like they are from Pepco or Washington Gas when they are not",
+        "Language implying you are 'obligated' to choose an energy provider"
+      ],
+      "realExamples": [
+        "The DC Office of the Attorney General reported receiving multiple reports of third-party energy companies visiting homes, calling residents, mailing brochures, and attending public events like farmers' markets to pressure or trick DC residents into switching suppliers.",
+        "The OAG noted that salespeople are legally required to identify themselves and their companies, present photo ID, and let customers complete verification calls independently — requirements the OAG said were often skipped."
+      ],
+      "source": "Office of the Attorney General for the District of Columbia, https://oag.dc.gov/release/attorney-general-schwalb-issues-alert-warn-dc",
+      "spreadPlatforms": [
+        "Door-to-Door Sales",
+        "Phone Calls",
+        "Direct Mail",
+        "In-Person Community Events"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
