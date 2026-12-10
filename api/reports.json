@@ -1,6 +1,6 @@
 {
-  "version": 144,
-  "lastUpdated": "2026-12-09T07:39:58.036Z",
+  "version": 145,
+  "lastUpdated": "2026-12-10T06:33:32.135Z",
   "reports": [
     {
       "id": "1",
@@ -6764,6 +6764,46 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "176",
+      "slug": "cash-app-money-flipping-scam",
+      "title": "Cash App \"Money Flipping\" Scam",
+      "summary": "Scammers on Instagram, Facebook groups, text messages, and comment sections promise to \"flip\" or multiply a small payment sent via Cash App into a much larger sum, then vanish once the larger payment is sent.",
+      "category": "Investment Scam",
+      "firstReported": "2026-08-04",
+      "relatedScams": [
+        "Ponzi Scheme",
+        "Blessing Loom / Circle Game Chain Letter Scam",
+        "Advance Fee Loan Scam"
+      ],
+      "safetyTips": [
+        "Treat any offer to multiply your money through a payment app as a scam — there is no legitimate version of 'send me money and I'll send more back'",
+        "Never send money to someone you only know through a social media DM, comment, or text message, even if they've already sent you a small 'test' payment",
+        "Remember that completed peer-to-peer payments generally can't be reversed by any app, so be cautious before sending",
+        "Turn on security lock and payment notifications so you have an extra beat before any payment goes out",
+        "If you've already paid, report it in Cash App, file a complaint with the FTC at reportfraud.ftc.gov, contact your bank, and report and block the scammer's social media accounts"
+      ],
+      "datePublished": "2026-12-10T06:33:02.549Z",
+      "howItWorks": "A message appears on social media, often an unsolicited DM, showing a screenshot of a large cash balance, with the sender claiming they can \"flip\" a small deposit into a much larger amount. Scammers find victims on Instagram, Facebook groups, through text messages, or in comment sections under financial content, promising guaranteed returns on a small investment. If the victim responds, the scammer builds credibility with edited screenshots of large balances and fake testimonials, then asks for a small test amount, such as $10, and actually sends back more, like $20, to build trust. Once trust is established, the scammer asks for a much larger amount, such as $200 or $500. After the victim sends the larger payment, the scammer blocks them and disappears. Because peer-to-peer payment apps are built for speed, completed authorized payments generally cannot be reversed by any app.",
+      "redFlags": [
+        "A stranger you don't follow offers to flip or multiply your money through a payment app",
+        "The offer includes screenshots of large cash balances as proof — these are typically faked in about 90 seconds",
+        "A small-test-first pattern, where the scammer actually sends you a small amount of real money first to build trust before asking for a much larger amount",
+        "Urgency tactics like 'only 3 spots left' or 'offer expires tonight'",
+        "Someone you've never done work for offers to send you money, then asks you to send money back"
+      ],
+      "realExamples": [
+        "Cash App's own safety page describes scammers finding victims 'on Instagram, Facebook groups (\"Cash App flips 2026\"), through text messages, or in comment sections under financial content' before using a small-test-first pattern — sending a small amount like $10 back as $20 to build trust — and then asking for a larger amount such as $200 or $500 before disappearing."
+      ],
+      "source": "Cash App (Block, Inc.) - https://cash.app/learn/protect-your-money/cash-flip-scams-what-you-need-to-know",
+      "spreadPlatforms": [
+        "Social Media",
+        "Instagram",
+        "Facebook",
+        "Text Messages"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
