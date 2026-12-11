@@ -1,6 +1,6 @@
 {
-  "version": 146,
-  "lastUpdated": "2026-12-11T08:20:20.412Z",
+  "version": 147,
+  "lastUpdated": "2026-12-11T12:07:14.282Z",
   "reports": [
     {
       "id": "1",
@@ -6841,6 +6841,44 @@
         "Social Media"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "178",
+      "slug": "cipa-website-wiretapping-demand-letter-scam",
+      "title": "CIPA Website \"Wiretapping\" Demand Letter Scam",
+      "summary": "Businesses and nonprofits are receiving threatening demand letters claiming their website's cookies, pixels, or chat tools violate California's wiretapping law, demanding quick payment to avoid a lawsuit.",
+      "category": "Government Scam",
+      "firstReported": "2026-09-17",
+      "relatedScams": [
+        "Negative Google Review Extortion Scam",
+        "Fake Business \"Annual Report\" Filing Notice Scam"
+      ],
+      "safetyTips": [
+        "Consult with legal counsel experienced in privacy and website-tracking litigation before responding or paying anything",
+        "Do not pay a demand letter simply because it threatens a lawsuit; verify the claim's legitimacy first",
+        "Monitor evolving state and federal website-privacy laws so you understand your actual compliance obligations",
+        "Report suspected fraudulent or abusive demand letters to your state Attorney General's Consumer Protection Division"
+      ],
+      "datePublished": "2026-12-11T12:06:59.627Z",
+      "howItWorks": "Senders target businesses and nonprofit organizations with letters alleging that their website violates the California Invasion of Privacy Act (CIPA) because it uses common website technologies such as cookies, pixels, analytics tools, and search bars. The letters often include screenshots of the recipient's own website along with a draft lawsuit complaint, and claim these ordinary tracking tools amount to unlawful \"wiretapping\" of visitors, demanding immediate payment to avoid litigation. The Texas Attorney General's office noted one serial sender of these letters, Vivek Shah, has already been declared a vexatious litigant and barred from filing new CIPA-related claims, suggesting many of these demands exaggerate or misrepresent an actual legal violation to pressure quick settlements.",
+      "redFlags": [
+        "Unsolicited letter demanding immediate payment to avoid a lawsuit over routine website features like cookies or a search bar",
+        "Letter includes screenshots of your own website and a pre-drafted legal complaint to create urgency",
+        "Sender claims common analytics or tracking tools constitute illegal 'wiretapping'",
+        "Pressure to pay quickly rather than go through normal legal discovery or court process",
+        "Sender has a history of mass-mailing similar demand letters to many businesses"
+      ],
+      "realExamples": [
+        "Texas businesses and nonprofits received demand letters alleging CIPA violations based on their use of cookies, pixels, analytics tools, and search bars, prompting a consumer alert from the Texas Attorney General",
+        "One serial CIPA plaintiff named in the alert, Vivek Shah, was declared a vexatious litigant and barred from filing new CIPA or related digital-privacy claims after sending numerous such demand letters"
+      ],
+      "source": "Texas Attorney General - https://www.texasattorneygeneral.gov/news/releases/consumer-alert-attorney-general-ken-paxton-warns-texans-scam-demand-letters-alleging-website-privacy",
+      "spreadPlatforms": [
+        "Postal Mail",
+        "Email"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
