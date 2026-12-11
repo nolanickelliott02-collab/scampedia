@@ -1,6 +1,6 @@
 {
-  "version": 145,
-  "lastUpdated": "2026-12-10T06:33:32.135Z",
+  "version": 146,
+  "lastUpdated": "2026-12-11T08:20:20.412Z",
   "reports": [
     {
       "id": "1",
@@ -6802,6 +6802,43 @@
         "Instagram",
         "Facebook",
         "Text Messages"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "177",
+      "slug": "unclaimed-property-state-treasurer-impersonation-scam",
+      "title": "Unclaimed Property / State Treasurer Impersonation Scam",
+      "summary": "Scammers impersonate a state treasurer's office, telling victims they have unclaimed money or property waiting and demanding an upfront \"fee\" or \"verification stamp\" to release it.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-03",
+      "relatedScams": [
+        "Government Grant Scam",
+        "Fake Inheritance / Unclaimed Estate Phishing Scam",
+        "Lottery / Prize Notification Scam"
+      ],
+      "safetyTips": [
+        "Never pay a fee to claim unclaimed property — the state treasurer's office will never charge a fee to search for or claim unclaimed property",
+        "If you receive a notice like this, contact the treasurer's office before sending any payment",
+        "A few minutes of verification could protect you from fraud, so call the office directly to confirm before acting"
+      ],
+      "datePublished": "2026-12-11T08:19:49.972Z",
+      "howItWorks": "Scammers send notices that look official — using what appear to be official government seals, letterheads, and signatures — claiming the recipient has unclaimed funds or property waiting at the state treasury. To \"release\" the money, the victim is told to pay a fee for \"official regulatory verification stamps.\" In reality, the state treasurer's office will never charge a fee to search for or claim unclaimed property, and these notices are fake and not issued by the office.",
+      "redFlags": [
+        "Any request for payment or a fee for 'official regulatory verification stamps' to release unclaimed property",
+        "Notices requesting money (such as the reported $1,000 demand) claiming to be from a state treasurer's office",
+        "Official-looking notices using government seals, letterheads, and signatures that are not actually issued by the office"
+      ],
+      "realExamples": [
+        "Kansas State Treasurer Steven Johnson warned that residents reported receiving notices requesting $1,000 for 'official regulatory verification stamps,' using what appeared to be official government seals, letterheads, and signatures, despite the notices being fake and not issued by his office"
+      ],
+      "source": "Yahoo News / KSNW, \"Kansas state treasurer issues scam warning,\" https://www.yahoo.com/news/us/articles/kansas-state-treasurer-issues-scam-222003899.html",
+      "spreadPlatforms": [
+        "Robocalls",
+        "Text Messages",
+        "Email",
+        "Physical Mail",
+        "Social Media"
       ],
       "isAIDiscovered": true
     }
