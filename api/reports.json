@@ -1,6 +1,6 @@
 {
-  "version": 124,
-  "lastUpdated": "2026-11-26T00:49:02.039Z",
+  "version": 148,
+  "lastUpdated": "2026-12-12T08:33:40.039Z",
   "reports": [
     {
       "id": "1",
@@ -5979,6 +5979,945 @@
         "Social Media",
         "Facebook",
         "Instagram"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "156",
+      "slug": "nft-airdrop-crypto-wallet-draining-scam",
+      "title": "NFT Airdrop Crypto Wallet Draining Scam",
+      "summary": "Criminals send unsolicited \"free\" NFT or token airdrops to cryptocurrency wallets, then lure recipients to a phishing site to \"claim\" or \"connect\" for more rewards — stealing the victim's seed phrase and draining the wallet.",
+      "category": "Investment Scam",
+      "firstReported": "2023-08-24",
+      "relatedScams": [
+        "Crypto Investment Scam",
+        "Phishing Email Scam"
+      ],
+      "safetyTips": [
+        "Never respond to requests for passwords, seed phrases, or one-time passcodes sent to your accounts if you did not initiate the contact",
+        "If you did not sign up to participate in a marketing or rewards program and you receive an offer for free tokens, verify the offer is from the cryptocurrency provider before accepting and/or providing any information",
+        "Initiate a new call to the company using a verified customer service number if a \"representative\" reaches out to you via phone or email soliciting personal information",
+        "Do not click links or use numbers provided in suspicious emails for confirming communication is legitimate",
+        "Monitor cryptocurrency accounts for suspicious login attempts, unauthorized changes to the account, unrecognized transactions, or compromised credentials",
+        "Report suspected airdrop fraud to the FBI's Internet Crime Complaint Center at ic3.gov"
+      ],
+      "datePublished": "2026-11-26T04:56:28.505Z",
+      "howItWorks": "Scammers exploit the legitimate NFT airdrop feature built into non-custodial crypto wallets, which was originally created for marketing purposes, by sending unsolicited tokens disguised as free rewards, often targeting users of networks like Hedera Hashgraph. After an unsuspecting user receives the surprise token, a plaintext \"memo\" field attached to the transaction contains a link telling the user they can earn even more crypto by connecting their wallet to a decentralized application (dApp). That connection process asks the victim to enter login and security information, including their seed phrase, to \"complete the connection.\" Once entered, the criminals use that information to drain the victim's wallet. Criminals also advertise the same fraudulent airdrop links directly through phishing emails or on social media and third-party websites.",
+      "redFlags": [
+        "Receiving tokens, NFTs, or crypto rewards in your wallet that you never requested or signed up for",
+        "A memo or message attached to an unsolicited token containing a link to \"claim\" more rewards",
+        "Any site or prompt that asks you to enter your seed phrase, password, or one-time passcode to \"connect\" your wallet",
+        "Unsolicited outreach by email, social media, or chat promoting a free token giveaway tied to a well-known blockchain network"
+      ],
+      "realExamples": [
+        "FBI IC3 PSA describing cyber criminals defrauding cryptocurrency users through the NFT airdrop feature embedded in non-custodial wallets, disguised as free rewards for Hedera Hashgraph network users",
+        "Victims receiving unsolicited tokens with a plaintext memo linking to a dApp connection page that requested seed phrases to \"complete the connection,\" after which funds were stolen from the wallet"
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3), Public Service Announcement PSA250603, https://www.ic3.gov/PSA/2025/PSA250603",
+      "spreadPlatforms": [
+        "Cryptocurrency Wallets",
+        "Email",
+        "Social Media",
+        "Third-Party Websites"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "157",
+      "slug": "fake-tribal-tax-credit-scheme",
+      "title": "Fake \"Tribal Tax Credit\" Scheme",
+      "summary": "Promoters sell wealthy investors and tax professionals on a nonexistent \"Tribal Tax Credit\" (also marketed as a \"Native American Tax Credit\" or \"Sovereign Tribal Tax Credit\"), claiming it can wipe out federal tax bills or generate big refunds — but the IRS says no such credit exists under federal law.",
+      "category": "Government Scam",
+      "firstReported": "2024-01-01",
+      "relatedScams": [
+        "Government Grant Scam",
+        "Ghost Tax Preparer Scam",
+        "Fake IRS Tax Refund Scam"
+      ],
+      "safetyTips": [
+        "Verify any tax credit directly on IRS.gov rather than taking a promoter's word for it",
+        "Be skeptical of any tax strategy promising unusually large refunds or major liability reductions tied to tribal affiliation",
+        "Consult an independent, licensed tax professional before purchasing or claiming any unfamiliar credit",
+        "Report suspected tax fraud or scheme promoters at IRS.gov/submitatip"
+      ],
+      "datePublished": "2026-11-27T00:53:41.400Z",
+      "howItWorks": "Promoters approach taxpayers, businesses, and tax professionals offering to sell a purported \"Tribal Tax Credit\" that supposedly lets buyers dramatically cut their federal tax liability or claim large refunds. To make the scheme look legitimate, promoters falsely claim a government agreement exists allowing tribal trust fund payments to be converted into federal tax credits, misuse references to the real New Markets Tax Credit under Internal Revenue Code Section 45D, cite presidential executive orders as supposed legal authority, and point to previously accepted tax returns as \"proof\" the IRS has approved the credit — when acceptance of a return does not mean the IRS validated anything claimed on it. Investors pay to acquire these fake credits as a tax shelter and then file returns claiming them, exposing themselves to civil and criminal penalties since no federal statute or agreement actually creates a Tribal Tax Credit.",
+      "redFlags": [
+        "A promoter claims a secret or little-known government/tribal agreement lets you convert tribal trust fund payments into tax credits",
+        "The pitch promises an unusually large refund or dramatic reduction in federal tax liability tied to \"tribal\" affiliation",
+        "Promoters cite executive orders, IRC Section 45D/New Markets Tax Credit, or other real-sounding legal authority out of context",
+        "You're told that a previously accepted tax return proves the credit is valid",
+        "The credit is marketed under several interchangeable names like \"Tribal Tax Credits,\" \"Native American Tax Credits,\" or \"Sovereign Tribal Tax Credits\""
+      ],
+      "realExamples": [
+        "Bloomberg Tax first reported the so-called sovereign tribal tax credit as fake in 2024, noting that wealthy investors over the past few years were duped out of hundreds of thousands of dollars when they claimed the credit, with promoters using the guise of unfamiliar tax benefits for Native American tribes to get money from investors in exchange for the same tax benefit"
+      ],
+      "source": "IRS.gov Newsroom, \"IRS warns of tax credit scams targeting the tribal community\" https://www.irs.gov/newsroom/irs-warns-of-tax-credit-scams-targeting-the-tribal-community ; Bloomberg Tax https://news.bloombergtax.com/daily-tax-report/irs-alert-on-tribal-tax-credit-scam-gives-taxpayers-leverage",
+      "spreadPlatforms": [
+        "Financial Advisors/Promoters",
+        "Phone Calls",
+        "Email",
+        "Investment Seminars"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "158",
+      "slug": "fake-irs-digital-asset-compliance-portal-crypto-letter-scam",
+      "title": "Fake IRS \"Digital Asset Compliance Portal\" Crypto Letter Scam",
+      "summary": "Scammers are mailing official-looking fake IRS letters to cryptocurrency holders demanding they \"enroll\" in a nonexistent Digital Asset Compliance Portal by scanning a QR code, which leads to a fraudulent site designed to steal personal data and crypto credentials.",
+      "category": "Government Scam",
+      "firstReported": "2026-07-30",
+      "relatedScams": [
+        "Fake IRS Tax Refund Scam",
+        "QR Code Scam",
+        "Phishing Email Scam"
+      ],
+      "safetyTips": [
+        "Don't scan QR codes in unsolicited mail claiming to be from the IRS; the IRS does not operate a Digital Asset Compliance Portal",
+        "Go directly to IRS.gov by typing the address yourself instead of following links or codes from a letter",
+        "Never enter cryptocurrency wallet details or exchange credentials on a site reached via an unsolicited letter or text",
+        "Report suspicious IRS-related letters or websites to IRS Criminal Investigation and verify any notice through IRS.gov's official contact information"
+      ],
+      "datePublished": "2026-11-27T04:57:11.186Z",
+      "howItWorks": "Fraudsters mail physical letters, made to look like official IRS correspondence, directly to people known to hold cryptocurrency. The letter claims the recipient must register for a \"Digital Asset Compliance Portal\" before a stated deadline and includes a QR code to do so. Scanning the code takes the victim to a fraudulent website built to mimic IRS.gov. Once there, the fake site asks the victim to submit personal information, cryptocurrency wallet details, exchange account credentials, or other sensitive data, which the criminals then use to steal identities or drain digital asset accounts. The IRS confirmed the look-alike domain used in the scheme was registered only days before the fake letters were mailed out.",
+      "redFlags": [
+        "A letter claims you must 'enroll' in a 'Digital Asset Compliance Portal' before a deadline",
+        "The letter instructs you to scan a QR code to access an official-sounding tax website",
+        "The linked site looks like IRS.gov but asks for cryptocurrency wallet info or exchange login credentials",
+        "Urgency and deadline pressure tied to an unfamiliar, newly-registered web domain"
+      ],
+      "realExamples": [
+        "IRS Criminal Investigation issued a fraud alert on July 30, 2026 after fraudsters mailed fake letters directing crypto holders to a bogus 'Digital Asset Compliance Portal' site mimicking IRS.gov.",
+        "Investigators found the fraudulent domain used in the scheme had been registered only days before the letters were mailed, and the scam was identified through cooperation between a cryptocurrency exchange, a threat intelligence firm, and the IRS."
+      ],
+      "source": "IRS, https://www.irs.gov/compliance/criminal-investigation/fraud-alert-fake-irs-letters-target-cryptocurrency-holders",
+      "spreadPlatforms": [
+        "Physical Mail",
+        "Fake Websites",
+        "QR Codes"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "159",
+      "slug": "third-party-we-ll-handle-your-return-scam",
+      "title": "Third-Party \"We'll Handle Your Return\" Scam",
+      "summary": "Scammers advertise on social media offering to return or exchange unwanted holiday gifts for shoppers in exchange for a fee, then disappear with the merchandise and money instead of ever processing a refund.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-12-25",
+      "relatedScams": [],
+      "safetyTips": [
+        "Always return items directly through the original retailer whenever possible rather than a third party",
+        "Be cautious of any third-party return service that seems too convenient, especially ones found through social media",
+        "Act promptly on returns, but don't rush into offers that seem too good to be true",
+        "Check return policies and deadlines before the holidays, since retailers often shorten return windows or require receipts during this time"
+      ],
+      "datePublished": "2026-11-28T00:21:26.820Z",
+      "howItWorks": "After the holidays, people who don't want the hassle of standing in return lines see social media posts or messages from someone claiming to run a return-handling service: send them your unwanted gift (or let them pick it up) along with a fee, and they'll take it back to the store and get you your refund. Victims ship their merchandise or arrange for pickup and pay the requested fee, believing someone else is handling the return for them. Once the item and payment are sent, communication stops, and in many cases consumers never see their items again and never receive the promised refund.",
+      "redFlags": [
+        "A stranger on social media offers to handle your store return or exchange for a fee",
+        "You're asked to ship the item or hand it over before any refund is confirmed",
+        "Communication stops completely once the item and fee have been sent",
+        "The offer appears as an unsolicited post or DM rather than through an official retailer channel"
+      ],
+      "realExamples": [
+        "BBB reported a case where someone posted on social media offering, \"If you don't like dealing with your returns, I'll take care of them for you. My company will take care of them for you. We'll even pick them up, or you can ship them back to me,\" after which victims shipped merchandise or arranged pickup and paid a fee, believing someone else was handling the return, only for communication to stop afterward and no refund to ever be received."
+      ],
+      "source": "BBB via WBRC, https://www.wbrc.com/2025/12/26/holiday-returns-can-get-tricky-bbb-warns-shoppers-slow-down-stay-alert/",
+      "spreadPlatforms": [
+        "Social Media",
+        "Direct Message",
+        "Online Marketplaces"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "160",
+      "slug": "kali365-device-code-phishing-as-a-service-scam",
+      "title": "Kali365 Device Code Phishing-as-a-Service Scam",
+      "summary": "A Telegram-distributed Phishing-as-a-Service kit called Kali365 tricks Microsoft 365 users into approving a \"device code\" that secretly hands attackers a working login session, letting criminals bypass MFA entirely without ever stealing a password.",
+      "category": "Tech Scam",
+      "firstReported": "2026-04-01",
+      "relatedScams": [
+        "Phishing Email Scam",
+        "SEO Poisoning Bank Account Takeover Scam"
+      ],
+      "safetyTips": [
+        "Never enter a device code into a Microsoft (or any) login page unless you personally initiated that specific sign-in attempt on another device",
+        "Organizations should create a conditional access policy blocking device code flow for all users, with limited exceptions for required business processes, after auditing legitimate dependencies",
+        "Block authentication transfer policies to prevent users from transferring authentication from computers to mobile devices",
+        "If device code flow can't be fully restricted, exclude emergency access accounts to prevent lockouts",
+        "Report suspected incidents, including phishing email headers, suspicious logins, and any unauthorized devices or active sessions, to the FBI's Internet Crime Complaint Center at ic3.gov"
+      ],
+      "datePublished": "2026-11-28T04:44:23.120Z",
+      "howItWorks": "Criminals send a phishing email impersonating trusted cloud productivity and document-sharing services, containing a \"device code\" along with instructions to visit a real, legitimate Microsoft verification page and enter it. The target follows the instructions and pastes the attacker-supplied code into Microsoft's genuine device login portal, unknowingly authorizing the attacker's device rather than their own. The attacker then captures OAuth access and refresh tokens, granting access to the victim's Microsoft 365 account. With these tokens the attacker gets persistent access to the victim's Outlook, Teams, and OneDrive without needing a password or completing any additional MFA challenges, and the Kali365 subscription service also provides subscribers with AI-generated phishing lures, automated campaign templates, and real-time tracking dashboards.",
+      "redFlags": [
+        "An unsolicited email asks you to enter a \"device code\" on a Microsoft sign-in or verification page you didn't initiate",
+        "You're asked to authenticate a device or session you don't recognize as your own",
+        "A phishing email impersonates trusted cloud productivity and document-sharing services with instructions to visit a verification page",
+        "Account activity appears in Outlook/Teams/OneDrive that you don't recall creating"
+      ],
+      "realExamples": [
+        "The FBI issued a public service announcement warning that Kali365, first seen in April 2026, enables cyber threat actors to obtain Microsoft 365 access tokens and bypass MFA without intercepting user credentials",
+        "A phishing email impersonating trusted cloud productivity and document-sharing services contains a device code with instructions to visit a legitimate Microsoft verification page; the target enters the code and unknowingly authorizes the attacker's device, and the attacker then captures OAuth access and refresh tokens granting persistent account access",
+        "The Kali365 platform subscription also provides subscribers with AI-generated phishing lures, automated campaign templates, and real-time target-tracking dashboards, lowering the skill barrier for less-technical attackers"
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3), \"Kali365 Phishing-as-a-Service Kit Hijacks Microsoft 365 Access Tokens,\" https://www.ic3.gov/PSA/2026/PSA260521",
+      "spreadPlatforms": [
+        "Email",
+        "Telegram"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "161",
+      "slug": "accidental-payment-app-refund-scam",
+      "title": "Accidental Payment App Refund Scam",
+      "summary": "Scammers send a victim money through Venmo, Cash App, or Zelle, claim it was sent \"by mistake,\" and ask for it back — but the original payment was funded with a stolen card or hacked account and later gets reversed, leaving the victim out the money they \"refunded.\"",
+      "category": "Shopping Scam",
+      "firstReported": "2026-07-09",
+      "relatedScams": [
+        "Online Marketplace Buyer Scam",
+        "Mystery Shopper Check Scam",
+        "Mail Theft Check Washing/Check Cooking Scam"
+      ],
+      "safetyTips": [
+        "Never return an unexpected payment directly to the sender; instead contact the payment app's official support team and let them handle reversing the transaction",
+        "Treat any payment funded with a stolen card or hacked account as reversible later, even if it currently shows as \"completed\" in your balance",
+        "Report suspected accidental-payment scams to the payment app, the FTC at ReportFraud.ftc.gov, and the FBI's IC3"
+      ],
+      "datePublished": "2026-11-29T22:57:43.875Z",
+      "howItWorks": "A scammer transfers money to a stranger's payment app account using a stolen credit card, a compromised bank account, or a hacked payment-app account, then messages the recipient claiming the payment was sent \"by accident\" and pleading or demanding that it be sent back. Feeling obligated to be honest, the victim sends the requested amount back out of their own funds. Days or weeks later, the real account holder discovers the unauthorized charge and reports it as fraud, so the platform reverses the original \"accidental\" payment, pulling those funds back out of the victim's balance or linked bank account. Because the victim's return payment was voluntary, it is not reversible, so the victim ends up having sent real money to the scammer while the original \"payment\" they received evaporates.",
+      "redFlags": [
+        "Unexpected money from a stranger appears in your Venmo, Cash App, or Zelle account with no prior transaction or order",
+        "The sender messages you (often through the app's note field) claiming the payment was accidental and pressuring you to send money back quickly",
+        "If someone pressures you to send money back immediately or ignore official steps, treat it as a red flag"
+      ],
+      "realExamples": [
+        "Venmo's own User Agreement explicitly names and describes the 'Accidental Payment' scam, warning users not to return unexpected payments directly to strangers.",
+        "The U.S. Secret Service's holiday season advisory lists 'accidental payment scams' as one of six scam categories, describing criminals sending money through a payment app, claiming it was transferred by mistake, and asking for it to be returned.",
+        "Security researchers describe cases where a scammer funds a payment with a stolen credit card or compromised account, the victim sends back the requested amount, and the original payment is later reversed once the real account owner reports the fraud, leaving the victim out hundreds or thousands of dollars."
+      ],
+      "source": "Newsweek, \"US Secret Service Issues Cyber Warning for Black Friday,\" https://www.newsweek.com/us-secret-service-issues-cyber-warning-for-black-friday-12772715; Bitdefender, \"Venmo accidental payment scam explained,\" https://www.bitdefender.com/en-us/blog/hotforsecurity/venmo-accidental-payment-scam",
+      "spreadPlatforms": [
+        "Venmo",
+        "Cash App",
+        "Zelle",
+        "Online Marketplaces",
+        "Text Messages"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "162",
+      "slug": "psychic-fortune-teller-curse-removal-scam",
+      "title": "Psychic/Fortune Teller \"Curse Removal\" Scam",
+      "summary": "Self-described psychics, mediums, or \"spiritual advisors\" tell paying clients they are cursed or surrounded by dark energy, then demand escalating payments — cash, Zelle, Cash App, jewelry, or luxury items — to perform rituals that supposedly lift the curse.",
+      "category": "Phone Scam",
+      "firstReported": "2022-09-23",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "AI Chatbot Romance Scam",
+        "Advance Fee Loan Scam"
+      ],
+      "safetyTips": [
+        "Treat any claim of a curse, dark energy, or spiritual blockage that requires payment to remove as a scam red flag and end the session",
+        "Never send money via gift cards, Cash App, Zelle, or similar peer-to-peer apps to a psychic or spiritual advisor",
+        "Refuse any request to hand over personal items, photos, or valuables such as jewelry supposedly needed to complete a ritual, especially if told they will be \"returned later\"",
+        "Be wary if a reader threatens reputational damage or personal repercussions for not complying with further requests",
+        "If you've already paid or handed over items, report the business to law enforcement, as seen in cases pursued by local district attorneys"
+      ],
+      "datePublished": "2026-12-01T07:32:49.390Z",
+      "howItWorks": "A victim books a psychic/tarot reading, often advertised as a storefront business or found online. During the session the reader claims to sense a powerful curse, dark aura, or spiritual blockage threatening the victim's love life, health, family, or finances, and says it can only be removed through a costly ritual, candles, or special service. Once the victim pays, the reader typically discovers new \"complications\" requiring further payments, and may request increasingly personal information, photos, or valuable items such as jewelry, supposedly needed to complete the ritual, often telling the victim their belongings will be returned later even though they never are. Payments are pushed toward hard-to-trace methods like cash, Zelle, Cash App, or gift cards rather than traceable business payment systems.",
+      "redFlags": [
+        "A reader claims you are cursed, blocked from love or money, or in danger and that it can only be fixed by paying for a ritual, cleansing, or special service",
+        "Requests for payment via cash, gift cards, Cash App, Zelle, or other hard-to-trace methods instead of a transparent, published price and normal payment method",
+        "Escalating demands for money, personal photos, or valuable items (jewelry, clothing, concert tickets, gift cards) to complete a ritual",
+        "Being told that handing over personal items or money is necessary \"to complete the ritual,\" with promises the items will be returned later",
+        "Threats of reputational damage or personal repercussions if additional items or money are not provided"
+      ],
+      "realExamples": [
+        "Montgomery County, Pennsylvania prosecutors charged two operators of a psychic shop, Jenkintown Psychic Visions, with theft and fortunetelling-related felonies after allegedly convincing one customer she was under a curse threatening her marriage, business, and family, and taking roughly $595,959 from her between September 2022 and August 2023 through demands for money and luxury items including jewelry, cash, clothing, concert tickets, and gift cards.",
+        "A second victim of the same Pennsylvania psychic shop was asked to provide increasingly personal photos and items, including a Chanel purse, and lost about $18,000 after being told there would be reputational damage and personal repercussions if she didn't comply.",
+        "Investigators obtained financial records from Cash App, Zelle, and a credit union confirming the victims' funds had been transferred to the defendants' personal accounts."
+      ],
+      "source": "NBC News, https://www.nbcnews.com/news/us-news/2-arrested-fortune-telling-scheme-duped-victims-60000-officials-say-rcna236829",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "In-Person",
+        "Social Media",
+        "Email"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "163",
+      "slug": "cyber-enabled-strategic-cargo-theft-scam",
+      "title": "Cyber-Enabled Strategic Cargo Theft Scam",
+      "summary": "Criminal groups hack into freight brokers' and trucking companies' computer systems and load-board accounts, then use the hijacked identities to bid on and steal real, high-value shipments before reselling them. The FBI says this \"strategic\" cargo theft has surged, with 2025 losses in the US and Canada rising sharply over the prior year.",
+      "category": "Delivery Scam",
+      "firstReported": "2024-01-01",
+      "relatedScams": [
+        "Fake Employee Self-Service Website Payroll Diversion Scam"
+      ],
+      "safetyTips": [
+        "Independently verify any carrier broker agreement, service-rating notice, or account-change request using a secondary, previously known verification method rather than relying on contact information provided in the message",
+        "Scrutinize sender email domains closely for extra punctuation, added prefixes/suffixes, or subtle misspellings before clicking any links",
+        "Confirm load pickups, destination changes, and bills of lading directly with known contacts before releasing freight, and watch for unexpected double-brokering",
+        "Report suspected cyber-enabled cargo theft to the FBI's Internet Crime Complaint Center at ic3.gov or your local FBI field office, in addition to filing a police report for the stolen cargo"
+      ],
+      "datePublished": "2026-12-01T11:54:39.352Z",
+      "howItWorks": "The scheme starts when a threat actor compromises a freight broker's load-board account, then sends phishing emails that impersonate trusted businesses, offering a \"carrier broker agreement\" to review or asking the recipient to address poor service ratings. Clicking the embedded link downloads remote monitoring and management (RMM) software that gives the criminals control of the carrier's own computer systems and accounts. Posing as the now-compromised, legitimate carrier, the threat actors bid on and accept real shipments, then double-broker the load to partially unwitting drivers using manipulated bills of lading and altered delivery destinations. The cargo is cross-docked or transloaded to complicit drivers who redirect it from its intended destination and sell it, and in some cases the criminals reconnect with the original broker afterward to demand a ransom for the load's location.",
+      "redFlags": [
+        "Unsolicited email with a link to review or sign a \"carrier broker agreement\" or to respond to a service-rating complaint",
+        "A familiar-looking sender domain that is actually a lookalike with extra punctuation, an added prefix/suffix, or a misspelling",
+        "A carrier or broker's contact or account information changes suddenly and a load's bill of lading or delivery destination is altered mid-transit",
+        "A supposed carrier demands payment or a ransom to reveal the location of a load that has gone missing"
+      ],
+      "realExamples": [
+        "FBI/IC3 reports that in 2025 estimated cargo theft losses in the United States and Canada surged to nearly $725 million, a 60 percent increase from 2024, while confirmed cargo theft incidents increased 18 percent",
+        "The average value per theft rose 36 percent to $273,990, which the FBI attributes to criminals being more selective about targeting higher-value loads",
+        "The FBI describes a multi-step pattern: threat actors compromise broker load-board accounts, send phishing links that install RMM software on carrier systems, then use the hijacked carrier accounts to bid on and double-broker real loads"
+      ],
+      "source": "FBI/IC3 Public Service Announcement, \"Cyber-Enabled Strategic Cargo Theft Surging,\" https://www.ic3.gov/PSA/2026/PSA260430",
+      "spreadPlatforms": [
+        "Email",
+        "Online Load-Board Platforms",
+        "Phishing Links"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "164",
+      "slug": "fake-european-venture-capitalist-crypto-collateral-scam",
+      "title": "Fake European Venture Capitalist Crypto Collateral Scam",
+      "summary": "Criminals pose as European venture capitalists offering to fund US tech startups, then after months of fake negotiations demand the founder prove crypto \"collateral\" and drain their wallet.",
+      "category": "Investment Scam",
+      "firstReported": "2026-12-02",
+      "relatedScams": [
+        "Crypto Investment Scam",
+        "Fictitious Crypto Recovery Law Firm Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Remember that legitimate investors prove they have funds to invest in you — founders should never be asked to prove their own crypto holdings as a funding condition",
+        "Never share private keys, send cryptocurrency as \"collateral,\" or connect a wallet to a site provided by an unverified investor",
+        "Independently verify a venture capital firm and individual investor through known industry databases and direct contact before any negotiation proceeds",
+        "Be skeptical of deals that move from email outreach to in-person overseas meetings and crypto demands without standard due diligence",
+        "Report suspected incidents to the FBI's Internet Crime Complaint Center (IC3.gov)"
+      ],
+      "datePublished": "2026-12-02T14:17:27.239Z",
+      "howItWorks": "According to an FBI Internet Crime Complaint Center (IC3) public service announcement, scammers comb publicly available information from investment websites and startup conferences to build lists of founders to target, then send unsolicited emails posing as European venture capitalists offering to invest. Over several months the fraudsters build apparent legitimacy by negotiating terms and exchanging NDAs, letters of intent, or convertible notes, then propose an in-person meeting, often in Amsterdam or Barcelona, to finalize the deal. At that point the \"investors\" tell the founder they must prove they hold cryptocurrency collateral worth at least 10% of the proposed investment, instructing them to hand over private keys, send funds to a wallet controlled by the criminals, or connect their wallet to a malicious site; once this happens, the wallet is emptied and the scammers disappear.",
+      "redFlags": [
+        "Unsolicited investment outreach from supposedly prestigious European venture capital contacts",
+        "A request to prove \"crypto collateral\" worth a percentage of the investment before funding closes",
+        "Pressure to hand over private keys, transfer crypto to a new wallet, or connect your wallet to an unfamiliar site",
+        "Insistence on finalizing the deal at an in-person meeting abroad, commonly cited as Amsterdam or Barcelona",
+        "Investment websites with false partnerships, fake awards, or fabricated biographies for the \"investors\""
+      ],
+      "realExamples": [
+        "An FBI public service announcement, issued on a Monday, warned that criminals impersonating European venture capitalists target US technology startups through fraudulent investment offers requiring founders to demonstrate cryptocurrency holdings worth at least 10% of the proposed financing",
+        "Reported pattern of fraudsters researching targets from public conference attendee lists and company websites, then spending months negotiating with signed paperwork before requesting travel to Amsterdam or Barcelona to finalize deals and demanding crypto proof of funds"
+      ],
+      "source": "BleepingComputer, https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "spreadPlatforms": [
+        "Email",
+        "In-person meetings",
+        "Fake investment websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "165",
+      "slug": "fake-dating-app-safety-verification-subscription-scam",
+      "title": "Fake Dating App \"Safety Verification\" Subscription Scam",
+      "summary": "Scammers posing as romantic matches on dating apps urge victims to \"verify\" their identity through a fake safety-check website, which instead harvests personal and credit card data and enrolls victims in costly recurring subscription charges.",
+      "category": "Romance Scam",
+      "firstReported": "2025-11-04",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "Catfishing Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Keep conversations with new matches inside the dating app or site itself rather than moving to a third-party site for 'verification'",
+        "Never submit your credit card number for an identity-verification request — be wary of any site asking for this under the guise of a safety check",
+        "Research any third-party verification or safety site independently before entering personal information",
+        "Report suspicious profiles pushing outside verification links directly to the dating platform and cease contact"
+      ],
+      "datePublished": "2026-12-04T23:37:21.402Z",
+      "howItWorks": "A fraudster approaches a victim on a dating app or social network and builds rapport, then at some point encourages the target to \"move to a safer platform\" or engage with a third-party verification site. Claiming it's needed to complete an identity check for the dating site, the scammer directs the victim to a site that asks them to enter their name, phone number, email address, and credit card data under the guise of becoming \"verified.\" Rather than being free, the registration enrolls the victim in a bogus \"secure dating\" service with recurring monthly charges, and the collected personal and financial data is also exposed to further exploitation. Unlike classic romance scams that focus on emotional manipulation and illicit transfers of money or investment, this scheme centers on harvesting identity data and generating recurring charges rather than the immediate extraction of funds.",
+      "redFlags": [
+        "A match insists you complete 'identity verification' through a link rather than the dating platform's own built-in safety tools",
+        "The 'verification' site asks for a credit card number as part of completing an identity check",
+        "You're encouraged to 'move to a safer platform' or a third-party verification site rather than staying on the dating app",
+        "Unexpected recurring monthly charges appear on your card statement from an unfamiliar 'secure dating' service after using a verification link"
+      ],
+      "realExamples": [
+        "The FBI issued alerts describing fraudsters who build rapport on dating apps, then direct victims to a third-party site offering identity verification, which instead leads to submission of credit card data and enrollment in a bogus 'secure dating' subscription service with recurring monthly charges.",
+        "Global Dating Insights reported in November 2025 that the FBI issued new alerts warning that online dating platforms are increasingly targeted by fraud schemes centered on fake identity-verification services rather than classic romance scams."
+      ],
+      "source": "Global Dating Insights, https://www.globaldatinginsights.com/featured/fake-verification-sites-and-scams-exploit-online-daters/",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Dating Websites",
+        "Encrypted Messaging Apps"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "166",
+      "slug": "trusted-person-cash-pickup-scam",
+      "title": "\"Trusted Person\" Cash Pickup Scam",
+      "summary": "Scammers create a fake emergency or fraud alert, then send an unwitting intermediary — like a rideshare driver or a fake \"government agent\" — to a victim's home to physically pick up cash, rather than asking for a wire transfer or gift cards.",
+      "category": "Phone Scam",
+      "firstReported": "2026-04-20",
+      "relatedScams": [
+        "Grandparent Emergency Scam",
+        "Gold Bar & Bulk Cash Courier Scam"
+      ],
+      "safetyTips": [
+        "Never withdraw cash in response to an unexpected call, text, or pop-up — legitimate businesses and agencies let you pay by credit or debit card",
+        "Hang up and independently verify any emergency claim by calling the family member or agency directly using a number you look up yourself",
+        "Don't click on computer or phone pop-ups claiming fraud alerts; contact your bank or Apple/Google directly through official channels",
+        "Never hand cash to a courier, rideshare driver, or anyone arriving at your home to 'collect a payment,' regardless of any code or ID they present",
+        "Talk to a trusted friend or family member before acting on any urgent payment demand"
+      ],
+      "datePublished": "2026-12-05T04:19:08.756Z",
+      "howItWorks": "The scam starts with either a panicked phone call claiming a family member is in an accident and urgently needs money, or a phone pop-up claiming fraudulent charges (such as on Apple Pay) with a toll-free number to call. Once the victim is on the phone, scammers keep them talking continuously to prevent them from hanging up and verifying the story with anyone else. The victim is instructed to withdraw a large sum of cash and then hand it over in person — not by mailing it or wiring it, but by giving it directly to someone who comes to their home or meets them nearby. In the reported cases, that pickup person was an Uber driver with no knowledge of the scam in one incident, and in another, someone posing as a \"government agent\" who offered a fake \"exclusive code\" as supposed proof of legitimacy to collect the cash at the victim's door.",
+      "redFlags": [
+        "Being told to withdraw a large amount of cash and hand it to a stranger in person",
+        "Being kept on the phone continuously so you can't verify the story with family or officials",
+        "A supposed 'government agent' or courier arriving at your home to collect a cash payment",
+        "An unexpected pop-up claiming fraudulent charges that directs you to call a toll-free number instead of your bank's official number",
+        "Urgency and pressure to resolve a 'fine' or emergency immediately with cash"
+      ],
+      "realExamples": [
+        "A Pennsylvania mother received a call claiming her out-of-state daughter had been in an accident and urgently needed $16,000; the cash was picked up by an Uber driver unknown to the victim while scammers kept her on the phone to prevent verification.",
+        "A Pennsylvania woman received an iPhone pop-up claiming fraudulent Apple Pay charges and directing her to call a toll-free number; she was instructed to withdraw $15,000 in cash, and a person posing as a government agent came to her home to collect it, offering a fake 'exclusive code' as proof of legitimacy.",
+        "The Pennsylvania Office of Attorney General reported that combined losses across the two cases exceeded $30,000."
+      ],
+      "source": "Pennsylvania Office of Attorney General, \"Attorney General Sunday Warns Pennsylvanians of Cash Scams Involving 'Trusted Person' Pickups,\" https://www.attorneygeneral.gov/taking-action/attorney-general-sunday-warns-pennsylvanians-of-cash-scams-involving-trusted-person-pickups/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Text Messages",
+        "Phone Pop-up Notifications"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "167",
+      "slug": "secret-sister-holiday-gift-exchange-pyramid-scheme",
+      "title": "\"Secret Sister\" Holiday Gift Exchange Pyramid Scheme",
+      "summary": "A viral social media invitation promises participants dozens of gifts in return for sending just one, but it's actually an illegal pyramid scheme that collects personal information and leaves most participants empty-handed.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-12-13",
+      "relatedScams": [
+        "Blessing Loom / Circle Game Chain Letter Scam",
+        "Fake Charity / Disaster Relief Scam"
+      ],
+      "safetyTips": [
+        "Do not provide your name, address, or any personal information to unfamiliar online gift exchange invitations",
+        "Remember that any exchange promising you'll receive more than you give by recruiting others is an illegal pyramid scheme",
+        "Warn friends and family not to participate if you see the invitation circulating on social media, since your information may already be attached to a sender's list",
+        "Report these posts to the platform and to the FTC or BBB Scam Tracker instead of forwarding them"
+      ],
+      "datePublished": "2026-12-05T22:54:50.353Z",
+      "howItWorks": "The scheme starts with a convincing invitation, either by email or social media, to sign up for a program where participants send one gift (often $10 or a bottle of wine/bourbon) to a stranger and are promised up to 36 gifts in return. To join, the sign-up process asks for the participant's name, address, and other personal information, plus contact details for a few friends or family members who are then recruited into the chain. New participants are told to mail gifts to strangers higher up the chain while recruiting others below them to keep the pyramid growing, but once people stop signing up, the gift supply dries up and most participants never receive what they were promised. Variations have included wine or bourbon swaps, \"Secret Santa Dog\" exchanges, and online lists where people submit emails to be matched with a stranger to \"pay it forward.\"",
+      "redFlags": [
+        "An invitation claiming you'll receive many gifts (sometimes up to 36) in exchange for sending just one",
+        "Requests to hand over your name, address, and the personal information of friends or family to join",
+        "Pressure to recruit more people into the exchange to keep the chain going",
+        "The offer spreads via unsolicited social media posts or forwarded emails rather than from people you actually know",
+        "Promises framed as a fun 'Secret Santa' tradition but structured like a recruitment-based chain letter"
+      ],
+      "realExamples": [
+        "BBB warning that a 'Secret Santa' gift exchange among online friends you haven't met is a pyramid scheme and illegal, started by a convincing invitation asking for personal information.",
+        "The 'Secret Sister' posts became popular on Facebook after a viral post promising participants up to 36 gifts in exchange for sending one gift valued at $10.",
+        "BBB's 2025 'naughty list' of holiday scams again flagged social media gift exchanges, including the older 'Secret Sister' version and newer wine or bourbon swap versions, as schemes that encourage people to share personal information and send money or gifts to strangers."
+      ],
+      "source": "Better Business Bureau, https://www.bbb.org/holiday/scams/secret-sister-gift-exchange and Chattanooga Times Free Press, https://www.timesfreepress.com/news/2025/dec/13/bbbs-naughty-list-highlights-the-top-12-holiday/",
+      "spreadPlatforms": [
+        "Social Media",
+        "Email",
+        "Facebook"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "168",
+      "slug": "abusive-undistributed-long-term-capital-gains-form-2439-tax-scam",
+      "title": "Abusive Undistributed Long-Term Capital Gains (Form 2439) Tax Scam",
+      "summary": "Fraudulent tax promoters are pushing taxpayers to file overstated or completely fabricated IRS Form 2439 claims — a legitimate form meant for shareholders of certain investment funds or real estate trusts — to generate bogus refundable tax credits.",
+      "category": "Government Scam",
+      "firstReported": "2026-03-05",
+      "relatedScams": [
+        "Fake IRS Tax Refund Scam",
+        "Ghost Tax Preparer Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Only file Form 2439 if you actually received one from a legitimate investment fund or real estate investment trust reporting your share of undistributed capital gains",
+        "Verify any organization issuing a Form 2439 is a real, IRS-recognized investment fund or REIT before claiming the credit",
+        "Use a trusted, credentialed tax professional rather than following promoter pitches for exotic credits",
+        "Report suspected abusive tax schemes and suspicious preparers to the IRS at IRS.gov/SubmitATip"
+      ],
+      "datePublished": "2026-12-06T03:50:38.509Z",
+      "howItWorks": "Form 2439, \"Notice to Shareholder of Undistributed Long-Term Capital Gains,\" is a real IRS form that lets shareholders of certain investment funds or real estate trusts claim a refundable credit for taxes already paid on undistributed capital gains. Promoters are now convincing taxpayers to file this form improperly, either overstating the credit amount or fabricating the claim entirely, sometimes attaching it to organizations that are not legitimate investment funds or real estate trusts at all. In some cases scammers falsely tie the fake claims to real, well-known organizations to make them look credible.",
+      "redFlags": [
+        "A tax preparer or promoter suggests filing Form 2439 even though you don't hold shares in an investment fund or real estate trust",
+        "The claim is linked to an organization you cannot verify is a legitimate investment fund or REIT",
+        "A fake claim is tied to the name of a real, well-known organization to appear legitimate",
+        "Overstated or fabricated Form 2439 claims that could lead to refund delays, audits, penalties, or enforcement action"
+      ],
+      "realExamples": [
+        "The IRS reported identifying schemes involving overstated or fabricated Form 2439 claims, including claims tied to organizations that are not legitimate investment funds or real estate trusts",
+        "The IRS said it has also seen fake claims falsely linked to real, well-known organizations",
+        "The scheme was added as item #6 on the IRS's 2026 Dirty Dozen list, replacing a prior entry on fuel tax credit concerns, after the agency saw a rise in fabricated or inflated Form 2439 filings"
+      ],
+      "source": "IRS Newsroom, \"Dirty Dozen tax scams for 2026: IRS reminds taxpayers to watch out for dangerous threats\" (IR-2026-30), https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+      "spreadPlatforms": [
+        "Tax Preparers/Promoters",
+        "Email",
+        "Social Media",
+        "In-Person Tax Filing Services"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "169",
+      "slug": "vacant-land-seller-impersonation-deed-fraud-scam",
+      "title": "Vacant Land & Seller Impersonation Deed Fraud Scam",
+      "summary": "Criminals impersonate the real owners of vacant land or mortgage-free homes using fake IDs, then \"sell\" the property out from under them to an unsuspecting buyer or real estate agent and disappear with the payment.",
+      "category": "Rental Scam",
+      "firstReported": "2023-12-01",
+      "relatedScams": [
+        "Fake Rental Listing Scam",
+        "Mortgage Closing Wire Fraud Scam",
+        "Home Title Lock Insurance Scam"
+      ],
+      "safetyTips": [
+        "Verify a seller's identity in person or via a live video call, and independently confirm property ownership through county recorder or tax assessor records rather than documents the seller provides",
+        "Be suspicious of any out-of-state or unreachable seller who pushes for a fast, below-market cash sale and refuses an in-person meeting or standard notarization",
+        "If you own vacant land, a second home, or other unoccupied property, sign up for free property/deed fraud alerts offered by many county recorder's offices",
+        "Contact the FBI, a title company, or local law enforcement immediately if a sale looks suspicious and before any money changes hands, since transactions can sometimes be halted if fraud is caught in time",
+        "Real estate agents and title companies should require robust identity verification and treat refusal to appear on video or insistence on a seller's own notary as a serious warning sign"
+      ],
+      "datePublished": "2026-12-06T23:03:07.010Z",
+      "howItWorks": "The FBI/IC3 describes this as an identity theft scheme in which criminals impersonate the owners of vacant property parcels and attempt to illegally sell the property without the owner's knowledge or consent. In Phase 1, criminals create fake drivers licenses and/or U.S. passports, Outlook email addresses, and VoIP phone numbers to impersonate landowners, obtaining the real owner's personal information through county or state public property websites, data brokers, stolen account information, phishing, or purchases from the dark web. In Phase 2, the criminals contact a local realtor and title company, pose as the property owner, and draft contracts to market and sell the parcel; in one case a fictitious deed was used to further convince realtors the sale was legitimate. Investigators say the scheme typically targets vacant land or unoccupied, lien-free property, often owned by someone who lives out of state and is unlikely to be checking on it regularly, since there is no one to \"ring the doorbell\" and ask questions. Fraudsters often offer the land below market value to push for a fast cash sale, use excuses like being abroad, hospitalized, or unable to appear on video, insist on using their own notary, and ask for proceeds to be split and wired to multiple bank accounts. Real owners usually only discover the fraud after the sale has already closed and the money is gone.",
+      "redFlags": [
+        "Seller claims to live out of state, abroad, or be hospitalized and refuses to appear in person or on video",
+        "Seller insists on using their own notary rather than one chosen by the title company or buyer",
+        "Property is vacant land, a vacation home, or unoccupied parcel with no mortgage or lien, priced below market to push a quick cash sale",
+        "Seller asks for proceeds to be split and wired to two or more different bank accounts",
+        "Communication happens only by phone, email, or text with no in-person contact and minimal paperwork to prove ownership"
+      ],
+      "realExamples": [
+        "The FBI's Newark Field Office reported that a vacant parcel of undeveloped property in Randolph, New Jersey was sold in December 2023 after a fraudster impersonated the owner, with the buyer's $140,000 payment split and wired to two different banks before the \"seller\" disappeared",
+        "FBI Newark Special Agent in Charge Jim Dennehy said reports of vacant land fraud had increased by 500 percent over the prior four years",
+        "The FBI/IC3 issued a June 2026 Public Service Announcement warning the public about criminals impersonating vacant property owners using fake IDs, Outlook email addresses, and VoIP phone numbers to market and sell parcels through local realtors and title companies",
+        "The American Land Title Association's 2026 survey found 59% of title firms encountered a seller impersonation attempt in the prior year, more than double the share reported in 2023, and FBI IC3 data showed real estate fraud complaints rose 32% from 2024 to 2025"
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3) PSA, https://www.ic3.gov/PSA/2026/PSA260616; ABC News, https://abcnews.com/US/fbi-warns-scammers-impersonating-landowners-sell-properties-unsuspecting/story?id=113218044",
+      "spreadPlatforms": [
+        "Email",
+        "Phone Calls",
+        "Online Real Estate Listings",
+        "Public Property Records Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "170",
+      "slug": "fake-private-equity-acquisition-offer-email-scam",
+      "title": "Fake Private Equity Acquisition Offer Email Scam",
+      "summary": "Small business owners are getting cold emails claiming a private equity firm or family office wants to buy their company, a pitch designed to harvest sensitive business data or extract upfront \"valuation\" fees rather than lead to any real sale.",
+      "category": "Investment Scam",
+      "firstReported": "2026-07-20",
+      "relatedScams": [
+        "Advance Fee Loan Scam",
+        "Phishing Email Scam"
+      ],
+      "safetyTips": [
+        "Verify any unsolicited acquisition inquiry by checking for a real firm website, professional staff listed on LinkedIn, and a corporate email domain that matches",
+        "Be wary of any buyer who refuses to identify themselves before getting you on a call or who immediately asks for confidential financial information",
+        "Never pay upfront for a \"valuation\" or due diligence report; a legitimate buyer identifies themselves under NDA before requiring any fees",
+        "Never share confidential financial information, system access, or other sensitive data based solely on an unsolicited acquisition email"
+      ],
+      "datePublished": "2026-12-06T23:05:45.787Z",
+      "howItWorks": "A small business owner receives an unsolicited email from someone with an impressive title claiming to represent a private equity group, family office, or unnamed \"client\" that is interested in acquiring businesses in the owner's industry. The message is templated and vague, offering a call but never naming an actual firm, fund, or buyer, and comes from a free email account or a recently registered domain rather than a verifiable corporate address. If the owner responds with interest, the scammer pursues different endgames: requesting sensitive financial or business data, demanding the owner pay for an \"independent valuation\" or due diligence report before a deal can proceed, or trying to gain access to business systems. Investigators have found some of these emails were even sent to businesses that had already closed or dissolved, showing the messages are blasted out indiscriminately rather than reflecting genuine acquisition interest.",
+      "redFlags": [
+        "No identifiable private equity firm, fund, or buyer is ever named in the email",
+        "The sender uses a free email account or a recently registered domain instead of a verifiable corporate address",
+        "Vague, templated language like \"a firm in our network\" or \"your industry\" with no specifics about the actual business",
+        "The pitch pivots to demanding payment for a \"valuation\" or due diligence report before any real offer is presented",
+        "Emails sent to businesses that have already closed or dissolved, suggesting mass, indiscriminate targeting"
+      ],
+      "realExamples": [
+        "ConsumerAffairs reported recipients who found the names, firms, or executives referenced in these acquisition emails did not exist, and others reported the emails targeting companies that had already dissolved"
+      ],
+      "source": "ConsumerAffairs: https://www.consumeraffairs.com/news/a-new-email-scam-is-targeting-small-business-owners-072026.html",
+      "spreadPlatforms": [
+        "Email"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "171",
+      "slug": "va-benefits-lookalike-phone-number-scam",
+      "title": "VA Benefits Lookalike Phone Number Scam",
+      "summary": "Scammers register phone numbers that look nearly identical to official VA benefits hotlines, banking on veterans misdialing a single digit and reaching a fraudulent call center instead.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-04",
+      "relatedScams": [
+        "\"Veterans Savings Program\" Postcard Scam",
+        "VA Disability Claims \"Pension Poaching\" Fee Scam"
+      ],
+      "safetyTips": [
+        "Only apply for VA benefits through VA.gov",
+        "Double-check any phone number for VA benefits character by character before dialing, or save the correct number from VA.gov in your contacts",
+        "Be wary if a postcard or offer tells you to contact them directly instead of referring you to the official VA website",
+        "Treat any request to pay money up front to get VA benefits as a red flag"
+      ],
+      "datePublished": "2026-12-08T05:30:54.028Z",
+      "howItWorks": "According to the FTC, scammers are now setting up phone numbers that look almost identical to real VA benefit hotlines, so that veterans who mistype or misdial the real number end up connecting to the scammer instead of the VA. In one documented case investigated by a local news I-Team, the real VA GI Bill hotline is 1-888-442-4551, while the fraudulent look-alike number is 1-888-442-4511. When reporters called the fake number, an AI assistant answered and offered a \"free medical device from the Medical Alert Center\" before asking for personal information. The FTC notes this works because scammers aren't reaching out to the victim first; instead they simply wait for someone to mistype the real hotline and have the fake number primed to answer and extract personal data or pressure the caller into paying upfront for benefits that are actually free. The FTC also warned about postcards advertising a \"veteran savings program\" that name real benefits like CHAMPVA or TRICARE for Life but tell recipients to call a phone number instead of going to the official VA website.",
+      "redFlags": [
+        "A phone number that is almost but not quite identical to the official VA hotline",
+        "An automated or AI assistant answering a government benefits line and immediately offering a free product or device",
+        "Being asked for personal information over a call you didn't intend to make",
+        "Any request to pay an upfront fee to receive or speed up VA benefits",
+        "A postcard or notice that names real benefits like CHAMPVA or TRICARE for Life but directs you to call a phone number instead of visiting the official VA website"
+      ],
+      "realExamples": [
+        "An Indiana television I-Team called a lookalike number (1-888-442-4511) for the VA GI Bill hotline and reached an AI assistant offering a free medical device from a 'Medical Alert Center' before being asked for personal information."
+      ],
+      "source": "WISH-TV, \"Fraudsters using fake hotline to steal VA benefits, FTC warns,\" https://www.wishtv.com/news/i-team/fraudsters-using-fake-hotline-to-steal-va-benefits-ftc-warns/",
+      "spreadPlatforms": [
+        "Phone",
+        "Social Media",
+        "Mail"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "172",
+      "slug": "fake-passport-renewal-website-scam",
+      "title": "Fake Passport Renewal Website Scam",
+      "summary": "Scammers build copycat websites that mimic the official travel.state.gov passport renewal page, charging travelers fake \"processing\" or \"expediting\" fees for a government application that is actually free.",
+      "category": "Government Scam",
+      "firstReported": "2026-10-21",
+      "relatedScams": [
+        "USCIS / Immigration Scam",
+        "Fake USPTO \"Trademark Verification Appointment\" Scam",
+        "Phishing Email Scam"
+      ],
+      "safetyTips": [
+        "Only use travel.state.gov to apply for, renew, or check the status of a U.S. passport",
+        "Remember the passport application form itself is free; the U.S. State Department never charges a fee to download or fill out passport forms",
+        "Double-check the website address before entering any personal or payment information, since copycat sites can closely resemble the real URL",
+        "Give yourself plenty of time before travel and check current processing times on travel.state.gov instead of searching for 'fast' third-party services",
+        "For passport photos, use a professional service like Walgreens or the post office rather than assembling your own application at home"
+      ],
+      "datePublished": "2026-12-08T05:33:05.434Z",
+      "howItWorks": "Travelers rushing to get a passport before an international trip search online and land on a third-party site designed to look like the real U.S. State Department passport portal. According to the BBB, these copycat sites have nothing to do with travel.state.gov, yet they charge visitors a fee just to access or fill out the passport application form, which is actually free to download directly from the government. The sites promise fast turnaround times and then take the traveler's money without ever delivering a passport, often disguising the charge as an \"expediting\" or \"processing\" fee.",
+      "redFlags": [
+        "A website charges a fee just to fill out or download the passport application form",
+        "The URL is not travel.state.gov or another .gov address and may closely resemble it, such as ending in '.com' instead of '.gov'",
+        "The site promises guaranteed fast turnaround for an extra 'expediting' or 'processing' fee",
+        "Urgent pressure to pay quickly because of an upcoming trip"
+      ],
+      "realExamples": [
+        "A consumer wrote to the BBB that they went to a site assuming it was travel.state.gov because it resembled the official site completely, including the URL, not noticing it ended in 'state.com' instead of 'state.gov'; they only realized it was fraudulent after submitting their application and payment, when the confirmation page language revealed the scam."
+      ],
+      "source": "Better Business Bureau / InvestigateTV via WFLX, https://www.wflx.com/2026/10/21/fake-passport-websites-are-charging-travelers-free-services/",
+      "spreadPlatforms": [
+        "Websites",
+        "Search Engine Ads",
+        "Social Media"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "173",
+      "slug": "ssa-pay-to-boost-benefit-increase-fee-scam",
+      "title": "SSA \"Pay-to-Boost\" Benefit Increase Fee Scam",
+      "summary": "Scammers offer to \"boost,\" \"unlock,\" or \"maximize\" a person's Social Security benefit amount in exchange for an upfront fee, even though SSA never increases benefits for payment.",
+      "category": "Government Scam",
+      "firstReported": "2026-09-21",
+      "relatedScams": [
+        "VA Disability Claims \"Pension Poaching\" Fee Scam",
+        "SSA Imposter Scam Using Real Employee Names and Fake Badges"
+      ],
+      "safetyTips": [
+        "Remember that SSA will never call to offer increased benefits in exchange for information or a fee from the claimant or beneficiary",
+        "Sign up for a personal my Social Security account at ssa.gov/myaccount to verify your earnings and monitor your benefits directly",
+        "Never pay a fee or provide personal information to anyone promising to raise your Social Security benefit",
+        "If you have questions about your benefits, hang up and call SSA directly at 1-800-772-1213",
+        "Report suspected scams at ssa.gov/scam rather than engaging with the offer"
+      ],
+      "datePublished": "2026-12-08T08:09:31.601Z",
+      "howItWorks": "According to an SSA payment scam alert, the scam usually begins with an unsolicited call, advertisement, letter, text, or social-media message claiming someone can \"boost,\" \"unlock,\" or \"maximize\" a person's Social Security benefits for an upfront fee. The victim receives an offer that appears to come from SSA to raise their benefit amount, and the pitch sounds legitimate because it often asks the person to first verify the benefits they currently receive, sometimes directing them to an official-looking website or form, before being told they must pay a processing or administrative fee to activate or process the increase. In reality, Social Security benefit amounts are calculated by law based on a person's earnings record and other factors, so they are not negotiated over the phone, and no one ever needs to claim the offer or pay fees to receive their correct benefit amount.",
+      "redFlags": [
+        "An unsolicited call, ad, letter, text, or social media message offers to increase your Social Security benefit amount",
+        "You're asked to pay a processing or administrative fee to \"unlock\" or \"claim\" a higher benefit",
+        "The offer asks you to first verify the benefits you currently receive before discussing the \"boost\"",
+        "You may be directed to an official-looking website or form to collect personal information, bank account details, or other PII"
+      ],
+      "realExamples": [
+        "An SSA September 21, 2026 payment scam alert describes victims receiving unsolicited calls, ads, letters, texts, or social-media messages claiming someone can boost, unlock, or maximize their Social Security benefit for an upfront fee.",
+        "The alert notes the offer often first asks the target to verify the benefits they currently receive, sometimes directing them to an official-looking website or form, making the pitch appear legitimate before the fee request."
+      ],
+      "source": "Social Security Administration Office of the Inspector General, https://oig.ssa.gov/scam-alerts/2026-09-21-don%E2%80%99t-pay-for-promises-of-increased-ssa-benefits/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Text Messages",
+        "Mail",
+        "Social Media",
+        "Online Advertisements"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "174",
+      "slug": "bogus-self-employment-tax-credit-scam",
+      "title": "Bogus \"Self-Employment Tax Credit\" Scam",
+      "summary": "Social media promoters and dishonest tax preparers falsely tell self-employed people and gig workers they can claim a huge \"Self-Employment Tax Credit\" worth up to $32,000 in COVID-19 relief money, but no such credit exists, and filing the claim triggers IRS review and risk.",
+      "category": "Government Scam",
+      "firstReported": "2025-02-27",
+      "relatedScams": [
+        "Fake IRS Tax Refund Scam",
+        "Ghost Tax Preparer Scam",
+        "Fake \"Tribal Tax Credit\" Scheme"
+      ],
+      "safetyTips": [
+        "Know that there is no broad \"Self-Employment Tax Credit\" — the real, narrower provision is the Credit for Sick Leave and Family Leave, available only for 2020 and 2021, not later tax years",
+        "Verify any credit promoted online directly through trusted sources like the IRS rather than trusting social media posts or promoters",
+        "Be aware that the IRS is closely reviewing claims filed under this provision, so filing such a claim is at the taxpayer's own risk",
+        "Follow trusted social media advice from the IRS, tax professionals, and other reputable sources rather than unverified posts"
+      ],
+      "datePublished": "2026-12-09T02:18:26.912Z",
+      "howItWorks": "Social media advice continues to circulate about a non-existent \"Self-Employment Tax Credit\" that's misleading taxpayers into filing false claims. Promoters market it as a way for self-employed people and gig workers to get big payments for the COVID-19 pandemic period. Similar to misleading marketing around the Employee Retention Credit, inaccurate information is circulated suggesting many people qualify for the tax credit and payments of up to $32,000 when they actually do not. In reality, the underlying credit being referred to in social media is not called the \"Self-Employment Tax Credit\" — it's a much more limited and technical credit called the Credits for Sick Leave and Family Leave. Many people simply do not qualify for these credits, and the IRS is closely reviewing claims coming in under this provision, so taxpayers filing claims do so at their own risk.",
+      "redFlags": [
+        "Promises of a specific, named \"Self-Employment Tax Credit\" worth up to $32,000",
+        "Claims that most self-employed people or gig workers automatically qualify, found mainly via social media",
+        "Comparisons or similarity to the earlier Employee Retention Credit hype used to suggest eligibility",
+        "Use of the name \"Self-Employment Tax Credit,\" which is not the name of any real credit"
+      ],
+      "realExamples": [
+        "Social media advice continues to circulate about a non-existent \"Self-Employment Tax Credit\" that's misleading taxpayers into filing false claims, with promoters marketing it as a way for self-employed people and gig workers to get big payments for the COVID-19 pandemic period, with inaccurate information suggesting many people qualify for payments of up to $32,000 when they actually do not."
+      ],
+      "source": "IRS, \"IR-2025-26: Dirty Dozen tax scams for 2025\" via GovDelivery, https://content.govdelivery.com/accounts/USIRS/bulletins/3d474dd",
+      "spreadPlatforms": [
+        "Social Media",
+        "Email",
+        "Word of Mouth via Tax Preparers"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "175",
+      "slug": "third-party-energy-supplier-switching-scam",
+      "title": "Third-Party Energy Supplier Switching Scam",
+      "summary": "Door-to-door and phone salespeople posing as representatives of a resident's regular utility trick or pressure people into switching to a third-party energy supplier, who then charges much higher rates than the actual utility.",
+      "category": "Government Scam",
+      "firstReported": "2025-06-12",
+      "relatedScams": [
+        "Utility Company Shutoff Scam",
+        "Solar / Clean Energy Home Improvement Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Never agree to switch your energy provider on the spot; ask for written information and take time to research the company first",
+        "Verify any salesperson's identity and company, and remember that Pepco, Washington Gas, and DC government will never send a representative to your door asking to check your bill",
+        "If you do a phone verification call to confirm a new contract, complete it alone without the salesperson present or coaching you",
+        "Check the return address on mailers to see whether they were actually sent by Pepco or Washington Gas before filling out any attached forms",
+        "Ask salespeople how long a cheaper rate will last, what the rate is after any introductory period, whether it's a term contract, and whether there's a cancellation fee",
+        "Report suspected deceptive or high-pressure sales tactics to the DC Office of the Attorney General's Office of Consumer Protection"
+      ],
+      "datePublished": "2026-12-09T07:39:27.430Z",
+      "howItWorks": "A salesperson for a company that is not the customer's regulated utility (such as Pepco or Washington Gas) shows up at the door, calls on the phone, sends mailers, or sets up a table at a community event like a farmers' market, and pressures or tricks the resident into agreeing to switch their electric or gas supplier. The salespeople often imply they work for or are affiliated with the actual utility company, rush the verification process, or coach the customer through the required independent confirmation call instead of letting them complete it on their own, all of which is against the rules for these sales. Once the switch goes through, the resident may find that the new third-party supplier charges significantly higher rates than their original utility, and canceling early can mean fees depending on the contract's terms.",
+      "redFlags": [
+        "A door-to-door, phone, or farmers'-market salesperson pressures you to switch energy suppliers on the spot",
+        "The salesperson won't clearly show a photo ID or identify their company, or claims to be from Pepco, Washington Gas, or DC government",
+        "You're coached or not allowed to complete the required independent verification call by yourself",
+        "Mailers labeled 'urgent' or designed to look like they are from Pepco or Washington Gas when they are not",
+        "Language implying you are 'obligated' to choose an energy provider"
+      ],
+      "realExamples": [
+        "The DC Office of the Attorney General reported receiving multiple reports of third-party energy companies visiting homes, calling residents, mailing brochures, and attending public events like farmers' markets to pressure or trick DC residents into switching suppliers.",
+        "The OAG noted that salespeople are legally required to identify themselves and their companies, present photo ID, and let customers complete verification calls independently — requirements the OAG said were often skipped."
+      ],
+      "source": "Office of the Attorney General for the District of Columbia, https://oag.dc.gov/release/attorney-general-schwalb-issues-alert-warn-dc",
+      "spreadPlatforms": [
+        "Door-to-Door Sales",
+        "Phone Calls",
+        "Direct Mail",
+        "In-Person Community Events"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "176",
+      "slug": "cash-app-money-flipping-scam",
+      "title": "Cash App \"Money Flipping\" Scam",
+      "summary": "Scammers on Instagram, Facebook groups, text messages, and comment sections promise to \"flip\" or multiply a small payment sent via Cash App into a much larger sum, then vanish once the larger payment is sent.",
+      "category": "Investment Scam",
+      "firstReported": "2026-08-04",
+      "relatedScams": [
+        "Ponzi Scheme",
+        "Blessing Loom / Circle Game Chain Letter Scam",
+        "Advance Fee Loan Scam"
+      ],
+      "safetyTips": [
+        "Treat any offer to multiply your money through a payment app as a scam — there is no legitimate version of 'send me money and I'll send more back'",
+        "Never send money to someone you only know through a social media DM, comment, or text message, even if they've already sent you a small 'test' payment",
+        "Remember that completed peer-to-peer payments generally can't be reversed by any app, so be cautious before sending",
+        "Turn on security lock and payment notifications so you have an extra beat before any payment goes out",
+        "If you've already paid, report it in Cash App, file a complaint with the FTC at reportfraud.ftc.gov, contact your bank, and report and block the scammer's social media accounts"
+      ],
+      "datePublished": "2026-12-10T06:33:02.549Z",
+      "howItWorks": "A message appears on social media, often an unsolicited DM, showing a screenshot of a large cash balance, with the sender claiming they can \"flip\" a small deposit into a much larger amount. Scammers find victims on Instagram, Facebook groups, through text messages, or in comment sections under financial content, promising guaranteed returns on a small investment. If the victim responds, the scammer builds credibility with edited screenshots of large balances and fake testimonials, then asks for a small test amount, such as $10, and actually sends back more, like $20, to build trust. Once trust is established, the scammer asks for a much larger amount, such as $200 or $500. After the victim sends the larger payment, the scammer blocks them and disappears. Because peer-to-peer payment apps are built for speed, completed authorized payments generally cannot be reversed by any app.",
+      "redFlags": [
+        "A stranger you don't follow offers to flip or multiply your money through a payment app",
+        "The offer includes screenshots of large cash balances as proof — these are typically faked in about 90 seconds",
+        "A small-test-first pattern, where the scammer actually sends you a small amount of real money first to build trust before asking for a much larger amount",
+        "Urgency tactics like 'only 3 spots left' or 'offer expires tonight'",
+        "Someone you've never done work for offers to send you money, then asks you to send money back"
+      ],
+      "realExamples": [
+        "Cash App's own safety page describes scammers finding victims 'on Instagram, Facebook groups (\"Cash App flips 2026\"), through text messages, or in comment sections under financial content' before using a small-test-first pattern — sending a small amount like $10 back as $20 to build trust — and then asking for a larger amount such as $200 or $500 before disappearing."
+      ],
+      "source": "Cash App (Block, Inc.) - https://cash.app/learn/protect-your-money/cash-flip-scams-what-you-need-to-know",
+      "spreadPlatforms": [
+        "Social Media",
+        "Instagram",
+        "Facebook",
+        "Text Messages"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "177",
+      "slug": "unclaimed-property-state-treasurer-impersonation-scam",
+      "title": "Unclaimed Property / State Treasurer Impersonation Scam",
+      "summary": "Scammers impersonate a state treasurer's office, telling victims they have unclaimed money or property waiting and demanding an upfront \"fee\" or \"verification stamp\" to release it.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-03",
+      "relatedScams": [
+        "Government Grant Scam",
+        "Fake Inheritance / Unclaimed Estate Phishing Scam",
+        "Lottery / Prize Notification Scam"
+      ],
+      "safetyTips": [
+        "Never pay a fee to claim unclaimed property — the state treasurer's office will never charge a fee to search for or claim unclaimed property",
+        "If you receive a notice like this, contact the treasurer's office before sending any payment",
+        "A few minutes of verification could protect you from fraud, so call the office directly to confirm before acting"
+      ],
+      "datePublished": "2026-12-11T08:19:49.972Z",
+      "howItWorks": "Scammers send notices that look official — using what appear to be official government seals, letterheads, and signatures — claiming the recipient has unclaimed funds or property waiting at the state treasury. To \"release\" the money, the victim is told to pay a fee for \"official regulatory verification stamps.\" In reality, the state treasurer's office will never charge a fee to search for or claim unclaimed property, and these notices are fake and not issued by the office.",
+      "redFlags": [
+        "Any request for payment or a fee for 'official regulatory verification stamps' to release unclaimed property",
+        "Notices requesting money (such as the reported $1,000 demand) claiming to be from a state treasurer's office",
+        "Official-looking notices using government seals, letterheads, and signatures that are not actually issued by the office"
+      ],
+      "realExamples": [
+        "Kansas State Treasurer Steven Johnson warned that residents reported receiving notices requesting $1,000 for 'official regulatory verification stamps,' using what appeared to be official government seals, letterheads, and signatures, despite the notices being fake and not issued by his office"
+      ],
+      "source": "Yahoo News / KSNW, \"Kansas state treasurer issues scam warning,\" https://www.yahoo.com/news/us/articles/kansas-state-treasurer-issues-scam-222003899.html",
+      "spreadPlatforms": [
+        "Robocalls",
+        "Text Messages",
+        "Email",
+        "Physical Mail",
+        "Social Media"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "178",
+      "slug": "cipa-website-wiretapping-demand-letter-scam",
+      "title": "CIPA Website \"Wiretapping\" Demand Letter Scam",
+      "summary": "Businesses and nonprofits are receiving threatening demand letters claiming their website's cookies, pixels, or chat tools violate California's wiretapping law, demanding quick payment to avoid a lawsuit.",
+      "category": "Government Scam",
+      "firstReported": "2026-09-17",
+      "relatedScams": [
+        "Negative Google Review Extortion Scam",
+        "Fake Business \"Annual Report\" Filing Notice Scam"
+      ],
+      "safetyTips": [
+        "Consult with legal counsel experienced in privacy and website-tracking litigation before responding or paying anything",
+        "Do not pay a demand letter simply because it threatens a lawsuit; verify the claim's legitimacy first",
+        "Monitor evolving state and federal website-privacy laws so you understand your actual compliance obligations",
+        "Report suspected fraudulent or abusive demand letters to your state Attorney General's Consumer Protection Division"
+      ],
+      "datePublished": "2026-12-11T12:06:59.627Z",
+      "howItWorks": "Senders target businesses and nonprofit organizations with letters alleging that their website violates the California Invasion of Privacy Act (CIPA) because it uses common website technologies such as cookies, pixels, analytics tools, and search bars. The letters often include screenshots of the recipient's own website along with a draft lawsuit complaint, and claim these ordinary tracking tools amount to unlawful \"wiretapping\" of visitors, demanding immediate payment to avoid litigation. The Texas Attorney General's office noted one serial sender of these letters, Vivek Shah, has already been declared a vexatious litigant and barred from filing new CIPA-related claims, suggesting many of these demands exaggerate or misrepresent an actual legal violation to pressure quick settlements.",
+      "redFlags": [
+        "Unsolicited letter demanding immediate payment to avoid a lawsuit over routine website features like cookies or a search bar",
+        "Letter includes screenshots of your own website and a pre-drafted legal complaint to create urgency",
+        "Sender claims common analytics or tracking tools constitute illegal 'wiretapping'",
+        "Pressure to pay quickly rather than go through normal legal discovery or court process",
+        "Sender has a history of mass-mailing similar demand letters to many businesses"
+      ],
+      "realExamples": [
+        "Texas businesses and nonprofits received demand letters alleging CIPA violations based on their use of cookies, pixels, analytics tools, and search bars, prompting a consumer alert from the Texas Attorney General",
+        "One serial CIPA plaintiff named in the alert, Vivek Shah, was declared a vexatious litigant and barred from filing new CIPA or related digital-privacy claims after sending numerous such demand letters"
+      ],
+      "source": "Texas Attorney General - https://www.texasattorneygeneral.gov/news/releases/consumer-alert-attorney-general-ken-paxton-warns-texans-scam-demand-letters-alleging-website-privacy",
+      "spreadPlatforms": [
+        "Postal Mail",
+        "Email"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "179",
+      "slug": "mobile-wallet-provisioning-add-my-card-otp-scam",
+      "title": "Mobile Wallet Provisioning / \"Add-My-Card\" OTP Scam",
+      "summary": "Scammers who already have your stolen card number trick you into handing over the one-time code your bank sends, then use it to load your card onto a mobile wallet on a phone they control — letting them spend your money both online and in stores while your physical card stays in your pocket.",
+      "category": "Phone Scam",
+      "firstReported": "2025-02-01",
+      "relatedScams": [
+        "\"Ghost Tapping\" Contactless Payment Scam",
+        "Smishing Text Message Scam",
+        "SIM Swap Scam"
+      ],
+      "safetyTips": [
+        "Never enter or forward a one-time verification code you did not personally request by starting the login or wallet-enrollment process yourself",
+        "If you get a text about your card or a wallet-enrollment code, contact your bank or credit union directly using the number on the back of your card, not any number or link in the text",
+        "Regularly review your mobile wallet's list of connected devices and your card transactions for unfamiliar activity",
+        "If you receive an unsolicited mobile-wallet verification code, immediately call your financial institution to lock the card and have unauthorized wallet tokens revoked, not just the physical card replaced"
+      ],
+      "datePublished": "2026-12-12T08:33:21.570Z",
+      "howItWorks": "Criminals, often China-based SMS/iMessage phishing operations, first obtain stolen card numbers and send victims a fake \"fraud alert\" or delivery/toll text via iMessage or RCS (which bypasses carrier spam filters) that leads to a fake bank site. There, the victim re-enters or confirms their card details. The scammers then feed that card data into a phishing kit that generates a fabricated card image and attempts to enroll it in Apple Pay, Google Pay, or another mobile wallet on a device the scammer physically controls. Because mobile wallet providers require verification, the victim's real bank automatically sends a one-time passcode to confirm the new wallet enrollment; the scam text or fake site prompts the victim to type that code in, believing it verifies their identity or stops the \"fraud,\" when it actually authorizes the criminal's phone to use the card. Crucially, the card still works normally in the victim's own wallet, so the theft can go unnoticed for days while the criminal's device is used for in-person \"tap to pay\" purchases and online spending sprees.",
+      "redFlags": [
+        "An unexpected text claiming to be your bank or credit union that asks you to \"verify\" by replying with or entering a one-time code",
+        "A one-time passcode message mentions adding a card to a mobile wallet (Apple Pay/Google Pay) when you never initiated that action",
+        "The text arrives via iMessage/RCS from an unknown sender, often with a link to a site mimicking your bank's login page",
+        "A message creates urgency about fraud or a blocked transaction to pressure you into acting before you can verify independently",
+        "Your bank later claims the charges are \"card-present\" and therefore your fault, even though your physical card never left your possession"
+      ],
+      "realExamples": [
+        "Security researchers tracking China-based SMS phishing groups found stolen payment card data converted into Apple Pay and Google Pay wallets on criminal-controlled devices within about 10 days of phishing, after victims supplied the bank's one-time verification code.",
+        "A consumer protection write-up described a victim whose debit card remained in her physical wallet while fraudulent charges occurred, with her credit union initially denying the claim by saying she had \"authorized\" the transactions by typing in the code.",
+        "A 2026 consumer advisory explained that because the stolen card is enrolled on a separate device, the legitimate cardholder's own mobile wallet keeps working normally, masking the fraud until the account statement is reviewed."
+      ],
+      "source": "Krebs on Security, https://krebsonsecurity.com/2025/02/how-phished-data-turns-into-apple-google-wallets/",
+      "spreadPlatforms": [
+        "Text Messages",
+        "iMessage",
+        "RCS/Android Messages",
+        "Phishing Websites"
       ],
       "isAIDiscovered": true
     }
