@@ -1,6 +1,6 @@
 {
-  "version": 147,
-  "lastUpdated": "2026-12-11T12:07:14.282Z",
+  "version": 148,
+  "lastUpdated": "2026-12-12T08:33:40.039Z",
   "reports": [
     {
       "id": "1",
@@ -6879,6 +6879,47 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "179",
+      "slug": "mobile-wallet-provisioning-add-my-card-otp-scam",
+      "title": "Mobile Wallet Provisioning / \"Add-My-Card\" OTP Scam",
+      "summary": "Scammers who already have your stolen card number trick you into handing over the one-time code your bank sends, then use it to load your card onto a mobile wallet on a phone they control — letting them spend your money both online and in stores while your physical card stays in your pocket.",
+      "category": "Phone Scam",
+      "firstReported": "2025-02-01",
+      "relatedScams": [
+        "\"Ghost Tapping\" Contactless Payment Scam",
+        "Smishing Text Message Scam",
+        "SIM Swap Scam"
+      ],
+      "safetyTips": [
+        "Never enter or forward a one-time verification code you did not personally request by starting the login or wallet-enrollment process yourself",
+        "If you get a text about your card or a wallet-enrollment code, contact your bank or credit union directly using the number on the back of your card, not any number or link in the text",
+        "Regularly review your mobile wallet's list of connected devices and your card transactions for unfamiliar activity",
+        "If you receive an unsolicited mobile-wallet verification code, immediately call your financial institution to lock the card and have unauthorized wallet tokens revoked, not just the physical card replaced"
+      ],
+      "datePublished": "2026-12-12T08:33:21.570Z",
+      "howItWorks": "Criminals, often China-based SMS/iMessage phishing operations, first obtain stolen card numbers and send victims a fake \"fraud alert\" or delivery/toll text via iMessage or RCS (which bypasses carrier spam filters) that leads to a fake bank site. There, the victim re-enters or confirms their card details. The scammers then feed that card data into a phishing kit that generates a fabricated card image and attempts to enroll it in Apple Pay, Google Pay, or another mobile wallet on a device the scammer physically controls. Because mobile wallet providers require verification, the victim's real bank automatically sends a one-time passcode to confirm the new wallet enrollment; the scam text or fake site prompts the victim to type that code in, believing it verifies their identity or stops the \"fraud,\" when it actually authorizes the criminal's phone to use the card. Crucially, the card still works normally in the victim's own wallet, so the theft can go unnoticed for days while the criminal's device is used for in-person \"tap to pay\" purchases and online spending sprees.",
+      "redFlags": [
+        "An unexpected text claiming to be your bank or credit union that asks you to \"verify\" by replying with or entering a one-time code",
+        "A one-time passcode message mentions adding a card to a mobile wallet (Apple Pay/Google Pay) when you never initiated that action",
+        "The text arrives via iMessage/RCS from an unknown sender, often with a link to a site mimicking your bank's login page",
+        "A message creates urgency about fraud or a blocked transaction to pressure you into acting before you can verify independently",
+        "Your bank later claims the charges are \"card-present\" and therefore your fault, even though your physical card never left your possession"
+      ],
+      "realExamples": [
+        "Security researchers tracking China-based SMS phishing groups found stolen payment card data converted into Apple Pay and Google Pay wallets on criminal-controlled devices within about 10 days of phishing, after victims supplied the bank's one-time verification code.",
+        "A consumer protection write-up described a victim whose debit card remained in her physical wallet while fraudulent charges occurred, with her credit union initially denying the claim by saying she had \"authorized\" the transactions by typing in the code.",
+        "A 2026 consumer advisory explained that because the stolen card is enrolled on a separate device, the legitimate cardholder's own mobile wallet keeps working normally, masking the fraud until the account statement is reviewed."
+      ],
+      "source": "Krebs on Security, https://krebsonsecurity.com/2025/02/how-phished-data-turns-into-apple-google-wallets/",
+      "spreadPlatforms": [
+        "Text Messages",
+        "iMessage",
+        "RCS/Android Messages",
+        "Phishing Websites"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
