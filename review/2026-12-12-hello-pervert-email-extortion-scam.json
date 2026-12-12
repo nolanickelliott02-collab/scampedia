@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "179",
+    "slug": "hello-pervert-email-extortion-scam",
+    "title": "\"Hello Pervert\" Email Extortion Scam",
+    "summary": "A mass-distributed blackmail email claims hackers recorded you visiting porn sites and will send the \"evidence\" to your contacts unless you pay a Bitcoin ransom. AARP has named it one of the top scams to watch for in 2026.",
+    "category": "Phone Scam",
+    "firstReported": "2018-07-01",
+    "relatedScams": [
+      "Sextortion Scam",
+      "Phishing Email Scam",
+      "Negative Google Review Extortion Scam"
+    ],
+    "safetyTips": [
+      "Do not reply, pay, or click any links in the email — treat it as empty extortion",
+      "Check if your email/password appear in known data breaches (the password shown is from an old leak, not proof of hacking)",
+      "Change passwords and enable two-factor authentication on important accounts as a precaution",
+      "Report the email as phishing/spam to your email provider and delete it",
+      "Never send cryptocurrency to anonymous threats; legitimate law enforcement does not operate this way"
+    ],
+    "datePublished": "2026-12-12T08:31:48.430Z",
+    "howItWorks": "Victims receive an email, often starting with the greeting \"hello pervert,\" claiming the sender has hacked their computer or phone and installed spyware. This traditional scam involves a hacker who claims to have gained access to your computer and recorded you visiting porn sites. Criminals email to say they've hacked your computer and recorded you visiting porn sites. If you don't pay them, they'll share evidence of your naughty behavior with your email contact list. To appear credible, the message often includes a real (usually old, breached) password belonging to the recipient, and demands payment in cryptocurrency within a short deadline, threatening to send the supposed footage to everyone in the victim's address book.",
+    "redFlags": [
+      "Email greeting or subject line starts with an insulting, shaming phrase like \"hello pervert\"",
+      "Claims hackers recorded you through your webcam or tracked your browsing history",
+      "Demands payment only in Bitcoin or other cryptocurrency within a strict deadline",
+      "Includes an old or breached password as \"proof\" of access",
+      "Threatens to email the content to your entire contact list if you don't pay"
+    ],
+    "realExamples": [
+      "AARP's 2026 scam forecast lists \"Hello pervert\" emails alongside employment, recovery, digital arrest, and romance scams as top threats for the coming year.",
+      "AARP New York describes the pattern: the scammer addresses the victim as \"hello pervert,\" claims to have recorded them visiting porn sites, and threatens to tell loved ones about the supposed habit unless paid.",
+      "Security researchers have tracked the \"Hello Pervert\" template as a widely reported, recurring mass-email campaign demanding payment in untraceable cryptocurrency."
+    ],
+    "source": "AARP, https://www.aarp.org/money/scams-fraud/biggest-scams-to-watch-for-2026/",
+    "spreadPlatforms": [
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Tech Scam",
+    "suggestedAliases": [
+      "Sextortion Email Scam",
+      "I Know What You're Doing On Your Computer Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is a specific email blackmail pattern (fake webcam/porn-site hacking claims with crypto ransom demands) distinct from the existing 'Sextortion Scam' (categorized under Romance Scam, implying real/coerced intimate images from a relationship) and 'Video Call Deepfake Extortion Scam' (which involves fabricated video). The source explicitly frames it as an old scam resurfacing with new twists, named by AARP as a 2026 trend, but its mechanics (mass email, fake hack claim, old breached password, Bitcoin demand) are a specific known pattern that may overlap conceptually with Sextortion Scam, so it's best treated as a known-variant warranting review for duplication."
+  },
+  "queuedAt": "2026-12-12T08:31:55.827Z"
+}
