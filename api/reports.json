@@ -1,6 +1,6 @@
 {
-  "version": 148,
-  "lastUpdated": "2026-12-12T08:33:40.039Z",
+  "version": 149,
+  "lastUpdated": "2026-12-13T06:46:06.060Z",
   "reports": [
     {
       "id": "1",
@@ -6918,6 +6918,46 @@
         "iMessage",
         "RCS/Android Messages",
         "Phishing Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "180",
+      "slug": "unauthorized-aca-obamacare-plan-switching-broker-fraud",
+      "title": "Unauthorized ACA/Obamacare Plan-Switching Broker Fraud",
+      "summary": "Rogue insurance agents and brokers access consumers' Affordable Care Act marketplace accounts and enroll them in new plans or switch their existing coverage without consent, collecting fraudulent commissions and sometimes triggering surprise tax bills or loss of access to doctors.",
+      "category": "Government Scam",
+      "firstReported": "2025-12-10",
+      "relatedScams": [
+        "Medicare / Health Insurance Scam",
+        "Impersonation Credit Repair Scheme (Fake Debt Collector/Creditor)"
+      ],
+      "safetyTips": [
+        "Check your ACA marketplace account directly at Healthcare.gov (or your state exchange) regularly during and after open enrollment to confirm your plan hasn't changed",
+        "If you use a broker, verify their license and ask for everything in writing before agreeing to any plan change",
+        "Review any new insurance card, bill, or tax form carefully, and report unrecognized plans or changes to the marketplace call center or your state insurance commissioner immediately",
+        "Report suspected unauthorized enrollment or switching to CMS/Healthcare.gov"
+      ],
+      "datePublished": "2026-12-13T06:45:34.547Z",
+      "howItWorks": "Licensed or rogue brokers use their access to ACA marketplace applications — including by getting on three-way calls with consumers and the marketplace, or by submitting new applications pretending to be the consumer — to look up consumers' personal information and either enroll them in a plan they never requested or switch them from their existing marketplace plan to a different one, all without the person's knowledge. This is often done purely to generate a new sales commission or to claim government subsidy payments tied to the policy. Victims typically discover the fraud when they try to use their insurance and find a different doctor network, get a bill for a plan they never signed up for, or face a tax bill because they were improperly enrolled with subsidies they didn't qualify for. Despite rules that took effect in mid-2024 meant to stop unauthorized changes, investigators and consumers report it is still happening, including cases where a policy gets switched multiple times in a single year.",
+      "redFlags": [
+        "You receive insurance cards, bills, or tax documents for a marketplace health plan you never signed up for or agreed to switch to",
+        "Your ACA coverage or doctor network changes without you contacting an agent or the marketplace yourself",
+        "Your records show being accessed or changed by multiple agents, sometimes on the same day, even after rules on plan-switching went into effect",
+        "A marketplace representative verifies your identity using only publicly available information like your name, date of birth, and address"
+      ],
+      "realExamples": [
+        "A Florida resident told KFF Health News his ACA insurance plan was changed multiple times in one year without his permission, and during a call to sort it out a marketplace representative was heard \"opening a new policy without my consent.\"",
+        "A Florida-based agent said he filed dozens of complaints showing clients' records being accessed or changed by multiple agents, sometimes on the same day, including one case where three marketplace applications were tied to one client's name with other agents changing his coverage and including false income information that the client never agreed to.",
+        "By October 2024, following consumer complaints, CMS suspended about 850 insurance brokers over questions about whether they had been involved with unauthorized enrollment; all were eventually reinstated."
+      ],
+      "source": "KFF Health News, https://kffhealthnews.org/insurance/obamacare-aca-fraud-gao-enrollment-marketplace-brokers/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Door-to-Door",
+        "Text Messages",
+        "Online Ads",
+        "Fake Websites"
       ],
       "isAIDiscovered": true
     }
