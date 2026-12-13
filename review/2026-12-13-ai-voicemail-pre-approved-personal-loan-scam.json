@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "180",
+    "slug": "ai-voicemail-pre-approved-personal-loan-scam",
+    "title": "AI Voicemail \"Pre-Approved\" Personal Loan Scam",
+    "summary": "Scammers are using AI-generated voices and cheap internet calling services to flood phones with professional-sounding voicemails about \"pre-approved\" personal loans, then charging upfront fees or stealing banking logins once victims call back. A new BBB study found reports of these loan scams jumped over 500% in just two years.",
+    "category": "Investment Scam",
+    "firstReported": "2026-12-04",
+    "relatedScams": [
+      "Advance Fee Loan Scam",
+      "Fake Loan Approval/Follow-Up Text Scam"
+    ],
+    "safetyTips": [
+      "Never call back a number from an unsolicited loan voicemail or text; verify any lender directly through its official, independently-looked-up phone number or website",
+      "Legitimate lenders do not require upfront fees, gift cards, or your online banking password to disburse a loan",
+      "Research any lender on BBB.org before providing personal or financial information",
+      "Let unknown numbers go to voicemail and don't engage with automated or AI-sounding pre-approval messages",
+      "Report loan scam calls and texts to BBB Scam Tracker and the FTC"
+    ],
+    "datePublished": "2026-12-13T06:44:27.611Z",
+    "howItWorks": "Fraudsters blast out large volumes of calls and near-identical voicemails using AI voice generation and inexpensive internet calling platforms, claiming the recipient was \"pre-approved\" for a personal loan or had recently explored a credit card or loan offer. The voicemail creates urgency, warning the pre-approval will expire if the person doesn't call back quickly. When the victim calls the number back, they are walked through what sounds like a professional lending process complete with a fake loan application number and repayment terms. Once the victim agrees to the \"loan,\" the scammer asks for an upfront fee, gift cards, or online banking sign-in credentials to \"send the money,\" and may invent new reasons the loan stalled to extract additional payments. Some callers already know the victim's address or the last four digits of their Social Security number, likely obtained from a prior data breach, which makes the pitch feel more credible.",
+    "redFlags": [
+      "Unexpected calls, texts, or voicemails about a loan or pre-approval you don't remember applying for",
+      "Multiple different phone numbers calling about the same supposed loan",
+      "Pressure to act quickly before a \"pre-approval\" expires",
+      "Requests to pay an upfront fee, gift cards, or provide online banking sign-in information to \"finish\" the loan",
+      "A caller who already knows your address or partial Social Security number from a data breach"
+    ],
+    "realExamples": [
+      "A Texas woman was offered an $8,000 loan, gave the caller her bank login as instructed, and lost more than $2,000 before realizing it was a scam, as reported to BBB.",
+      "An Illinois man received a voicemail saying he had been exploring a new credit card or personal loan and was eligible to borrow up to $48,000 at roughly 5.79% interest.",
+      "BBB Scam Tracker received 1,431 loan scam reports in 2024 and 8,673 in just the first ten months of 2026, with victims losing a median of about $970 to $900 per incident."
+    ],
+    "source": "Better Business Bureau / Times Republican, https://www.timesrepublican.com/uncategorized/2026/12/new-bbb-study-finds-scammers-using-ai-generated-voicemails",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Voicemail",
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Advance Fee Loan Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Investment Scam",
+    "suggestedAliases": [
+      "AI Voicemail Loan Pre-Approval Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.6,
+    "reasoning": "This is fundamentally the same upfront-fee/credential-theft personal loan scam already covered by 'Advance Fee Loan Scam' and overlaps with 'Fake Loan Approval/Follow-Up Text Scam'; the AI-generated voicemail delivery method and BBB statistics are a notable twist but not a structurally new scam pattern, so it reads as a known-variant rather than a distinct entry."
+  },
+  "queuedAt": "2026-12-13T06:44:33.219Z"
+}
