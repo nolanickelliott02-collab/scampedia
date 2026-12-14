@@ -1,0 +1,58 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "176",
+    "slug": "state-attorney-general-gift-card-impersonation-text-scam",
+    "title": "State Attorney General Gift Card Impersonation Text Scam",
+    "summary": "Scammers send text messages pretending to be a state Attorney General, pressuring recipients to buy gift cards and send photos of the card numbers and redemption codes to \"resolve\" a supposed legal matter.",
+    "category": "Government Scam",
+    "firstReported": "2026-08-03",
+    "relatedScams": [
+      "FTC Official Impersonation Bitcoin ATM Scam",
+      "Government Grant Scam",
+      "Phantom Debt Collector Scam"
+    ],
+    "safetyTips": [
+      "Remember that no government official will ever ask you to pay a fine, fee, or settlement using gift cards",
+      "Never purchase gift cards or share gift card numbers/redemption codes in response to an unexpected or unsolicited text, call, or email",
+      "Independently verify any claimed communication from a government office by calling the agency's official published phone number, not one provided in the suspicious message",
+      "If you receive such a message, report it to your local police and to the Attorney General's office",
+      "If you already sent gift card information, contact your financial institution immediately, as funds may sometimes be recovered quickly"
+    ],
+    "datePublished": "2026-12-09T07:45:00.644Z",
+    "howItWorks": "A criminal sends an unsolicited text message falsely claiming to be the state's Attorney General (in this case, Hawaii AG Anne Lopez), creating a false sense of urgency around some kind of legal or financial issue. The scammer then instructs the target to purchase gift cards and send photographs of the cards along with their redemption codes directly by text message, allowing the scammer to drain the card's value immediately and remotely, without ever meeting the victim or using a traceable payment method.",
+    "redFlags": [
+      "A text message claiming to be from the Attorney General or another high-ranking public official",
+      "A request to purchase gift cards and send photos of the card numbers or redemption codes",
+      "Pressure to act quickly to resolve an unspecified legal or financial problem",
+      "Communication only through text message, email, or other unofficial channels rather than official mail or scheduled calls",
+      "Requests to send money through text, email, or informal messaging rather than official government payment portals"
+    ],
+    "realExamples": [
+      "Hawaii's Department of the Attorney General warned that an individual received text messages from someone falsely claiming to be Attorney General Anne Lopez instructing them to buy gift cards and send photos of the cards and redemption codes, though the victim was able to work with their financial institution to recover the funds.",
+      "A related, earlier Hawaii AG alert described scammers impersonating Attorney General investigators by phone, telling victims they were under criminal investigation and could avoid arrest by immediately paying a fine through a money transfer app, sometimes spoofing real department phone numbers and using real employee names."
+    ],
+    "source": "Hawaii Office of the Governor / Department of the Attorney General, \"2026-49 Department of the Attorney General Warns Public of Gift Card Scam Impersonating the Attorney General,\" https://governor.hawaii.gov/newsroom/2026-49-department-of-the-attorney-general-warns-public-of-gift-card-scam-impersonating-the-attorney-general/",
+    "spreadPlatforms": [
+      "Text Messages",
+      "Phone Calls",
+      "Email"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Senior U.S. Official Impersonation Messaging Scam",
+    "novelty": "known-variant",
+    "severity": "low",
+    "urgency": "low",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [],
+    "focusesOnUS": true,
+    "confidence": 0.75,
+    "reasoning": "This is a government-official impersonation gift-card scam, closely matching the existing \"Senior U.S. Official Impersonation Messaging Scam\" and general pattern of gift-card impersonation scams already covered (e.g., Boss/CEO Gift Card Impersonation, FTC Official Impersonation). The core mechanism—official impersonation via text urging gift card purchase and code photos—is not substantively new, just a different official (state AG) and location (Hawaii)."
+  },
+  "queuedAt": "2026-12-09T07:45:06.806Z"
+}

@@ -1,0 +1,62 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "165",
+    "slug": "ai-generated-fake-damage-photo-refund-fraud",
+    "title": "AI-Generated Fake Damage Photo Refund Fraud",
+    "summary": "Buyers on online marketplaces and small e-commerce sites use AI image generators to fabricate convincing photos of \"damaged\" or \"broken\" products, then message the seller directly to demand a refund without returning the item.",
+    "category": "Shopping Scam",
+    "firstReported": "2025-12-01",
+    "relatedScams": [
+      "Online Marketplace Buyer Scam",
+      "AI-Generated Fake Review Scam",
+      "Accidental Payment App Refund Scam"
+    ],
+    "safetyTips": [
+      "Always require formal return/claim processes through the platform rather than approving refunds based on photos sent via direct message",
+      "Ask for multiple angles, close-up shots, a video, or the item's packaging before approving any damage-based refund, and check photo metadata when possible",
+      "Require the damaged item to be shipped back before refunding whenever your policies allow it",
+      "Compare claimed damage against the real materials and construction of your product; AI-generated fakes often get physical details wrong",
+      "Report suspected AI-manipulated refund claims to the marketplace or payment platform and keep records in case the same buyer targets other sellers"
+    ],
+    "datePublished": "2026-12-02T14:21:23.410Z",
+    "howItWorks": "A customer completes a legitimate purchase from a small business, independent seller, or marketplace storefront (eBay, Etsy, direct e-commerce sites, even restaurants). After receiving the item in good condition, the buyer uses an AI image generator to create a fake photo showing the product shattered, spilled, or otherwise destroyed, then sends it directly to the seller via private message rather than opening a formal platform claim, pressuring them into issuing a refund without requiring the item to be returned. Because sellers with \"refund without return\" policies often approve claims quickly to maintain good ratings and avoid disputes, scammers can repeat the tactic across multiple sellers with little risk, profiting even if only a fraction of attempts succeed. Small businesses are especially vulnerable because they lack the staff, time, or forensic tools that larger retailers use to detect AI manipulation in submitted images.",
+    "redFlags": [
+      "Refund request sent as a direct message or email instead of through the platform's official item-not-as-described or damage claim process",
+      "Photo shows damage that seems physically implausible, such as broken fragments that don't match the actual shape/material of the product, or mismatched packaging and branding",
+      "Buyer refuses or stops responding when asked for additional photos, video, or the item's packaging from a different angle",
+      "Pressure to issue a fast refund without requiring the product to be shipped back",
+      "Same buyer pattern reported by multiple sellers for the same type of damage claim"
+    ],
+    "realExamples": [
+      "A ceramics business owner, Naetive Studio's founder, said she received a refund request with a suspected AI-generated photo of her handmade mugs \"broken\" in a way that didn't physically match how the mugs were actually constructed.",
+      "Trading card sellers on eBay warned each other after a buyer used AI to fake images of a graded card supposedly shattered in transit, then tried the same tactic against multiple sellers, sending the images via direct message instead of opening a formal claim.",
+      "Fraud-prevention company Forter identified an operation that submitted over $1 million in attempted refund claims using AI-altered photos of damaged home goods, and separately estimated claims involving AI-manipulated images rose over 15% globally year over year."
+    ],
+    "source": "Digital Trends, https://www.digitaltrends.com/computing/scammers-are-using-ai-to-invent-damaged-goods-and-demand-real-refunds/",
+    "spreadPlatforms": [
+      "Online Marketplace (eBay, Etsy)",
+      "E-commerce Websites",
+      "Email",
+      "Direct Message"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "AI Refund Fraud",
+      "AI-Altered Damage Photo Scam"
+    ],
+    "focusesOnUS": false,
+    "confidence": 0.65,
+    "reasoning": "This describes AI-generated fake damage photos used to extract refunds from sellers (ceramics, trading cards, food/delivery businesses, even insurance claims), which is conceptually similar to the existing 'AI-Manipulated Airbnb Damage Claim Scam' and 'AI-Generated Fake Review Scam' but applies the AI-fabricated-evidence tactic specifically to product refund fraud rather than rental damage deposits or reviews, making it a distinct variant within the broader AI-fabricated-evidence scam family. The source is international (BBC, Gulf News, Wired) with no clear US focus, and reports attempted losses exceeding $1 million in one case, but doesn't confirm actual payouts, indicating medium severity/urgency."
+  },
+  "queuedAt": "2026-12-02T14:21:29.817Z"
+}

@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "173",
+    "slug": "whatsapp-investment-club-ai-crypto-scam",
+    "title": "WhatsApp \"Investment Club\" AI Crypto Scam",
+    "summary": "Scammers lure U.S. investors via social media ads into exclusive-sounding \"investment clubs\" run on WhatsApp, where fake \"professor\" and \"assistant\" personas use AI-generated tips to build trust before steering victims into bogus crypto trading platforms and fake token offerings.",
+    "category": "Investment Scam",
+    "firstReported": "2025-12-22",
+    "relatedScams": [
+      "Pig Butchering Scam",
+      "Fake Trading App Scam",
+      "Crypto Investment Scam"
+    ],
+    "safetyTips": [
+      "Never rely solely on investment advice or tips shared in a group chat, especially from people you've never met in person",
+      "Independently verify any investment platform or professional's registration using the SEC's Investor.gov or FINRA's BrokerCheck before depositing any money",
+      "Be skeptical of any crypto platform or token offering promoted inside a group chat that claims special 'government licenses' or guarantees profits",
+      "If you're ever asked to pay a fee to unlock a withdrawal, stop immediately and report it â€” legitimate platforms don't charge fees to release your own money"
+    ],
+    "datePublished": "2026-12-08T05:34:53.666Z",
+    "howItWorks": "Fraudsters place ads on popular social media platforms inviting people to join an \"investment club\" that operates primarily through WhatsApp group chats. Inside the chat, scammers posing as financial professionals (often using \"professor\" and \"assistant\" personas) post supposedly AI-generated investment tips and fabricated success stories to build members' confidence and simulate a track record of consistent profits, even though no real trading ever takes place. Once trust is established, the group directs members to open accounts and deposit funds on purported crypto asset trading platforms that falsely claim to hold government licenses, and may also pitch fake \"security token offerings\" for new crypto assets. Victims' money is then misappropriated, and additional fees — such as fake \"loan repayments,\" \"investigation\" fees, or \"expedited withdrawal\" charges — are often demanded before any withdrawal is allowed.",
+    "redFlags": [
+      "Unsolicited invitation via social media ad to join an exclusive 'investment club' group chat on WhatsApp or similar apps",
+      "Group chat 'leaders' or 'professors' you don't know personally offering stock or crypto tips and claiming consistent, suspiciously high profits",
+      "Trading platforms or token offerings pushed by the group that claim government licenses but aren't registered with the SEC",
+      "Pressure to pay extra 'fees' (loan repayment, investigation fee, expedited withdrawal fee) before you can withdraw your funds"
+    ],
+    "realExamples": [
+      "The SEC charged crypto trading platforms Morocoin Tech Corp., Berge Blockchain Technology, and Cirkor Inc., along with investment clubs AI Wealth Inc., Lane Wealth Inc., AI Investment Education Foundation Ltd., and Zenith Asset Tech Foundation, alleging they defrauded retail investors out of more than $14 million in an investment confidence scheme run from January 2024 to January 2025.",
+      "According to the SEC complaint, the WhatsApp groups were fronted by 'professor' and 'assistant' personas who filled the chats with AI-generated investment tips before directing members to fund accounts on the fake trading platforms, which falsely claimed to hold government licenses and offered fake 'security token offerings.'"
+    ],
+    "source": "SEC.gov Press Release 2025-144, https://www.sec.gov/newsroom/press-releases/2025-144-sec-charges-three-purported-crypto-asset-trading-platforms-four-investment-clubs-scheme-targeted",
+    "spreadPlatforms": [
+      "WhatsApp",
+      "Social Media",
+      "Messaging Apps"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Pig Butchering Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Investment Scam",
+    "suggestedAliases": [
+      "Investment Club Crypto Scam",
+      "AI-Generated Investment Tips Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.4,
+    "reasoning": "This SEC-sourced case closely matches existing patterns like Pig Butchering Scam and Fake Trading App Scam: victims are lured via social media into group chats, trust is built, then they are steered to fake crypto trading platforms with fabricated profits and advance-fee withdrawal demands. The WhatsApp 'investment club' and AI-tip framing is a specific variant/dressing on the already-cataloged pig-butchering/fake trading app mechanics rather than a fundamentally new scam pattern."
+  },
+  "queuedAt": "2026-12-08T05:35:15.856Z"
+}

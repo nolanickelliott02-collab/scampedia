@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "162",
+    "slug": "ai-generated-brand-impersonation-holiday-shopping-scam",
+    "title": "AI-Generated Brand Impersonation Holiday Shopping Scam",
+    "summary": "Scammers are using AI tools to mass-produce convincing fake storefronts, ads, and celebrity endorsement videos that impersonate specific well-known tech and luxury brands like Apple, Nintendo, Coach, and Rolex during the 2025 holiday shopping season, and are even deploying AI voice bots to call retailers' customer-service lines to fraudulently request refunds.",
+    "category": "Shopping Scam",
+    "firstReported": "2025-11-24",
+    "relatedScams": [
+      "Fake Online Store Scam",
+      "Deepfake Celebrity Endorsement Scam"
+    ],
+    "safetyTips": [
+      "Skip ads entirely and type the retailer's or brand's name directly into your browser instead of clicking a link",
+      "Check the seller or site against BBB.org and BBB Scam Tracker before entering any payment information",
+      "Be skeptical of any celebrity or influencer endorsement from an account you don't already follow or recognize",
+      "Look closely at the URL for misspellings or odd domain endings before entering checkout information",
+      "Use security software with scam/phishing detection to flag suspicious retail messages and fake websites before you interact with them"
+    ],
+    "datePublished": "2026-11-29T22:59:23.760Z",
+    "howItWorks": "Fraudsters use generative AI to clone the look of trusted retailers and luxury brands, copying logos, product photos, sale graphics, checkout flows, and even fake customer-service pages, then push them through social media ads, phishing emails, and text messages advertising a deep discount flash sale on aspirational items like designer handbags or the newest gadget. Shoppers who click land on a lookalike site with a URL that is only slightly off from the real brand's domain and complete a purchase or enter payment details that go straight to the scammer. A newer twist uses AI-generated video to create fake celebrity or influencer endorsements of products and stores, and AI voice bots that call real retailers' customer-service centers pretending to report an issue with your order in order to extract fraudulent refunds, probing company systems to find the weakest link in verification.",
+    "redFlags": [
+      "Ad or storefront for a major brand offering a deep discount flash sale or deal that seems too good to be true",
+      "URL that is slightly misspelled or uses an unusual domain ending (like .shop or .store) instead of the brand's normal website",
+      "Newly created online storefront or social media seller account with few or no verified reviews",
+      "Celebrity or influencer endorsement video posted by an account with no prior content or follower history",
+      "Pressure tactics like countdown timers or claims of extremely limited stock to rush a purchase decision"
+    ],
+    "realExamples": [
+      "McAfee's 2025 holiday-shopping research found scam-related URLs climbed roughly 10% from early October to early November 2025, with technology-brand scam URLs up nearly 50%, ranking Apple, Nintendo, Samsung, Disney, and Steam as the most-impersonated consumer tech brands and Coach, Dior, Ralph Lauren, Rolex, and Gucci as the most-impersonated luxury brands",
+      "Deepfake detection firm Pindrop estimated that three in 10 fraud attempts targeting major retailers during the 2025 holiday season are now AI generated, including AI-trained bots that call customer-service centers reporting a problem with a recent order to demand a refund"
+    ],
+    "source": "TheStreet, https://www.thestreet.com/retail/fbi-ftc-warn-scammers-are-imitating-major-retailers-luxury-brands",
+    "spreadPlatforms": [
+      "Social Media",
+      "Email",
+      "Text Messages",
+      "Online Ads"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Online Store Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Fake Brand Impersonation Holiday Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is essentially the existing 'Fake Online Store Scam' pattern (fake storefronts/ads impersonating brands to steal payment info) with a seasonal holiday framing and AI tooling noted as an enhancement; the source itself doesn't describe a fundamentally new mechanism distinct from fake online stores, though it adds detail about AI-generated celebrity endorsement videos and AI voice bots calling customer service, which overlaps with 'Deepfake Celebrity Endorsement Scam' and 'AI Voice Clone Scam' already in the database."
+  },
+  "queuedAt": "2026-11-29T22:59:32.344Z"
+}

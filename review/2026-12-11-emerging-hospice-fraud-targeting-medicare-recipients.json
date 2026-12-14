@@ -1,0 +1,59 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "178",
+    "slug": "emerging-hospice-fraud-targeting-medicare-recipients",
+    "title": "Emerging Hospice Fraud Targeting Medicare Recipients",
+    "summary": "Fraudulent hospice operators are enrolling Medicare beneficiaries who are not terminally ill — sometimes without their knowledge — so they can bill Medicare for hospice services that are never actually needed or provided.",
+    "category": "Government Scam",
+    "firstReported": "2026-06-03",
+    "relatedScams": [
+      "Medicare / Health Insurance Scam"
+    ],
+    "safetyTips": [
+      "Never give your Medicare number or other insurance information to anyone who is not your own doctor",
+      "Use Medicare's Hospice Compare site to check a provider's star rating before enrolling, and avoid low-rated providers",
+      "Carefully review every Explanation of Benefits statement and Medicare Summary Notice for unfamiliar providers or services",
+      "Be skeptical of anyone offering free home services (cleaning, meals) in exchange for enrolling with a particular hospice",
+      "Report suspected hospice fraud to the FBI's Internet Crime Complaint Center (IC3.gov) or HHS-OIG"
+    ],
+    "datePublished": "2026-12-11T12:03:15.400Z",
+    "howItWorks": "Criminals set up or infiltrate hospice companies and use stolen or purchased Medicare numbers, door-to-door recruiters, and bogus paperwork to sign up Medicare recipients for hospice care they don't need and often don't even know they're receiving. The FBI warns that recent schemes include enrolling Medicare recipients in hospice care despite patients having no terminal illness or chronic condition, enrolling patients without their knowledge, and hospice providers billing Medicare for services that were never delivered. Recruiters are paid bonuses for hitting enrollment quotas, diagnosis paperwork is falsified to make patients look eligible, and some patients are pressured into signing up for hospice when they don't actually need it. Scammers have also been known to use door-to-door solicitation and dangle free home services like house cleaning or meal delivery on the condition that the victim uses a specific hospice provider, after which the company quietly bills Medicare for care that never happens.",
+    "redFlags": [
+      "A hospice recruiter or company contacts you unsolicited, including door-to-door, offering 'free' perks like housecleaning or meal delivery tied to signing up with a specific hospice",
+      "You're asked to give out your Medicare number to someone who is not your treating doctor",
+      "You or a family member are enrolled in hospice despite having no terminal illness or chronic condition",
+      "Your Medicare Summary Notice or Explanation of Benefits lists a hospice provider or visits you don't recognize or never received",
+      "Paperwork is rushed, vague about diagnosis, or you're pressured to sign quickly"
+    ],
+    "realExamples": [
+      "FBI PSA warns that scammers are enrolling Medicare patients in hospice care for services they do not need or that are not provided, including enrollment that occurs without the patient's knowledge so scammers can bill Medicare for a patient who is not present at the facility",
+      "Federal Register notices describe hospices paying recruiters bonuses to target beneficiaries who are not eligible for hospice and falsifying diagnosis paperwork to support fraudulent claims",
+      "CMS has cited the FBI's hospice fraud alert as part of its justification for extending a nationwide temporary moratorium on new hospice enrollments due to continued fraud, waste, and abuse in the program"
+    ],
+    "source": "FBI/IC3 Public Service Announcement, \"Emerging Hospice Fraud Targeting Medicare Recipients\" (Alert Number I-060326-PSA), https://www.ic3.gov/PSA/2026/PSA260603",
+    "spreadPlatforms": [
+      "In-Person/Door-to-Door",
+      "Phone Calls",
+      "Mail"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Medicare / Health Insurance Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [
+      "Hospice Medicare Fraud"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.6,
+    "reasoning": "This is an FBI PSA describing fraudulent hospice enrollment and billing targeting Medicare recipients, which is a specific sub-type of the broader existing 'Medicare / Health Insurance Scam' category rather than a wholly new scam pattern; it shares the same core mechanism of exploiting Medicare numbers/benefits for fraudulent billing."
+  },
+  "queuedAt": "2026-12-11T12:03:21.545Z"
+}

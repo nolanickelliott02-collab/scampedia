@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "177",
+    "slug": "fake-local-window-home-improvement-company-text-scam",
+    "title": "Fake Local Window/Home Improvement Company Text Scam",
+    "summary": "Homeowners nationwide are getting unsolicited texts from \"Sam\" or similar names claiming to work for a local window, roofing, or remodeling company offering free install quotes, but the company doesn't actually exist. The goal is to harvest personal information or a \"deposit\" payment for services that will never be provided.",
+    "category": "Shopping Scam",
+    "firstReported": "2026-03-24",
+    "relatedScams": [
+      "Solar / Clean Energy Home Improvement Scam",
+      "Smishing Text Message Scam"
+    ],
+    "safetyTips": [
+      "Don't respond to or click links in unsolicited texts offering home improvement quotes",
+      "Look up the company online, on social media, and on BBB.org before replying; also search the exact company name in BBB Scam Tracker since scammers often reuse the same script",
+      "Never send a deposit or payment to a contractor you haven't verified through a trusted, independently-found phone number or website",
+      "If a message looks like it's from a company you recognize but came out of the blue, verify through contact information you look up yourself rather than information in the text",
+      "Report suspicious texts to the BBB Scam Tracker and block the sending number"
+    ],
+    "datePublished": "2026-12-10T06:34:31.633Z",
+    "howItWorks": "Scammers send a copy-and-paste text that inserts the recipient's first name, home address, and a local town name to make the message feel personalized and legitimate, following a script like \"[Recipient name], it's Sam with [Local town name] Windows. We are working near [recipient home address] this week doing install quotes, want one?\" The texts claim to be from window, roofing, or remodeling companies that incorporate the recipient's city or town into the fake company name, but a search turns up no actual business by that name. If the recipient engages, the scam can progress to a request for more personal information or a payment, such as a deposit for the window installation, before the \"company\" and installer disappear. The BBB has linked the tactic to the same copy-and-paste phishing playbook used in the \"Jessica from loan processing\" phone scam, just adapted to spring home-improvement season and delivered by text instead of call.",
+    "redFlags": [
+      "Unsolicited text from an unfamiliar person claiming to represent a home improvement company you never contacted",
+      "The message uses your real first name and home address to seem personalized and trustworthy",
+      "A web search, social media check, or BBB.org/BBB Scam Tracker lookup turns up no evidence the company actually exists",
+      "Pressure to quickly schedule a quote or pay a deposit for installation work",
+      "The company name is just a generic service type plus your town's name"
+    ],
+    "realExamples": [
+      "BBB reports describe texts following the script: \"[Recipient name], it's Sam with [Local town name] Windows. We are working near [recipient home address] this week doing install quotes, want one?\"",
+      "Reports from across the country describe near-identical texts from alleged window, roofing, or remodeling companies that incorporate the recipient's city or town into the company name but do not appear to actually exist",
+      "BBB and local news outlets (KY3, Muddy River News, El Dorado Springs Sun) all reported the same spring 2026 wave of these fake home-improvement texts"
+    ],
+    "source": "BBB/KY3, https://www.ky3.com/2026/03/24/your-side-bbb-warns-phishing-scam-targeting-homeowners-with-fake-window-company-texts/",
+    "spreadPlatforms": [
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "low",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Waynesville Windows Text Scam",
+      "Fake Window Company Phishing Text"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is a specific smishing variant using fake local home-improvement companies and personalized details, distinct from existing entries like Disaster Recovery Contractor Scam and Solar/Clean Energy Home Improvement Scam which involve different mechanics (storm chasers, solar pitches). However it closely overlaps with Smishing Text Message Scam and the cited 'Jessica from loan processing' copy-paste phishing playbook, making it a known-variant rather than fully novel; source confirms no monetary loss reported, only a consumer who became suspicious before responding further."
+  },
+  "queuedAt": "2026-12-10T06:34:38.712Z"
+}

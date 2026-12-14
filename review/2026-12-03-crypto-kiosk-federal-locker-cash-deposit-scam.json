@@ -1,0 +1,62 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "165",
+    "slug": "crypto-kiosk-federal-locker-cash-deposit-scam",
+    "title": "Crypto Kiosk \"Federal Locker\" Cash Deposit Scam",
+    "summary": "Scammers impersonating police, bank fraud teams, or tech support keep victims on the phone and walk them to a nearby cryptocurrency kiosk (Bitcoin ATM), telling them to feed in cash to \"protect\" their money — but call the machine a \"federal locker\" or \"secure lock box\" so victims don't realize they're buying irreversible crypto for the scammer.</summary>\n<parameter name=\"howItWorks\">The scam usually starts with an urgent, fear-inducing phone call — a fake sheriff's deputy, bank security officer, government agent, or tech-support rep claims the victim's bank account, identity, or a family member is in danger and that money must be moved immediately to a \"secure\" location to keep it safe. The caller stays on the line the entire time and gives turn-by-turn directions to a cryptocurrency kiosk (also called a Bitcoin ATM) typically found in a gas station, convenience store, bar, or grocery store. To keep victims from realizing they're actually purchasing cryptocurrency, callers avoid the words \"Bitcoin\" or \"crypto\" entirely, instead instructing the victim to deposit cash into a \"federal locker,\" \"federal safety locker,\" \"secure government kiosk,\" or \"secure lock box.\" The kiosk instantly converts the cash into cryptocurrency and sends it to a QR code or wallet address controlled by the scammer, and once the transaction is confirmed it cannot be reversed or recovered.",
+    "category": "Government Scam",
+    "firstReported": "2025-08-01",
+    "relatedScams": [
+      "FTC Official Impersonation Bitcoin ATM Scam",
+      "\"Phantom Hacker\" Three-Stage Tech/Bank/Government Imposter Scam"
+    ],
+    "safetyTips": [
+      "No real government agency, bank, or law enforcement officer will ever direct you to pay or 'secure' money using a cryptocurrency kiosk or Bitcoin ATM",
+      "If someone on the phone pressures you to go to a kiosk, hang up and verify independently by calling the agency or bank using a number you look up yourself",
+      "Remember that crypto kiosk transactions are instant and irreversible — once the cash is converted and sent, there is no way to get it back",
+      "Tell a trusted family member or call local police on a separate line before following any caller's instructions to use a kiosk",
+      "Report incidents immediately to IC3.gov and the FTC so losses can be tracked and funds potentially flagged"
+    ],
+    "datePublished": "2026-12-03T18:36:43.111Z",
+    "howItWorks": "The scam usually starts with an urgent, fear-inducing phone call — a fake sheriff's deputy, bank security officer, government agent, or tech-support rep claims the victim's bank account, identity, or a family member is in danger and that money must be moved immediately to a \"secure\" location to keep it safe. The caller stays on the line the entire time and gives turn-by-turn directions to a cryptocurrency kiosk (also called a Bitcoin ATM) typically found in a gas station, convenience store, bar, or grocery store. To keep victims from realizing they're actually purchasing cryptocurrency, callers avoid the words \"Bitcoin\" or \"crypto\" entirely, instead instructing the victim to deposit cash into a \"federal locker,\" \"federal safety locker,\" \"secure government kiosk,\" or \"secure lock box.\" The kiosk instantly converts the cash into cryptocurrency and sends it to a QR code or wallet address controlled by the scammer, and once the transaction is confirmed it cannot be reversed or recovered.",
+    "redFlags": [
+      "A caller insists money must be deposited specifically at a cryptocurrency kiosk or 'Bitcoin ATM' to be kept safe",
+      "Instructions use euphemisms like 'federal locker,' 'federal safety locker,' 'secure government kiosk,' or 'lock box' instead of naming cryptocurrency",
+      "The caller refuses to hang up and stays on the phone while you drive to and use the machine",
+      "You're told to scan a QR code at the kiosk to 'transfer' or 'protect' your funds",
+      "Pressure and threats of arrest, frozen accounts, or harm to a relative if you don't act immediately"
+    ],
+    "realExamples": [
+      "Centralia, Washington police reported a senior lost more than $1,400 after a scammer posing as a sheriff's deputy convinced her to deposit cash into a cryptocurrency kiosk",
+      "A Wisconsin victim described being emotionally manipulated on the phone for three hours before depositing the contents of her checking account into what the caller called a 'federal safety locker' — actually a crypto kiosk",
+      "The FBI's IC3 received more than 13,400 complaints involving cryptocurrency kiosks in 2025, with losses exceeding $388 million, a 58% increase in losses from 2024",
+      "More than half of 2025 kiosk-scam complaints involved people over age 50, who accounted for over $302 million in losses",
+      "Texas alone reported $56.8 million in cryptocurrency-kiosk scam losses across 1,179 complaints in 2025"
+    ],
+    "source": "FBI Internet Crime Complaint Center (IC3), \"IC3 Cryptocurrency Kiosk Complaint Data By State,\" https://www.ic3.gov/PSA/2026/PSA260515-2",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "In-Person (Retail Kiosks)",
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [
+      "Federal Safety Locker Scam",
+      "Secure Lock Box Crypto Kiosk Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "The candidate's specific \"federal locker\" terminology used to disguise cryptocurrency kiosk deposits is a distinct twist not explicitly covered by the existing \"FTC Official Impersonation Bitcoin ATM Scam\" entry, though it overlaps substantially in mechanism (cryptocurrency kiosk impersonation scam); the source itself (an FBI/IC3 supplement) is a credible government source with concrete 2025 complaint/loss statistics but does not explicitly use the phrase \"federal locker\" as a key spotlighted term beyond general description, warranting moderate confidence this is a genuinely new enough variant to stand alone rather than a duplicate."
+  },
+  "queuedAt": "2026-12-03T18:36:53.185Z"
+}

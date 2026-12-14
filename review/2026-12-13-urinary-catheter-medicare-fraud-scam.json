@@ -1,0 +1,60 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "181",
+    "slug": "urinary-catheter-medicare-fraud-scam",
+    "title": "Urinary Catheter Medicare Fraud Scam",
+    "summary": "Scammers pose as Medicare suppliers offering \"free\" urinary catheters and other durable medical equipment to get enrollees' Medicare numbers, then bill Medicare for massive quantities of medically unnecessary — and often never-delivered — supplies.",
+    "category": "Government Scam",
+    "firstReported": "2024-03-06",
+    "relatedScams": [
+      "Medicare / Health Insurance Scam"
+    ],
+    "safetyTips": [
+      "Hang up immediately if someone offers free urinary catheters or other DME that will be billed to Medicare",
+      "Be suspicious of anyone who offers free medical equipment and then requests your Medicare number",
+      "Don't accept medical equipment delivered to you unless your physician ordered it",
+      "Regularly review your Medicare Summary Notices or Explanation of Benefits for equipment billed that you never received",
+      "Report suspected Medicare fraud to the HHS-OIG Hotline at 1-800-HHS-TIPS"
+    ],
+    "datePublished": "2026-12-13T10:02:15.032Z",
+    "howItWorks": "HHS-OIG warns that scammers are targeting Medicare enrollees through phone calls, internet ads, and text messages with offers of free services, medical equipment, or gift cards upon confirming their personal information and eligibility for specific Medicare services. Once a scammer has the enrollee's personal and Medicare information, fraudulent durable medical equipment (DME) companies begin monthly billing to Medicare will begin for medically unnecessary urinary catheters that may or may not actually be sent to the enrollee. The fraud operates at an industrial scale: one federal review found a criminal organization submitted over $10 billion in fraudulent claims for urinary catheters and other medical equipment, using stolen enrollee identifiers without physician orders or patient medical necessity, and the patients never received the DMEPOS items. Investigators also found suppliers exploiting this scheme billed an average of $137 per enrollee for glucose monitor supplies and $2,554 per enrollee for orthotics, urinary catheters, and blood glucose monitor supplies, far above normal billing rates. Victims often first learn something is wrong when they receive unsolicited equipment or a suspicious Medicare Summary Notice listing catheters or other supplies they never ordered.",
+    "redFlags": [
+      "An unsolicited caller, text, or online ad offers free urinary catheters or other medical equipment billed to Medicare",
+      "The caller asks you to 'confirm' your Medicare number or personal information in exchange for free supplies or gift cards",
+      "Medical equipment arrives at your home that your own physician never ordered",
+      "Your Medicare Summary Notice shows billing for catheters or other DME you never received or requested"
+    ],
+    "realExamples": [
+      "HHS-OIG's published Consumer Alert describes scammers targeting Medicare enrollees via phone calls, internet ads, and text messages with offers of free services, equipment, or gift cards in exchange for personal information.",
+      "A federal evaluation found a criminal organization submitted over $10 billion in fraudulent claims for urinary catheters and other DME using stolen enrollee identifiers, with patients never receiving the items.",
+      "OIG analysis found suppliers billing out-of-network Medicare Advantage enrollees for orthotics, urinary catheters, and glucose monitor supplies at about one-and-a-half to seven times the rates billed by other suppliers."
+    ],
+    "source": "HHS Office of Inspector General, https://oig.hhs.gov/fraud/consumer-alerts/consumer-alert-catheter-scam/",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Text Messages",
+      "Internet Ads",
+      "Mail"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Medicare / Health Insurance Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [
+      "Free Urinary Catheter Scam",
+      "DME Medicare Fraud Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.78,
+    "reasoning": "This is a specific sub-type of Medicare fraud (free DME/urinary catheter offers to harvest Medicare numbers for fraudulent billing), which falls squarely within the existing broader 'Medicare / Health Insurance Scam' category already in the database rather than constituting a fundamentally new pattern; the core mechanism (obtain Medicare number via free offer, bill for unnecessary services/equipment) matches that entry's scope."
+  },
+  "queuedAt": "2026-12-13T10:02:21.096Z"
+}

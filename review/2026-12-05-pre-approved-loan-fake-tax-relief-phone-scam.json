@@ -1,0 +1,60 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "168",
+    "slug": "pre-approved-loan-fake-tax-relief-phone-scam",
+    "title": "Pre-Approved Loan & Fake Tax Relief Phone Scam",
+    "summary": "Scammers are flooding phones with unsolicited calls, texts, and voicemails claiming victims are \"pre-approved\" for a large loan or owe back taxes, then pressure them to call back and hand over fees or personal/financial information. The BBB reports reports of this type of scam have surged roughly 500% in just two years.",
+    "category": "Phone Scam",
+    "firstReported": "2026-11-24",
+    "relatedScams": [
+      "Phantom Debt Collector Scam",
+      "Advance Fee Loan Scam",
+      "Fake Loan Approval/Follow-Up Text Scam"
+    ],
+    "safetyTips": [
+      "Never give your Social Security number, bank information, or other sensitive data over the phone unless you initiated the contact",
+      "If you get an unexpected call about a loan or tax balance, hang up and contact your bank or the IRS directly using verified numbers from their official website or past statements",
+      "Remember that government agencies very rarely initiate contact by phone, and legitimate lenders don't cold-call with guaranteed pre-approvals",
+      "Be suspicious of any offer that pressures you to act immediately or warns that a 'limited-time' relief program is about to expire",
+      "Check BBB Scam Tracker and search the caller's name, agency name, or phone number plus the word \"scam\" before responding"
+    ],
+    "datePublished": "2026-12-05T22:56:36.169Z",
+    "howItWorks": "Victims receive an unexpected call, text, or voicemail from someone posing as a bank, loan processing company, or a government-sounding \"tax relief\" or \"abatement\" agency. In the loan version, the message claims the person has been pre-approved for a specific amount (often tens of thousands of dollars) in assistance funds or a loan, and that completing the application requires personal or banking information plus an upfront fee. In the tax version, a caller gives a human-sounding name and a fake agency name, says the person's \"file remains unresolved\" for back taxes or an unpaid balance, and claims limited-time \"relief options\" are closing soon, urging an immediate callback to a provided number using an \"application ID\" or \"agent ID\" to sound official. Both versions rely on manufactured urgency and a sense of already-approved status to stop victims from independently verifying the offer before reacting.",
+    "redFlags": [
+      "Unsolicited call, text, or voicemail announcing you are already \"pre-approved\" for a loan or qualify for tax relief you never applied for",
+      "Caller provides a callback number along with a fake \"application ID\" or \"agent ID\" to sound legitimate",
+      "Urgent language claiming an extension or relief program is \"closing quickly\" or available \"only briefly\"",
+      "Request for upfront fees, Social Security number, or bank details before any loan or tax relief can supposedly be finalized",
+      "Caller claims affiliation with a bank, loan processor, or government agency like the IRS but the call was not initiated by you"
+    ],
+    "realExamples": [
+      "A BBB-reported voicemail stated: \"Your account was recently updated and now shows eligibility for up to $55,000 in assistance funds that may be available to you,\" prompting the recipient to call back",
+      "A reported scam voicemail impersonating a caller named \"Delaney Cross\" claimed to be from the \"Tax Relief Review and Abatement Agency,\" saying the recipient's file remained unresolved and 2025 relief options were closing soon, with a callback number provided",
+      "BBB Scam Tracker logged a similar report describing a caller identifying herself as being from a \"Tax Abatement and Relief Office\" who said the person's file was still under review and directed them to call a 'direct proprietary verification line'"
+    ],
+    "source": "Better Business Bureau, https://www.bbb.org/article/scams/32769-bbb-scam-alert-watch-out-for-phone-scams-alleging-pre-approved-loans-and-back-taxes",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Voicemail",
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Loan Approval/Follow-Up Text Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Phone Scam",
+    "suggestedAliases": [
+      "Fake Tax Relief/Abatement Agency Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.4,
+    "reasoning": "This combines two existing patterns already in the database: \"Fake Loan Approval/Follow-Up Text Scam\" (pre-approved loan pressure) and elements of \"Fake IRS Tax Refund Scam\"/\"Ghost Tax Preparer Scam\" (fake tax relief/back-taxes agency impersonation), both via phone calls/voicemails with urgency tactics, personal info harvesting, and callback numbers—core mechanics overlap substantially with existing entries rather than introducing a genuinely new modus operandi."
+  },
+  "queuedAt": "2026-12-05T22:56:41.473Z"
+}

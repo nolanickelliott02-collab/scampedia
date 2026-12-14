@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "166",
+    "slug": "package-stuck-in-customs-tariff-excuse-online-order-scam",
+    "title": "\"Package Stuck in Customs\" Tariff Excuse Online Order Scam",
+    "summary": "Scammers running fake online stores are increasingly blaming \"tariffs\" or customs delays when customers' paid-for orders never arrive, using the excuse to stall refund requests or demand extra payment to \"release\" the package.",
+    "category": "Shopping Scam",
+    "firstReported": "2025-06-09",
+    "relatedScams": [
+      "Fake Online Store Scam",
+      "Tariff Rebate / \"Tariff Dividend\" Check Scam",
+      "Online Marketplace Buyer Scam"
+    ],
+    "safetyTips": [
+      "Use a credit card rather than a debit card or payment app for online purchases, since credit cards typically offer stronger fraud protection",
+      "Research an unfamiliar seller before buying by searching the business name with words like \"scam\" or \"complaint\"",
+      "Remember that consumers are not typically required to pay extra tariffs after placing an order, so any such demand is a major red flag",
+      "Save screenshots of the ad, confirmation email, and tracking information in case you need to dispute the charge",
+      "If a seller makes excuses or demands more money, stop communicating, contact your credit card provider to dispute the charge, and report it to BBB Scam Tracker"
+    ],
+    "datePublished": "2026-12-04T23:41:33.267Z",
+    "howItWorks": "A shopper clicks a sponsored social media ad or lands on an unfamiliar website and orders a product. After paying, the item never ships or arrives, and when the buyer follows up, the seller claims the package is stuck in customs due to tariffs, customs delays, or new international shipping regulations, sometimes demanding an additional fee to release it. The excuse is used to delay or outright ignore refund requests, and the business is often unreachable or based overseas, with no package ever materializing.",
+    "redFlags": [
+      "Seller blames tariffs, customs, or new shipping regulations for an order that never arrives",
+      "You're asked to pay an extra fee to \"release\" a package from customs",
+      "Grammatical errors in the seller's email responses",
+      "The purchase came from a sponsored ad or an unfamiliar website you can't verify",
+      "The business has no verifiable physical address or working customer service"
+    ],
+    "realExamples": [
+      "BBB Scam Tracker received a report describing a product that was never delivered, where after two months of unanswered emails the seller's replies blamed \"Trump Tariffs\" for the delay and contained numerous grammatical errors",
+      "Local BBB chapters reported consumers being lured by enticing social media ads for various products, only to be told later the package was stuck due to tariffs, with some sellers demanding extra money to release it"
+    ],
+    "source": "Better Business Bureau, https://www.bbb.org/article/scams/31970-bbb-scam-alert-online-orders-delayed-by-tariffs-it-could-be-a-scam",
+    "spreadPlatforms": [
+      "Social Media",
+      "Email",
+      "Fake Websites"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Online Store Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Tariff Delay Online Order Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.65,
+    "reasoning": "This is essentially the existing Fake Online Store Scam pattern (fake storefront, no product delivered, refund stalling) with a specific new excuse twist — blaming tariffs/customs delays — rather than a wholly distinct scam mechanism. It overlaps heavily with existing shopping scam entries and could be framed as a variant rather than a new standalone pattern, though the tariff angle is topical and specific."
+  },
+  "queuedAt": "2026-12-04T23:41:38.931Z"
+}
