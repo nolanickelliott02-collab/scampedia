@@ -1,6 +1,6 @@
 {
-  "version": 149,
-  "lastUpdated": "2026-12-13T06:46:06.060Z",
+  "version": 150,
+  "lastUpdated": "2026-12-14T06:58:17.080Z",
   "reports": [
     {
       "id": "1",
@@ -6958,6 +6958,47 @@
         "Text Messages",
         "Online Ads",
         "Fake Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "181",
+      "slug": "fake-locksmith-bait-and-switch-scam",
+      "title": "Fake Locksmith \"Bait-and-Switch\" Scam",
+      "summary": "Scammers flood Google Maps and local search results with fake locksmith business listings advertising rock-bottom prices, then send an unlicensed technician who demands far more cash once a victim is locked out of their car or home.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-03-25",
+      "relatedScams": [
+        "Rogue Mover \"Hostage Load\" Scam",
+        "Search Parameter Injection Fake Support Number Scam",
+        "Disaster Recovery Contractor Scam"
+      ],
+      "safetyTips": [
+        "Verify the individual technician, not just the business, through your state's licensing lookup site before letting them start work",
+        "Choose a locksmith with a real local storefront or use a reputable roadside assistance service like AAA instead of the first search result",
+        "Confirm the business address using the street view feature before calling, and be wary if the phone number has an out-of-state or out-of-country area code",
+        "Ask for a full price estimate upfront, including service and travel costs, and get a written quote before work begins",
+        "Read reviews closely for signs of fake ratings, such as several reviews posted in a short timeframe, reviewers with only one review, or generic reviews lacking details"
+      ],
+      "datePublished": "2026-12-14T06:57:40.837Z",
+      "howItWorks": "Fraud rings create large numbers of fake local business listings for locksmith services, often using multiple phone numbers that all route to a single out-of-state or overseas call center. When a desperate customer who is locked out of their car or house searches online and calls the advertised number, a dispatcher quotes a very low service-call price. Once the \"locksmith\" arrives, they claim the job is \"more complicated than anticipated,\" use high-pressure tactics, and demand a much higher price in cash before they'll finish or leave. The listings are frequently propped up with paid or fake five-star Google reviews to appear trustworthy, and because the real business and people involved are never identified, removing one fake listing does little to stop the scheme since operators simply create more.",
+      "redFlags": [
+        "Only one or two reviews for a reviewer, or reviews that lack detail about the service or technician, for a business claiming to be highly rated",
+        "No local street address, or the listed address doesn't match a real storefront when checked on street view",
+        "Multiple different phone numbers all ring to the same out-of-state or out-of-country call center",
+        "Technician cannot provide a registration number or refuses to show identification",
+        "Price jumps dramatically once the technician arrives and claims the job is 'more complicated' than quoted",
+        "High-pressure demands for cash payment"
+      ],
+      "realExamples": [
+        "Connecticut's Department of Consumer Protection issued a July 2026 consumer alert warning that fraudsters posing as locksmith technicians were overcharging consumers for emergency unlocking services and lock replacements using the bait-and-switch tactic.",
+        "Google filed a lawsuit, reported in March 2025, against a scam network after a Texas locksmith business flagged an unlicensed locksmith impersonating it on Google Maps, leading to the discovery of roughly 10,000 fraudulent business listings."
+      ],
+      "source": "Connecticut Department of Consumer Protection, https://portal.ct.gov/dcp/news-releases-from-the-department-of-consumer-protection/2026-news-releases/be-wary-of-scammers-posing-as-locksmith-technicians ; KBTX News, https://www.kbtx.com/2025/03/25/google-files-lawsuit-scammers-using-platform-swindle-users/",
+      "spreadPlatforms": [
+        "Google Maps/Search",
+        "Online Business Directories",
+        "Phone Calls"
       ],
       "isAIDiscovered": true
     }
