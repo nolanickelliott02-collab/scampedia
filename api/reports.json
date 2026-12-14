@@ -1,6 +1,6 @@
 {
-  "version": 150,
-  "lastUpdated": "2026-12-14T06:58:17.080Z",
+  "version": 151,
+  "lastUpdated": "2026-12-14T10:40:38.553Z",
   "reports": [
     {
       "id": "1",
@@ -7001,6 +7001,50 @@
         "Phone Calls"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "182",
+      "slug": "cfpb-imposter-scam",
+      "title": "CFPB Imposter Scam",
+      "summary": "Scammers impersonate the Consumer Financial Protection Bureau (CFPB) or its real employees by phone, video call, email, text, or mail, claiming victims won a lottery, sweepstakes, or class-action settlement in order to collect upfront \"fees\" or personal financial information.",
+      "category": "Government Scam",
+      "firstReported": "2026-11-24",
+      "relatedScams": [
+        "SSA Imposter Scam Using Real Employee Names and Fake Badges",
+        "Lottery / Prize Notification Scam",
+        "FCC Commissioner Impersonation \"Phone Number Under Investigation\" Scam"
+      ],
+      "safetyTips": [
+        "Know that the CFPB will never ask you to pay upfront fees or taxes to receive money, or request personal/sensitive information before cashing a check it issued",
+        "Don't rely on caller ID, a familiar name, or an official-looking logo as proof a contact is legitimate",
+        "Stop and verify any contact claiming to be from the CFPB by calling the agency's consumer call center directly at (855) 411-2372",
+        "Report suspected imposter scams to the FTC at ReportFraud.ftc.gov"
+      ],
+      "datePublished": "2026-12-14T10:40:07.702Z",
+      "howItWorks": "Scammers contact people claiming to work for the CFPB or another U.S. government agency, sometimes using the real name of an actual CFPB employee to appear credible. They tell the victim they've won a sweepstakes, lottery, or are owed money from a class-action lawsuit, or that a payment the CFPB issued them needs to be processed. The victim is then told they must first pay upfront taxes or fees — or hand over personal/sensitive information — before the money can be released, and scammers invent new \"reasons\" to keep collecting more fees. Contact can come through phone or video calls, email, text, mail, social media, or messaging apps, and may include official-looking documents, government logos, or spoofed phone numbers to seem legitimate.",
+      "redFlags": [
+        "Being told you've won a sweepstakes or lottery you never entered, or that you're owed money from a class-action lawsuit",
+        "Being asked to pay upfront taxes or fees, domestic or foreign, before receiving money",
+        "Pressure to act immediately instead of taking time to verify the contact",
+        "Being asked for personal or sensitive information before a check can be cashed",
+        "A caller using a real CFPB employee's name, an official-sounding title, or government imagery/logos to seem credible"
+      ],
+      "realExamples": [
+        "A CFPB consumer advisory titled 'Warning: lottery scam using a CFPB employee's name' describes scammers using a real CFPB employee's name to falsely tell people they've won a lottery.",
+        "A CFPB consumer advisory titled 'Beware of scammers pretending to be from the CFPB' describes scammers impersonating CFPB staff to try to get money or personal information."
+      ],
+      "source": "Consumer Financial Protection Bureau, https://www.consumerfinance.gov/about-us/protect-yourself-from-cfpb-imposter-scams/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Video Calls",
+        "Email",
+        "Text Messages",
+        "Mail",
+        "Social Media",
+        "Messaging Apps"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
