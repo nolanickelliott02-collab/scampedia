@@ -5988,7 +5988,7 @@
       "title": "NFT Airdrop Crypto Wallet Draining Scam",
       "summary": "Criminals send unsolicited \"free\" NFT or token airdrops to cryptocurrency wallets, then lure recipients to a phishing site to \"claim\" or \"connect\" for more rewards — stealing the victim's seed phrase and draining the wallet.",
       "category": "Investment Scam",
-      "firstReported": "2023-08-24",
+      "firstReported": "2025-06-03",
       "relatedScams": [
         "Crypto Investment Scam",
         "Phishing Email Scam"
@@ -6298,7 +6298,7 @@
       "title": "Fake European Venture Capitalist Crypto Collateral Scam",
       "summary": "Criminals pose as European venture capitalists offering to fund US tech startups, then after months of fake negotiations demand the founder prove crypto \"collateral\" and drain their wallet.",
       "category": "Investment Scam",
-      "firstReported": "2026-12-02",
+      "firstReported": "2026-12-01",
       "relatedScams": [
         "Crypto Investment Scam",
         "Fictitious Crypto Recovery Law Firm Scam",
@@ -6321,7 +6321,7 @@
         "Investment websites with false partnerships, fake awards, or fabricated biographies for the \"investors\""
       ],
       "realExamples": [
-        "An FBI public service announcement, issued on a Monday, warned that criminals impersonating European venture capitalists target US technology startups through fraudulent investment offers requiring founders to demonstrate cryptocurrency holdings worth at least 10% of the proposed financing",
+        "An FBI public service announcement issued December 1, 2026 (alert I-120126-PSA) warned that criminals impersonating European venture capitalists target US technology startups through fraudulent investment offers requiring founders to demonstrate cryptocurrency holdings worth at least 10% of the proposed financing",
         "Reported pattern of fraudsters researching targets from public conference attendee lists and company websites, then spending months negotiating with signed paperwork before requesting travel to Amsterdam or Barcelona to finalize deals and demanding crypto proof of funds"
       ],
       "source": "BleepingComputer, https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
@@ -6575,7 +6575,7 @@
       "title": "VA Benefits Lookalike Phone Number Scam",
       "summary": "Scammers register phone numbers that look nearly identical to official VA benefits hotlines, banking on veterans misdialing a single digit and reaching a fraudulent call center instead.",
       "category": "Government Scam",
-      "firstReported": "2026-12-04",
+      "firstReported": "2013-11-21",
       "relatedScams": [
         "\"Veterans Savings Program\" Postcard Scam",
         "VA Disability Claims \"Pension Poaching\" Fee Scam"
@@ -6587,18 +6587,18 @@
         "Treat any request to pay money up front to get VA benefits as a red flag"
       ],
       "datePublished": "2026-12-08T05:30:54.028Z",
-      "howItWorks": "According to the FTC, scammers are now setting up phone numbers that look almost identical to real VA benefit hotlines, so that veterans who mistype or misdial the real number end up connecting to the scammer instead of the VA. In one documented case investigated by a local news I-Team, the real VA GI Bill hotline is 1-888-442-4551, while the fraudulent look-alike number is 1-888-442-4511. When reporters called the fake number, an AI assistant answered and offered a \"free medical device from the Medical Alert Center\" before asking for personal information. The FTC notes this works because scammers aren't reaching out to the victim first; instead they simply wait for someone to mistype the real hotline and have the fake number primed to answer and extract personal data or pressure the caller into paying upfront for benefits that are actually free. The FTC also warned about postcards advertising a \"veteran savings program\" that name real benefits like CHAMPVA or TRICARE for Life but tell recipients to call a phone number instead of going to the official VA website.",
+      "howItWorks": "Scammers set up phone numbers that differ from real VA hotline numbers by a single digit, so veterans who mistype or misdial the real number reach the scammer instead of the VA. The VA first warned about this in November 2013, when a marketing company was found using 1-800-872-1000 (the real VA benefits line is 1-800-827-1000) and 1-888-442-4511 (the real GI Bill line is 1-888-442-4551); callers were offered a gift card and asked for personal and credit card information, and the VA warned callers might then be transferred to the real VA afterward so nothing seemed wrong. In November 2026 the FTC warned that the tactic is still in use: whoever answers a lookalike number pressures the caller to pay for help the VA provides for free. Because the veteran placed the call, the conversation can feel trustworthy even though the scammer never had to reach out first.",
       "redFlags": [
         "A phone number that is almost but not quite identical to the official VA hotline",
-        "An automated or AI assistant answering a government benefits line and immediately offering a free product or device",
-        "Being asked for personal information over a call you didn't intend to make",
-        "Any request to pay an upfront fee to receive or speed up VA benefits",
-        "A postcard or notice that names real benefits like CHAMPVA or TRICARE for Life but directs you to call a phone number instead of visiting the official VA website"
+        "The person who answers offers a gift card, rebate, or free product instead of handling your benefits question",
+        "Being asked for a credit card number, bank details, or your Social Security number on a call to a benefits line",
+        "Any request to pay an upfront fee to receive or speed up VA benefits"
       ],
       "realExamples": [
-        "An Indiana television I-Team called a lookalike number (1-888-442-4511) for the VA GI Bill hotline and reached an AI assistant offering a free medical device from a 'Medical Alert Center' before being asked for personal information."
+        "In November 2013 the VA warned that a marketing company was using two numbers one digit off from the VA National Call Center (800-827-1000) and the GI Bill Call Center (888-442-4551); misdialed callers were offered a gift card and asked for personal and credit card information.",
+        "A November 16, 2026 FTC consumer alert listed fake phone numbers that look almost identical to real VA hotlines as one of three current tactics scammers use to go after VA benefits."
       ],
-      "source": "WISH-TV, \"Fraudsters using fake hotline to steal VA benefits, FTC warns,\" https://www.wishtv.com/news/i-team/fraudsters-using-fake-hotline-to-steal-va-benefits-ftc-warns/",
+      "source": "FTC Consumer Alert, \"Three new tactics scammers use to go after VA benefits\" (Nov 16, 2026), https://consumer.ftc.gov/consumer-alerts/2026/11/three-new-tactics-scammers-use-go-after-va-benefits ; Military.com, \"Marketers Using Bogus VA Numbers to Target Vets\" (Nov 25, 2013), https://www.military.com/daily-news/2013/11/25/marketers-using-bogus-va-numbers-to-target-vets.html",
       "spreadPlatforms": [
         "Phone",
         "Social Media",
@@ -6847,7 +6847,7 @@
       "slug": "cipa-website-wiretapping-demand-letter-scam",
       "title": "CIPA Website \"Wiretapping\" Demand Letter Scam",
       "summary": "Businesses and nonprofits are receiving threatening demand letters claiming their website's cookies, pixels, or chat tools violate California's wiretapping law, demanding quick payment to avoid a lawsuit.",
-      "category": "Government Scam",
+      "category": "Tech Scam",
       "firstReported": "2026-09-17",
       "relatedScams": [
         "Negative Google Review Extortion Scam",
