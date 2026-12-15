@@ -631,6 +631,27 @@
       "entryTitle": "CFPB Imposter Scam",
       "proposedAt": "2026-12-14T10:40:38.552Z",
       "status": "pending"
+    },
+    {
+      "phrase": "ai shopping agent",
+      "entryId": "183",
+      "entryTitle": "AI Shopping Agent Fake Store Scam",
+      "proposedAt": "2026-12-15T13:11:20.368Z",
+      "status": "pending"
+    },
+    {
+      "phrase": "look-alike web address",
+      "entryId": "183",
+      "entryTitle": "AI Shopping Agent Fake Store Scam",
+      "proposedAt": "2026-12-15T13:11:20.368Z",
+      "status": "pending"
+    },
+    {
+      "phrase": "fraudulent infringing or invalid website",
+      "entryId": "183",
+      "entryTitle": "AI Shopping Agent Fake Store Scam",
+      "proposedAt": "2026-12-15T13:11:20.368Z",
+      "status": "pending"
     }
   ]
 }
