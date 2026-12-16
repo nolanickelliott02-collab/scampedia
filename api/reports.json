@@ -1,6 +1,6 @@
 {
-  "version": 152,
-  "lastUpdated": "2026-12-15T13:11:20.368Z",
+  "version": 154,
+  "lastUpdated": "2026-12-16T10:22:30.193Z",
   "reports": [
     {
       "id": "1",
@@ -7084,6 +7084,79 @@
         "Social Media"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "184",
+      "slug": "hhs-oig-telephone-number-spoofing-scam",
+      "title": "HHS-OIG Telephone Number Spoofing Scam",
+      "summary": "Scammers spoof the caller ID of the real U.S. Department of Health and Human Services Office of Inspector General (HHS-OIG) hotline and other HHS numbers, posing as federal officials to pressure people into handing over personal and financial information.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-10",
+      "relatedScams": [
+        "CFPB Imposter Scam",
+        "Phantom Debt Collector Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Never give out or confirm Social Security numbers, dates of birth, credit card information, driver's license numbers, bank account information, or mother's maiden name to someone who calls you, even if caller ID looks legitimate",
+        "Do not verify your name or any other personal information to an unknown caller",
+        "Remain vigilant, protect your personal information, and guard against providing personal information during calls that purport to be from HHS-OIG telephone numbers",
+        "If you believe you've been targeted, report it to the HHS-OIG Hotline at 1-800-HHS-TIPS (1-800-447-8477) or online, or file a complaint with the FTC at 1-877-FTC-HELP (1-877-382-4357)"
+      ],
+      "datePublished": "2026-12-16T10:18:55.150Z",
+      "howItWorks": "Fraudsters use caller-ID spoofing technology to make their calls appear to come from legitimate, publicly listed HHS-OIG telephone numbers, including the agency's own fraud hotline. Posing as HHS-OIG employees, they use various tactics to obtain or verify a victim's personal information, such as Social Security numbers, dates of birth, and bank account information. Once obtained, criminals use this information to steal money directly from victims' accounts or to commit other fraudulent activity.",
+      "redFlags": [
+        "Caller ID shows an official HHS-OIG or other HHS phone number but the caller asks for personal or financial information",
+        "The caller uses various tactics to try to obtain or verify your personal information over the phone",
+        "You are pressured to confirm your Social Security number, date of birth, or bank details to an unsolicited caller"
+      ],
+      "realExamples": [
+        "HHS-OIG confirmed its official telephone numbers, including its fraud hotline, were used as part of a nationwide telephone spoofing scam where callers represented themselves as HHS-OIG employees and altered caller ID to appear as if the call came from HHS-OIG phone numbers found on its public website"
+      ],
+      "source": "U.S. Department of Health and Human Services, Office of Inspector General: https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-hhs-oig-telephone-numbers-used-scam/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Robocalls"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "185",
+      "slug": "offer-in-compromise-oic-mill-tax-debt-relief-scam",
+      "title": "Offer in Compromise (OIC) Mill Tax Debt Relief Scam",
+      "summary": "So-called \"OIC mills\" use aggressive or misleading marketing about the Offer in Compromise program, overpromising results and charging high fees to struggling taxpayers who don't qualify.",
+      "category": "Government Scam",
+      "firstReported": "2026-03-05",
+      "relatedScams": [
+        "Foreclosure Relief / Mortgage Rescue Scam"
+      ],
+      "safetyTips": [
+        "Use the IRS's free Offer in Compromise Pre-Qualifier Tool to check eligibility yourself before paying anyone",
+        "Remember the OIC application itself only requires a $205 fee (often waived for low-income taxpayers) plus an initial payment",
+        "If you want help, use a licensed enrolled agent or a reputable accountant in your area rather than relying on aggressive marketing",
+        "Check OIC eligibility using free IRS tools to avoid high-pressure sales tactics"
+      ],
+      "datePublished": "2026-12-16T10:21:58.847Z",
+      "howItWorks": "The IRS's legitimate Offer in Compromise (OIC) program lets certain eligible taxpayers settle tax debt for less than the full amount owed when they can't pay in full or doing so would cause financial hardship, for an application fee of $205 plus an initial payment (waived for qualifying low-income taxpayers). \"OIC mills\" are companies that exploit this real program: they use aggressive or misleading marketing schemes that often overpromise results, then sign up taxpayers — including many who don't qualify — and charge high fees using high-pressure sales tactics. Taxpayers can check their own eligibility using free IRS tools, such as the Offer in Compromise Pre-Qualifier Tool, to avoid falling for these high-pressure sales tactics.",
+      "redFlags": [
+        "Aggressive or misleading marketing about settling IRS tax debt through an Offer in Compromise",
+        "High-pressure sales tactics",
+        "A company charges high fees to taxpayers who don't qualify for an Offer in Compromise",
+        "A company urges you to apply for an Offer in Compromise without you first checking your eligibility using free IRS tools"
+      ],
+      "realExamples": [
+        "The IRS added \"aggressive or misleading Offer in Compromise marketing\" (\"OIC mills\") as item #12 on its 2026 Dirty Dozen list of tax scams, warning that OIC mills often overpromise results and charge high fees to taxpayers who don't qualify for an OIC."
+      ],
+      "source": "IRS, \"Eligible taxpayers may be able to resolve tax debt through an offer in compromise\" and \"Dirty Dozen tax scams for 2026\" — https://www.irs.gov/newsroom/eligible-taxpayers-may-be-able-to-resolve-tax-debt-through-an-offer-in-compromise ; https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+      "spreadPlatforms": [
+        "Television Ads",
+        "Radio Ads",
+        "Direct Mail",
+        "Telemarketing"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
