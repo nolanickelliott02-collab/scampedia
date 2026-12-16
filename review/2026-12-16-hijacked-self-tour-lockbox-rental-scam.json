@@ -1,0 +1,63 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "184",
+    "slug": "hijacked-self-tour-lockbox-rental-scam",
+    "title": "Hijacked Self-Tour Lockbox Rental Scam",
+    "summary": "Scammers impersonate the owner of a real, currently-vacant home for rent or sale and remotely grant victims a working smart-lock or lockbox code through legitimate self-touring apps like Rently, letting renters physically walk through the actual house before stealing their deposit.",
+    "category": "Rental Scam",
+    "firstReported": "2024-02-01",
+    "relatedScams": [
+      "Fake Rental Listing Scam",
+      "AI Voice-Cloned Real Estate Agent Rental Scam",
+      "Online Marketplace Buyer Scam"
+    ],
+    "safetyTips": [
+      "Verify the listing independently by searching the address along with words like \"scam\" or checking county property records to confirm who actually owns the home",
+      "Insist on dealing with a licensed property management company and never send a deposit or rent via wire transfer, cash app, gift card, or ATM cash deposit before signing a verified lease",
+      "Remember that being granted entry through a self-showing lockbox or smart-lock app does not prove the person who sent you the code is authorized to rent out or collect money for that property",
+      "Ask to meet the landlord or an agent in person or via verified video call, and get a copy of the deed or a recent utility bill in the owner's name before paying anything",
+      "Be suspicious of identical listings posted at different prices on multiple sites, or listings that were also advertised for sale rather than rent"
+    ],
+    "datePublished": "2026-12-16T07:52:44.711Z",
+    "howItWorks": "A fraudster finds a real home that's vacant — often one listed for sale or managed by a legitimate self-showing service — and posts it as a cheap rental on Craigslist, Zillow, Facebook Marketplace or TikTok, sometimes reusing the real listing photos or even the real landlord's name and phone number. When a renter inquires, the \"landlord\" (often claiming to be out of town or overseas) has them fill out an application, verify income, and then sends them a legitimate-looking self-tour link or door code, through services such as Rently, that actually unlocks the real property's keypad or lockbox. Because the victim gets to walk through the genuine house in person, exactly as a real self-showing rental would work, their guard drops and they sign a lease and wire a deposit or security funds, sometimes via cash deposited at an ATM, before ever meeting the real owner or a licensed agent. The scammer then disappears, sometimes even producing a fake bank statement claiming the money was refunded, and the victim later discovers the home was never actually for rent, or that the listing was a duplicate of a legitimate for-sale or for-rent listing posted by someone else.",
+    "redFlags": [
+      "\"Landlord\" claims to be out of town, overseas, or otherwise unavailable to meet in person and conducts the entire transaction by text or email",
+      "You're sent a self-tour/lockbox access code or app link instead of meeting an agent or owner on-site, and the rent is noticeably below market for the area",
+      "You're asked to wire money, send cash via an ATM, or pay through a person-to-person app before signing a lease with a licensed property manager",
+      "The same property, phone number, or photos turn up in multiple listings at different prices across different sites or platforms",
+      "Being able to access a property through a self-tour app is treated as proof the person renting it out is authorized to collect payment, when it isn't"
+    ],
+    "realExamples": [
+      "A Redwood City, California couple lost $4,500 after a scammer impersonating a landlord sent them a Rently self-guided tour link that let them walk through a real vacant house; they signed a lease and paid, with one payment made via cash deposited at an ATM, before learning the listing was fraudulent.",
+      "A renter in San Francisco lost more than $18,000 after a scammer impersonating the landlord of an actual vacant unit directed him to a real open house for a listing that had not actually been posted on the site he found it on.",
+      "San Francisco city officials held their first public hearing on rental fraud after the Federal Trade Commission reported consumers filed nearly 65,000 rental scam complaints totaling about $65 million in losses between 2020 and 2025, with officials describing scammers as sophisticated, often overseas-based networks that impersonate real landlords and property companies."
+    ],
+    "source": "ABC7 San Francisco (KGO), https://abc7news.com/post/peninsula-family-scammed-4500-fake-landlord-remotely-granted-entry-tour-redwood-city-home/19965521/; KQED, https://www.kqed.org/news/12109348/san-francisco-supervisors-hold-first-meeting-to-prevent-rental-market-scams",
+    "spreadPlatforms": [
+      "Craigslist",
+      "Zillow",
+      "Facebook Marketplace",
+      "TikTok",
+      "Text Messages",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Rental Listing Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Rental Scam",
+    "suggestedAliases": [
+      "Rently Self-Tour Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.45,
+    "reasoning": "This is a specific mechanism (impersonating landlords and using legitimate self-tour/lockbox services like Rently to grant real physical access) within the broader, already-cataloged 'Fake Rental Listing Scam' pattern of scammers duplicating real listings and collecting deposits for properties not actually for rent; the core fraud (fake landlord, duplicated listing, deposit theft, victim tours real unit) overlaps heavily with that existing entry and with the already-listed 'AI Voice-Cloned Real Estate Agent Rental Scam', making it a known-variant rather than a wholly new pattern."
+  },
+  "queuedAt": "2026-12-16T07:52:51.895Z"
+}

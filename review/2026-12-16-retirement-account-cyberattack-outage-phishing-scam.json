@@ -1,0 +1,61 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "184",
+    "slug": "retirement-account-cyberattack-outage-phishing-scam",
+    "title": "Retirement Account Cyberattack Outage Phishing Scam",
+    "summary": "After 401(k) giant Principal Financial Group took its systems offline for nearly two weeks following a cyberattack, scammers moved in with fake calls, texts, and emails offering to \"restore\" customers' locked retirement accounts in exchange for their Social Security number, login, or MFA codes.",
+    "category": "Investment Scam",
+    "firstReported": "2026-12-04",
+    "relatedScams": [
+      "Financial Institution Support Impersonation Account Takeover Scam",
+      "Fake Bank Fraud Alert Scam",
+      "Phishing Email Scam"
+    ],
+    "safetyTips": [
+      "Never click links in unexpected texts or emails claiming to restore access during a company outage; go directly to the company's official website or app instead",
+      "Only call customer service using a number from a past account statement, card, or the company's verified support page – never a number given to you in an unsolicited message",
+      "Never share your Social Security number, password, or a one-time verification code with anyone who contacts you first, even if they correctly reference a real, publicized outage",
+      "Treat any offer to 'help restore your login' faster than the official company channels as a red flag, and hang up or delete the message",
+      "Once access is restored, review account balances, recent transactions, linked bank accounts, and beneficiary information for anything you didn't authorize"
+    ],
+    "datePublished": "2026-12-16T07:55:27.599Z",
+    "howItWorks": "When a major financial company like a 401(k) recordkeeper publicly discloses a cyberattack or \"suspicious activity\" outage that locks millions of customers out of their accounts, scammers monitor the news coverage and flood affected customers with spoofed calls, texts, and emails timed to the crisis. Because wait times with the real company's call centers balloon and customers are desperate for updates on their retirement savings, the fraudulent messages impersonate the company and offer to help \"verify your identity\" or \"restore your login\" immediately if the victim provides their Social Security number, account password, or a one-time multi-factor authentication code sent to their phone. Some variants go further, with a caller claiming the victim's savings are \"at risk\" and pushing them to transfer funds to a supposedly \"safe\" account. Because the underlying outage is real and widely reported, victims are primed to believe any message referencing it, making this a highly effective moment for identity thieves and account takeover fraud.",
+    "redFlags": [
+      "Unsolicited call, text, or email referencing a real company outage that asks you to 'verify your identity' or 'confirm your Social Security number' to restore access",
+      "A message offers to speed up or bypass the restoration process if you click a link or call a number included in the message itself rather than a number from a past statement",
+      "Urgent language claiming your retirement savings are 'at risk' and must be moved or transferred right away",
+      "A request for a password, login credential, or multi-factor authentication code over phone, text, or email – something legitimate companies say they will never ask for",
+      "The contact channel is different from the company's verified help page, app, or the number printed on a past account statement"
+    ],
+    "realExamples": [
+      "Principal Financial Group, which serves retirement plan participants across tens of thousands of employer plans, took its customer-facing systems offline on December 2, 2026 after detecting suspicious activity, locking out an estimated 11.3 million individuals across 42,000 employer retirement plans for nearly two weeks",
+      "Cybersecurity outlets and consumer finance publications covering the outage explicitly warned that scammers would exploit the confusion by sending fake emails, calls, or texts asking customers to confirm their Social Security number, login credentials, or verification codes to 'restore' frozen 401(k) access",
+      "Principal Financial publicly stated during the outage that it would never contact customers unexpectedly to ask for a password or verification code, and advised customers to use only the phone number on a past statement rather than one provided in an unsolicited message"
+    ],
+    "source": "Kiplinger - https://www.kiplinger.com/retirement/401ks/locked-out-of-your-principal-financial-401-k-account-why-systems-are-still-down-and-how-to-stay-safe",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Text Messages",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Phone Scam",
+    "suggestedAliases": [
+      "Outage Phishing Scam",
+      "Data Breach Opportunistic Phishing Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "The source only briefly warns that scammers \"may try to exploit an outage\" by phishing for passwords, SSNs, or MFA codes during the Principal Financial outage — it does not describe specific scam calls/texts/emails with details beyond that general warning, meaning the candidate's elaborate 'how it works' narrative extrapolates beyond what's stated. This is a known-variant of existing patterns like Financial Institution Support Impersonation Account Takeover Scam and Fake Bank Fraud Alert Scam, applied to a specific real-world crisis (retirement account outage) rather than a wholly new mechanism, though the specific trigger event (401k recordkeeper cyberattack outage) is a somewhat distinct angle not explicitly covered by existing titles."
+  },
+  "queuedAt": "2026-12-16T07:55:35.025Z"
+}
