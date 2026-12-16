@@ -1,6 +1,6 @@
 {
-  "version": 154,
-  "lastUpdated": "2026-12-16T10:22:30.193Z",
+  "version": 155,
+  "lastUpdated": "2026-12-16T23:19:34.619Z",
   "reports": [
     {
       "id": "1",
@@ -7157,6 +7157,49 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "186",
+      "slug": "traveling-asphalt-driveway-paving-scam",
+      "title": "Traveling Asphalt Driveway Paving Scam",
+      "summary": "Unlicensed, out-of-state paving crews show up unannounced claiming they have \"leftover asphalt\" from a nearby job and offer homeowners a cut-rate driveway resurfacing, then switch materials, balloon the price, or demand thousands in cash once the work is already done.",
+      "category": "Shopping Scam",
+      "firstReported": "2004-01-05",
+      "relatedScams": [
+        "Disaster Recovery Contractor Scam",
+        "Rogue Mover \"Hostage Load\" Scam",
+        "Solar / Clean Energy Home Improvement Scam"
+      ],
+      "safetyTips": [
+        "Never agree to same-day paving or driveway work from an unsolicited crew; always get multiple written quotes from established local, licensed contractors first",
+        "Verify the company's license, insurance, and local address with your state contractor licensing board or attorney general's office before any money changes hands",
+        "Get the full price in writing before work starts, and refuse to let a crew expand the scope of work beyond what was agreed",
+        "If pressured or threatened after work has begun, call local law enforcement immediately rather than paying on the spot",
+        "Warn elderly relatives and neighbors specifically, since crews are reported to deliberately target rural homeowners with gravel driveways and older residents living alone"
+      ],
+      "datePublished": "2026-12-16T23:19:18.447Z",
+      "howItWorks": "A crew of workers, often in trucks with out-of-state plates, knocks on a homeowner's door or pulls into the driveway unsolicited, claiming their paving company just finished a job \"down the road\" or for a utility/wind-farm project and has surplus asphalt or gravel they can use at a steep discount if the homeowner agrees right away. Victims are quoted a small, vague price (sometimes \"per foot\" rather than per square foot) for a minor patch job, but the crew then paves the entire driveway or delivers a different, inferior material than promised, and once the job is finished, surrounds the homeowner and demands a dramatically higher final bill, pressuring them to pay immediately in cash or by splitting the charge across several credit cards. The material used is typically cheap, poorly mixed, or just a thin topcoat over existing gravel, so it fails within months, but by then the crew has already moved on to the next town or state.",
+      "redFlags": [
+        "Workers show up unannounced claiming to have \"leftover\" or \"extra\" asphalt from a nearby job",
+        "High-pressure demand to sign or start work the same day, with no written contract",
+        "Vague pricing (e.g., quoted \"per foot\" instead of per square foot) that balloons dramatically once work begins or is finished",
+        "Out-of-state license plates, no local business address, no proof of license or insurance",
+        "Insistence on full payment in cash or across multiple credit cards immediately after the job is done"
+      ],
+      "realExamples": [
+        "In Hopkinsville, Kentucky, a crew quoted an elderly couple roughly $1,500 for a small driveway patch but paved the entire driveway without permission and billed them $64,000 across three credit cards, as reported by the BBB serving Middle Tennessee and Southern Kentucky.",
+        "In Kit Carson and Baca counties, Colorado, a traveling crew offered gravel or road base supposedly left over from a wind-farm project, had residents sign contracts, then delivered and laid asphalt instead before demanding payment.",
+        "The Avoyelles Parish Police Jury in Louisiana warned residents in late 2025 about crews using the leftover-asphalt pitch, noting similar warnings had just been issued by Mississippi's Stone County Sheriff's Department and the Iowa Attorney General's office.",
+        "The Vernon Parish Sheriff's Office in Louisiana reported a case where a company quoted $980 to resurface an elderly couple's driveway, then demanded $2,500 after completing the work."
+      ],
+      "source": "Avoyelles Today, https://www.avoyellestoday.com/scam-alert-asphalt-scammers-last-seen-in-simmesport-keep-an-eye-out/",
+      "spreadPlatforms": [
+        "Door-to-Door Solicitation",
+        "In-Person/Driveway Approach",
+        "Word of Mouth",
+        "Local News and Sheriff Alerts"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
