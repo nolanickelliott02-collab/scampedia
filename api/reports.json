@@ -1,6 +1,6 @@
 {
-  "version": 155,
-  "lastUpdated": "2026-12-16T23:19:34.619Z",
+  "version": 157,
+  "lastUpdated": "2026-12-17T20:58:33.446Z",
   "reports": [
     {
       "id": "1",
@@ -7198,6 +7198,86 @@
         "In-Person/Driveway Approach",
         "Word of Mouth",
         "Local News and Sheriff Alerts"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "187",
+      "slug": "pdf-attachment-mobile-mishing-scam",
+      "title": "PDF Attachment Mobile \"Mishing\" Scam",
+      "summary": "Scammers are now texting malicious PDF files instead of plain links, disguising them as toll bills, delivery notices, or payment invoices so the hidden phishing link slips past phone security scanners.",
+      "category": "Tech Scam",
+      "firstReported": "2025-01-27",
+      "relatedScams": [
+        "Fake Toll Road Text Scam",
+        "Package Delivery Text Scam"
+      ],
+      "safetyTips": [
+        "Never open a PDF attachment texted from an unknown or unexpected number, even if it references a toll, delivery, or payment account",
+        "Go directly to the official EZDriveMA, USPS, or PayPal app or website instead of tapping any button or link inside a texted PDF",
+        "Hang up and call the company back on its verified number if a 'support' call follows a suspicious text or PDF",
+        "Keep mobile security/threat-detection apps updated, since this technique is built to evade older link-scanning tools",
+        "Forward suspicious texts to 7726 (SPAM) and delete them without opening attachments"
+      ],
+      "datePublished": "2026-12-17T20:56:08.725Z",
+      "howItWorks": "Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a \"Click Update\" or \"Pay Now\" button, but researchers at Zimperium's zLabs found the clickable link is hidden inside the PDF's underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, engaging with the PDF also triggers a live follow-up phone call (vishing) where a scammer poses as support to extract payment card details in real time. Because PDFs feel official, are common in business communication, and aren't scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains within days to outrun blocklists.",
+      "redFlags": [
+        "An unsolicited text arrives with a PDF file attached rather than just a plain link",
+        "The PDF urges you to tap a 'Click Update' or 'Pay Now' button to resolve an unpaid toll, delivery, or invoice",
+        "The sender's number is a random long number or VoIP line, not an official toll agency or company short code",
+        "A phone call follows the text asking you to 'verify' or pay by reading out your card number",
+        "The link in the PDF only appears when you tap the button, never as plain visible text"
+      ],
+      "realExamples": [
+        "Zimperium zLabs found over 20 malicious PDF variants and 630 fake USPS phishing pages in a January 2025 campaign that hid phishing links inside PDF files using a previously unseen obfuscation method",
+        "In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts' EZDriveMA toll system with texted PDF attachments, in which attackers generated more than 2,100 phishing domains within days to dodge blocklists",
+        "A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a phishing link with live phone-based social engineering to harvest payment card data"
+      ],
+      "source": "Zimperium zLabs, \"PDF Phishing: The Hidden Mobile Threat\" https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat",
+      "spreadPlatforms": [
+        "Text Messages",
+        "MMS"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "188",
+      "slug": "fake-courier-proof-of-delivery-tracking-scam",
+      "title": "Fake Courier \"Proof of Delivery\" Tracking Scam",
+      "summary": "Fake online stores now pay a network of bogus shipping companies to generate fake tracking numbers and \"delivered\" histories, so they can collect payment and defeat credit-card chargebacks even though nothing was ever shipped.",
+      "category": "Shopping Scam",
+      "firstReported": "2026-12-03",
+      "relatedScams": [
+        "Fake Online Store Scam",
+        "Online Marketplace Buyer Scam"
+      ],
+      "safetyTips": [
+        "Buy from retailers you know, typing their web address directly or using their official app instead of clicking ads or search links",
+        "Look up unfamiliar courier/shipping brand names before trusting a tracking number they provide",
+        "Save screenshots of the order, listing, and tracking page in case you need to dispute the charge",
+        "If an item never arrives despite a 'delivered' tracking status, dispute the charge with your card issuer and explain specifically why you believe the tracking record is fake",
+        "Report suspicious online stores and fake tracking numbers to the BBB Scam Tracker and the FTC at ReportFraud.ftc.gov"
+      ],
+      "datePublished": "2026-12-17T20:58:04.949Z",
+      "howItWorks": "Scam shops that take your money and never ship anything have started outsourcing the \"proof\" part of their fraud. Researchers identified a network of dozens of fake courier companies that sell scam shops fabricated tracking numbers and pre-written, multi-step delivery histories for parcels that were never actually sent. The fake tracking numbers are built to appear on legitimate package-tracking aggregator sites so they look real to both the shopper and the shopper's bank or payment provider. When the buyer never receives the item and disputes the charge, the scam shop submits the bogus \"delivered\" tracking record to the payment processor as proof of delivery, which can make it harder for the victim to win a chargeback. One investigation found the main platform behind this network was generating thousands of fake shipment updates per day, and a separate review of online shopping scam complaints found roughly 1 in 10 mentioned fake tracking information.",
+      "redFlags": [
+        "A brand-new or heavily discounted online store you've never heard of, often found through a social media ad or search result rather than the retailer's real site",
+        "A tracking number from an unfamiliar courier brand that you can't verify independently",
+        "Tracking status updates that appear all at once or were time-stamped before you even completed your purchase",
+        "Shipment shows as 'delivered' on a date you know you never received anything",
+        "Seller pressures fast payment but is slow or unreachable when you ask about order status"
+      ],
+      "realExamples": [
+        "NordVPN's Threat Intelligence team identified a network of 54 fake courier companies that sell fabricated tracking numbers and parcel journeys to online scam shops",
+        "One analysis found the main platform behind the fake-courier network generated an estimated 3,000 to 4,000 fake shipment updates per day",
+        "A review of roughly 121,000 online shopping scam reports submitted to the BBB found about 1 in 10 mentioned fake tracking information"
+      ],
+      "source": "AOL (via NordVPN research), https://www.aol.com/articles/fake-online-stores-using-bogus-210124000.html",
+      "spreadPlatforms": [
+        "Social Media Ads",
+        "Fake Retail Websites",
+        "Search Engines",
+        "AI Shopping Assistants"
       ],
       "isAIDiscovered": true
     }
