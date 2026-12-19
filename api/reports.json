@@ -1,6 +1,6 @@
 {
-  "version": 158,
-  "lastUpdated": "2026-12-18T20:54:30.803Z",
+  "version": 160,
+  "lastUpdated": "2026-12-19T02:06:08.939Z",
   "reports": [
     {
       "id": "1",
@@ -7318,6 +7318,86 @@
         "Text Messages"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "190",
+      "slug": "fake-sober-living-behavioral-health-treatment-center-fraud-targeting-native-americans",
+      "title": "Fake Sober Living / Behavioral Health Treatment Center Fraud Targeting Native Americans",
+      "summary": "Fraudulent \"sober living homes\" and behavioral health outpatient treatment centers lure vulnerable Native American individuals with offers of food, cash, and other inducements, enroll them using their Medicaid benefits, and then bill Medicaid for services that are not actually provided or do not match the time claimed.",
+      "category": "Government Scam",
+      "firstReported": "2023-05-16",
+      "relatedScams": [
+        "Addiction Treatment Center Impersonation Lead-Gen Scam",
+        "Medicare / Health Insurance Scam"
+      ],
+      "safetyTips": [
+        "Be wary of anyone who approaches you or a family member offering food, cash, money for rent, or other gifts in exchange for enrolling in a treatment program",
+        "Be cautious of individuals claiming to be healthcare providers who ask for personal information or medical identity details",
+        "Never let someone else use or bill your Medicaid benefits for services you did not actually receive or cannot verify",
+        "Report suspected fraud to the HHS-OIG Hotline at 1-800-HHS-TIPS (1-800-447-8477) or online at tips.hhs.gov"
+      ],
+      "datePublished": "2026-12-19T02:00:11.212Z",
+      "howItWorks": "HHS-OIG warns that scammers target vulnerable Native Americans by establishing phony sober living homes that claim to provide addiction treatment and support, but which are actually fronts for illegal activity. Employees or recruiters working for fraudulent behavioral health outpatient treatment centers (OTCs) seek out Native Americans outside of reservations and entice them with inducements such as food, cash incentives, money for rent, and other gifts. Perpetrators also masquerade as healthcare providers, offering fake medical services while stealing personal information and medical identities. After an intake process with a licensed behavioral health professional specializing in substance abuse counseling, the suspect company bills Medicaid for services that do not align with the actual time spent, defrauding the program while victims do not receive genuine help.",
+      "redFlags": [
+        "Unsolicited offers of food, cash incentives, money for rent, or other gifts in exchange for enrolling in a treatment program",
+        "Recruiters who are employees of outpatient treatment centers approaching people outside of reservation areas rather than through a referral from a known healthcare provider",
+        "Someone posing as a healthcare provider offering medical services or treatments while collecting your personal information or medical identity",
+        "Billing or intake practices where the time billed to Medicaid does not align with the actual time spent with a licensed behavioral health professional"
+      ],
+      "realExamples": [
+        "HHS-OIG issued a Consumer Alert describing fraud schemes in which scammers set up phony sober living homes claiming to offer addiction treatment and support to Native Americans, while recruiters working for fraudulent outpatient treatment centers lured prospects outside of reservations with offers of food, cash, and money for rent, then billed Medicaid for services not aligned with actual time spent."
+      ],
+      "source": "HHS Office of Inspector General, https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-behavioral-health-otcs",
+      "spreadPlatforms": [
+        "In-Person Recruitment",
+        "Phone",
+        "Referral Networks",
+        "Social Media"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "191",
+      "slug": "workers-compensation-fake-hearing-fraud-scheme",
+      "title": "Workers' Compensation Fake Hearing Fraud Scheme",
+      "summary": "Scammers impersonating judges, government officials, attorneys, and workers' compensation professionals contact injured workers and pressure them to join fake online hearings and pay money to \"receive\" benefits or a settlement.",
+      "category": "Government Scam",
+      "firstReported": "2026-04-27",
+      "relatedScams": [
+        "Fake Process Server Phishing Call Scam",
+        "Government Grant Scam",
+        "Phantom Debt Collector Scam"
+      ],
+      "safetyTips": [
+        "Never send money in exchange for workers' compensation benefits or a settlement",
+        "Know that the Industrial Commission does not contact workers' compensation claimants by text, video call, or social media",
+        "If you have concerns about the legitimacy of an email or phone call purporting to be from the Industrial Commission, do not respond to or click any links, and do not give any information to the caller — instead call the Industrial Commission's information specialists to verify",
+        "Report any request for payment in exchange for workers' compensation benefits or a settlement immediately to the Industrial Commission"
+      ],
+      "datePublished": "2026-12-19T02:05:33.634Z",
+      "howItWorks": "Fraudulent actors contact people who have filed workers' compensation claims through phone calls, emails, texts, video calls, and social media, impersonating judicial officials, government employees, attorneys, and other workers' compensation professionals. Using official-looking communications, they convince the injured worker to attend a fake online workers' compensation hearing and then demand money before the victim can supposedly receive an award of benefits or a settlement. The scheme has been reported across multiple states, including western and south central states as well as Tennessee, and appears to specifically target Spanish-speaking claimants.",
+      "redFlags": [
+        "Being asked to make any payment before receiving workers' compensation benefits or a settlement",
+        "Being contacted about your claim via text message, video call, or social media rather than official mail or verified phone lines",
+        "Pressure to join an online hearing and pay money to receive an award or settlement",
+        "Callers claiming to be judges, government employees, attorneys, or workers' compensation professionals who demand money",
+        "Communications targeting Spanish-speaking claimants"
+      ],
+      "realExamples": [
+        "The North Carolina Industrial Commission reported a sophisticated fraud scheme targeting workers' compensation claimants across multiple states through official-looking communications and fake hearings, with incidents also reported in western, south central, and Tennessee jurisdictions.",
+        "Scammers contacted injured workers through phone, email, text, video call, and social media, convincing them to attend fake online workers' compensation hearings and pay money to receive an award or settlement."
+      ],
+      "source": "North Carolina Industrial Commission, https://www.ic.nc.gov/news/press-releases/2026/04/27/north-carolina-industrial-commission-warns-workers-compensation-fraud-scheme-targeting-injured",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Email",
+        "Text Messages",
+        "Video Calls",
+        "Social Media"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
