@@ -1,6 +1,6 @@
 {
-  "version": 160,
-  "lastUpdated": "2026-12-19T02:06:08.939Z",
+  "version": 162,
+  "lastUpdated": "2026-12-19T20:09:48.898Z",
   "reports": [
     {
       "id": "1",
@@ -7398,6 +7398,82 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "192",
+      "slug": "fake-blockchain-recruiter-cita-lab-malware-job-scam",
+      "title": "Fake Blockchain Recruiter \"CITA Lab\" Malware Job Scam",
+      "summary": "North Korean state hackers built a fake blockchain infrastructure company called \"CITA Lab\" to recruit DevOps employees at crypto and blockchain firms, then used fraudulent \"code review tests\" to secretly install malware that stole credentials and company crypto assets.",
+      "category": "Employment Scam",
+      "firstReported": "2026-07-01",
+      "relatedScams": [
+        "Deepfake Job Candidate / Fake AI Employee Scam",
+        "Fake Job Offer Scam"
+      ],
+      "safetyTips": [
+        "Never clone or execute unverified code repositories, especially as part of a 'job interview,' on any device that has access to corporate systems, wallets, or sensitive credentials",
+        "Independently verify a recruiting company's legitimacy through sources outside its own website, such as business registries, press coverage, or mutual industry contacts, before engaging further",
+        "Run any required coding tests only in a contained/isolated environment, and do not execute code or files on company devices as part of a purported 'code review test' or 'skill assessment'",
+        "Report suspicious recruitment contacts, including the recruiter's profile, company name, domains, and any compromise, to your employer's security team and to the FBI at ic3.gov"
+      ],
+      "datePublished": "2026-12-19T20:06:15.308Z",
+      "howItWorks": "Hackers tied to the North Korean group TraderTraitor set up a fictitious blockchain infrastructure company with its own website and job listings, then posted openings and also directly messaged DevOps (development operations) employees at real blockchain and cryptocurrency companies through LinkedIn and its Chinese equivalent, Maimai, offering fraudulent employment opportunities. As part of the fake hiring process, targets were invited to complete an \"interview\" or \"code review test\" that required them to clone and run code from a rigged Git repository hosted on lookalike domains. Running this \"test\" secretly installed malware that stole the victim's login credentials, escalated the attacker's access, and was ultimately used to drain the victim's employer's cryptocurrency holdings, all while the target believed they were simply going through a normal technical hiring exercise.",
+      "redFlags": [
+        "An unsolicited job offer or recruiter message for a DevOps/crypto role via LinkedIn, Maimai, or similar platforms from a company you've never heard of",
+        "A required coding exercise, 'skills test,' or 'code review' that asks you to clone and execute a git repository on your own or a work computer",
+        "Recruiter company has a professional-looking website and job postings but little independent verification, press coverage, or employee presence outside its own site"
+      ],
+      "realExamples": [
+        "The FBI's IC3 warned that since at least late July 2026, TraderTraitor actors operated a front company called CITA Lab, which portrayed itself as a blockchain infrastructure provider and posted job listings on its own website and on professional networking and employment platforms.",
+        "Individuals posing as CITA Lab recruiters used LinkedIn and its Chinese equivalent, Maimai, to directly message DevOps employees at blockchain and cryptocurrency companies with fraudulent employment opportunities.",
+        "In October 2026, infrastructure associated with the CITA Lab campaign was taken offline, and the FBI notified blockchain and cryptocurrency companies of DevOps employees who had been compromised by the campaign."
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3), PSA I-121726-PSA, https://www.ic3.gov/PSA/2026/PSA261217",
+      "spreadPlatforms": [
+        "LinkedIn",
+        "Professional networking platforms",
+        "Job boards",
+        "Email"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "193",
+      "slug": "amazon-prime-settlement-refund-scam",
+      "title": "Amazon Prime Settlement Refund Scam",
+      "summary": "Scammers are exploiting the real FTC-Amazon Prime settlement by calling, texting, or emailing people to \"help\" them claim a refund, demanding fees or personal/financial information for payments that are actually automatic and free.",
+      "category": "Government Scam",
+      "firstReported": "2026-10-08",
+      "relatedScams": [
+        "Fake Class Action Settlement Notice Scam",
+        "FTC Official Impersonation Bitcoin ATM Scam",
+        "CFPB Imposter Scam"
+      ],
+      "safetyTips": [
+        "Remember real settlement refunds are automatic and may arrive by mailed check, PayPal, or Venmo, with no fees required to claim them",
+        "Do not pay a fee, share a password, or provide sensitive information to get a refund",
+        "You do not need to apply, fill out a form, or click a special link to receive a legitimate refund",
+        "To check your status, sign in to your Amazon account and contact customer service through your account",
+        "Remember that the FTC and Amazon are not calling customers about these refunds, so be suspicious of unexpected calls about the settlement"
+      ],
+      "datePublished": "2026-12-19T20:09:17.574Z",
+      "howItWorks": "Amazon is sending automatic refunds to millions of Prime customers under a real settlement in which Amazon agreed to pay up to $1.5 billion in consumer redress plus a $1 billion civil penalty over allegations it enrolled people in Prime without consent and made cancellation difficult. Because the real payouts are legitimate and widely reported, scam messages may look similar to legitimate notices, claiming recipients qualify for a refund (often citing the real $200 maximum) and directing them to pages branded with Amazon and FTC language. The FTC notes that it and Amazon are not calling customers about these refunds, and warns that a promise of more than $200, a request for payment or sensitive information, or an unexpected call claiming to be about the settlement should raise suspicion. Victims may be asked to pay a fee, share a password, or provide sensitive information to receive a refund, even though no such steps are required to get the real, automatic payment.",
+      "redFlags": [
+        "An unexpected call claiming to be about the Prime settlement refund",
+        "Any request to pay a fee or provide a password or other sensitive information to get a refund",
+        "A promise of more than $200, the settlement's stated maximum per customer",
+        "Being told you need to apply, fill out a form, or click a special link to claim the refund"
+      ],
+      "realExamples": [
+        "Scam messages may look similar to real notices, but the FTC says real payments are automatic and there are no fees to claim them; one customer received $25 through Venmo with a note identifying the payment as part of the FTC v. Amazon.com Prime subscription case and including a claim ID, illustrating the legitimate process that scammers try to imitate."
+      ],
+      "source": "KCTV5, https://www.kctv5.com/2026/10/08/amazon-prime-settlement-refunds-are-going-out-heres-how-spot-scam/",
+      "spreadPlatforms": [
+        "Text Messages",
+        "Email",
+        "Phone Calls"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
