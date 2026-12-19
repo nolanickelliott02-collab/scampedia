@@ -1,0 +1,60 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "190",
+    "slug": "fake-ftc-website-cloning-scam",
+    "title": "Fake FTC Website Cloning Scam",
+    "summary": "Scammers clone the Federal Trade Commission's real website — copying its logo, design, and even a fake \"report fraud\" form — on look-alike domains to trick people into handing over personal and financial information.",
+    "category": "Government Scam",
+    "firstReported": "2026-11-12",
+    "relatedScams": [
+      "Spoofed IC3/FBI Fraud-Reporting Website Scam",
+      "FTC Impersonator Fake Employee ID Refund Recovery Scam"
+    ],
+    "safetyTips": [
+      "Type ftc.gov or consumer.ftc.gov directly into your browser instead of clicking links in calls, texts, or emails",
+      "Confirm any FTC-related web address ends in .gov before entering any personal information",
+      "Hang up on unsolicited calls claiming to be FTC agents and independently verify through the FTC's official contact channels",
+      "Never pay money or share Social Security, bank, or card details to \"claim\" a refund or resolve a supposed case",
+      "Report suspected imposter sites and contacts to the real ReportFraud.ftc.gov"
+    ],
+    "datePublished": "2026-12-18T20:55:55.164Z",
+    "howItWorks": "Fraudsters build fake websites that use the FTC's name, logo, web design, or content to look like the agency's official site, then drive victims to them through unexpected calls, texts, emails, or social media messages claiming to be from \"FTC agents\" investigating a case, offering a refund, or warning of a compromised account. The fake sites often sit on domains ending in .com, .org, .us, or .online instead of .gov, and some include an imposter version of the FTC's real \"ReportFraud.ftc.gov\" complaint form so that anything a victim types in — Social Security numbers, bank details, or case information — goes straight to the scammer. The callers or messages may also show fake FTC credentials, such as a badge, and give a real or made-up employee name and case number to sound legitimate before directing the person to the cloned site to \"verify\" their identity or claim money.",
+    "redFlags": [
+      "Website address does not end in .gov (real FTC sites always do, including ReportFraud.ftc.gov)",
+      "Unexpected call, text, or email claiming to be from an FTC agent or investigator with a badge number or case number",
+      "You're directed to a linked website to \"verify\" your identity or enter personal/financial information to get a refund",
+      "Pressure to act quickly on a supposed investigation, lawsuit, or compromised account",
+      "Request to pay a fee or confirm sensitive details through the site or over the phone"
+    ],
+    "realExamples": [
+      "The FTC's November 2026 consumer alert says it received more than 1 million imposter scam reports with $3.5 billion in reported losses, many involving scammers pretending to be the FTC, including fake FTC websites.",
+      "The FTC alert notes scammers clone the agency's website using its name, logo, web design, or content, on domains ending in .com, .org, .us, or .online rather than .gov.",
+      "WRTV Indianapolis reported the FTC saying scammers are 'actually copying our website' to create convincing look-alikes that target people searching for a legitimate site to report fraud.",
+      "Since its Impersonation Rule took effect in April 2024, the FTC says it has demanded the removal of more than 30 FTC imposter websites."
+    ],
+    "source": "WRTV, \"Feds issue warning about fake FTC websites,\" https://www.wrtv.com/i-team/feds-issue-warning-about-fake-ftc-websites/",
+    "spreadPlatforms": [
+      "Websites",
+      "Text Messages",
+      "Email",
+      "Phone Calls",
+      "Social Media"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Spoofed IC3/FBI Fraud-Reporting Website Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This closely mirrors the existing \"Spoofed IC3/FBI Fraud-Reporting Website Scam\" pattern — cloning a federal agency's official fraud-reporting website/form to harvest personal data — just with the FTC instead of IC3/FBI. It's also conceptually overlapping with existing FTC impersonation entries (e.g., FTC Official Impersonation Bitcoin ATM Scam, FTC Impersonator Fake Employee ID Refund Recovery Scam), making this a known-variant rather than a genuinely new pattern."
+  },
+  "queuedAt": "2026-12-18T20:56:01.080Z"
+}

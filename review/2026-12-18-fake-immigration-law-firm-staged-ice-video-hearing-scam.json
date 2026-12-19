@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "190",
+    "slug": "fake-immigration-law-firm-staged-ice-video-hearing-scam",
+    "title": "Fake Immigration Law Firm & Staged ICE Video Hearing Scam",
+    "summary": "Scammers posing as immigration attorneys and \"law firms\" — sometimes backed by fake websites that mimic ICE.gov — stage phony video hearings with actors playing lawyers and immigration officers to extract thousands of dollars from frightened immigrant families.",
+    "category": "Government Scam",
+    "firstReported": "2026-04-28",
+    "relatedScams": [
+      "AI-Cloned Fake Immigration Attorney Scam",
+      "USCIS / Immigration Scam",
+      "Digital Arrest Scam"
+    ],
+    "safetyTips": [
+      "Verify any attorney through your state bar association's lookup tool before paying anything, since every state has a website to confirm whether an attorney or accredited representative has an active license",
+      "Remember that ICE and other federal agencies only operate official sites ending in \".gov\" and do not conduct deportation proceedings over a privately arranged video call",
+      "Never send payment for legal or immigration services through person-to-person payment apps like Zelle to someone found on social media",
+      "Report suspected immigration scams to local law enforcement, a legitimate legal aid organization, or the state attorney general, even if you fear discussing your immigration status",
+      "Get any immigration legal agreement in writing with a licensed attorney's verifiable business information before paying a cent"
+    ],
+    "datePublished": "2026-12-18T20:58:24.709Z",
+    "howItWorks": "Criminal networks advertise fake immigration law practices on Facebook, Instagram, and WhatsApp, often using the name of a real or invented law office to appear legitimate. Families worried about a detained or undocumented relative reach out for help and are directed to pay fees through Zelle or similar apps. To make the scheme convincing, the scammers sometimes build entire fake government-style websites impersonating U.S. Immigration and Customs Enforcement, complete with client testimonials, and then stage a \"formal immigration meeting\" over Zoom where actors identify themselves by name and present themselves as a lawyer and an immigration officer, with one person even appearing on camera wearing a vest designed to look like ICE gear. Victims who question the process are often reluctant to push back or report the fraud afterward because they fear that doing so could affect their own or a family member's immigration status.",
+    "redFlags": [
+      "A \"law firm\" found only through a social media ad or direct message rather than a verified, licensed practice",
+      "Payment demanded via Zelle, cash app, or wire transfer instead of a traceable business account or signed contract",
+      "A supposed government or ICE website that doesn't end in \".gov\"",
+      "An online \"hearing\" or legal meeting conducted only by video call with no option to verify the attorney or officer's identity independently",
+      "High upfront fees promised to delay deportation, guarantee a work permit, or resolve a case quickly"
+    ],
+    "realExamples": [
+      "NBC News/Noticias Telemundo documented six immigrants across five states who lost between $1,300 and $11,000 to criminal networks posing as law firms and staging fake hearings via video call, with victims paying scammers through Zelle transfers",
+      "A Chattanooga-area immigration advocate uncovered a company calling itself \"Johnson Smith Immigration and Legal Services\" that had built a fake website titled \"ICE Department .org\" designed to resemble the real ICE.gov site, complete with client testimonials, to convince a family their detained relative's case was being legitimately handled",
+      "A Houston mother described being contacted by someone claiming to be an immigration attorney who then arranged a formal video meeting where people identified themselves as a lawyer and an immigration officer, with one appearing to wear an ICE vest on camera"
+    ],
+    "source": "NBC News, https://www.nbcnews.com/news/us-news/scammers-target-immigrants-fear-deportation-rcna331705; Click2Houston, https://www.click2houston.com/news/local/2026/02/02/houston-mother-warns-of-immigration-scam-after-fake-lawyer-ice-impersonation-cost-her-thousands/",
+    "spreadPlatforms": [
+      "Social Media",
+      "WhatsApp",
+      "Video Calls",
+      "Websites"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "AI-Cloned Fake Immigration Attorney Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [],
+    "focusesOnUS": true,
+    "confidence": 0.65,
+    "reasoning": "This closely overlaps with the existing 'AI-Cloned Fake Immigration Attorney Scam' and 'USCIS / Immigration Scam' entries — fake lawyers impersonating immigration attorneys via social media/video calls to extract fees from immigrant families is the same core pattern, with staged video hearings and fake ICE-style websites being an elaboration rather than a fundamentally new scheme. The source (NBC News/Noticias Telemundo) is credible and details real victim losses ($1,300-$11,000), but this appears to be a variant/elaboration of an already-catalogued pattern rather than a distinct new one."
+  },
+  "queuedAt": "2026-12-18T20:58:34.409Z"
+}
