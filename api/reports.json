@@ -1,6 +1,6 @@
 {
-  "version": 162,
-  "lastUpdated": "2026-12-19T20:09:48.898Z",
+  "version": 163,
+  "lastUpdated": "2026-12-21T01:59:19.844Z",
   "reports": [
     {
       "id": "1",
@@ -7474,6 +7474,42 @@
         "Phone Calls"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "194",
+      "slug": "efin-phishing-scam-targeting-tax-professionals",
+      "title": "EFIN Phishing Scam Targeting Tax Professionals",
+      "summary": "Scammers pose as tax software providers and email tax preparers demanding their Electronic Filing Identification Number (EFIN) documentation, then use the stolen number to steal client data and file fraudulent tax returns for refunds.",
+      "category": "Phone Scam",
+      "firstReported": "2025-08-14",
+      "relatedScams": [
+        "Ghost Tax Preparer Scam",
+        "Phishing Email Scam",
+        "Fake Antivirus / Scareware Scam"
+      ],
+      "safetyTips": [
+        "Never provide EFIN documentation, e-Services usernames, or passwords in response to an unsolicited email or fax",
+        "Verify any request for EFIN information by contacting your tax software provider directly through their official portal, not a number or link in the email",
+        "Save the suspicious email, including its header, and report it as an attachment to phishing@irs.gov",
+        "Notify the Treasury Inspector General for Tax Administration (TIGTA) if the email impersonates the IRS, and contact your local IRS Stakeholder Liaison right away if you suspect data theft"
+      ],
+      "datePublished": "2026-12-21T01:58:55.405Z",
+      "howItWorks": "The IRS warns that a common scam geared towards tax pros aims to collect their Electronic Filing Identification Numbers, with the scammer posing as a tax software provider and emailing the tax pro with a request to provide their EFIN information by fax. When the tax pro faxes back their EFIN information, the scammer uses the information to steal client data and file fraudulent tax returns for refunds. The IRS stresses that requests for EFIN information should be handled through the appropriate tax software preparation provider's portal after the request has been verified, not via unsolicited email or fax.",
+      "redFlags": [
+        "An unsolicited email claiming to be from a tax software provider asking you to fax or email your EFIN documentation",
+        "A request to provide EFIN information by fax in response to an unsolicited email",
+        "A request to verify your EFIN by sending documents or e-Services login credentials outside the official software provider portal"
+      ],
+      "realExamples": [
+        "IRS Tax Tip 2025-57 describing scammers posing as tax software providers and requesting EFIN documents by fax from tax professionals"
+      ],
+      "source": "IRS Newsroom, \"Tax pros: EFIN scams don't sleep\" (IRS Tax Tip 2025-57), https://www.irs.gov/newsroom/tax-pros-efin-scams-dont-sleep",
+      "spreadPlatforms": [
+        "Email",
+        "Fax"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
