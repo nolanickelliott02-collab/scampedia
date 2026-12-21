@@ -1,6 +1,6 @@
 {
-  "version": 163,
-  "lastUpdated": "2026-12-21T01:59:19.844Z",
+  "version": 164,
+  "lastUpdated": "2026-12-21T13:10:27.990Z",
   "reports": [
     {
       "id": "1",
@@ -7510,6 +7510,43 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "195",
+      "slug": "ai-face-swap-live-video-call-romance-scam",
+      "title": "AI Face-Swap Live Video Call Romance Scam",
+      "summary": "Overseas romance-scam operations are now using real-time AI face-swapping and voice-cloning during live video calls, so an operator can briefly appear and sound like a fabricated persona and defeat the common advice to \"ask for a video call\" to confirm a new online partner is real. Google reported the technique spreading across scam compounds in its December 2026 fraud advisory.",
+      "category": "Romance Scam",
+      "firstReported": "2026-12-10",
+      "relatedScams": [
+        "AI Chatbot Romance Scam",
+        "Video Call Deepfake Extortion Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Do not treat a single short video call as proof someone is who they claim, especially if they cut it short or blame a bad connection",
+        "Ask unscripted questions during a video call and watch for lag, glitching, or lighting and audio that do not quite match",
+        "Never send money, gift cards, or cryptocurrency to someone you have only met online, even after a video call",
+        "Talk to a trusted friend or family member about a new online relationship before sending any money",
+        "Report a suspected romance scam to the FTC at ReportFraud.ftc.gov"
+      ],
+      "datePublished": "2026-12-21T13:10:27.990Z",
+      "howItWorks": "A scammer builds a relationship over weeks through a dating app, social media, or messaging app, following the same long-game pattern used in romance and \"pig butchering\" scams. When the victim grows suspicious and asks for a live video call to confirm the person is real, an operator inside an overseas scam compound uses AI software that face-swaps a fabricated or stolen persona onto their own face and clones a matching voice in real time during the call, then ends it quickly, citing a bad connection or similar excuse. Google reported in December 2026 that scam compounds in Southeast Asia and fraud networks in West Africa are sharing access to this kind of AI software specifically to get past video-call identity checks, after which the relationship continues toward requests for money or crypto \"investments.\"",
+      "redFlags": [
+        "A video-call partner who cuts the call unusually short or blames a bad connection, bad lighting, or a broken camera",
+        "Facial movement, lighting, or audio that looks or sounds slightly off, delayed, or out of sync during a video call",
+        "An online romantic partner who has never met you in person and avoids any verification beyond one brief video call",
+        "Pressure to send money, gift cards, or put money into a crypto \"investment\" soon after the relationship is confirmed by video"
+      ],
+      "realExamples": [],
+      "source": "Google, December 2026 fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Social Media",
+        "Video Calls",
+        "Messaging Apps"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
