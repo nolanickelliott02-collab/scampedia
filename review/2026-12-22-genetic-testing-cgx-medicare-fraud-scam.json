@@ -1,0 +1,59 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "196",
+    "slug": "genetic-testing-cgx-medicare-fraud-scam",
+    "title": "Genetic Testing (CGx) Medicare Fraud Scam",
+    "summary": "Scammers offer Medicare beneficiaries \"free\" genetic testing or cheek swabs at health fairs, over the phone, or door-to-door, then use the beneficiary's Medicare number to bill Medicare for unnecessary tests or commit identity theft.",
+    "category": "Government Scam",
+    "firstReported": "2019-06-03",
+    "relatedScams": [
+      "Medicare / Health Insurance Scam"
+    ],
+    "safetyTips": [
+      "Only agree to genetic testing when it is ordered by a physician you know and trust",
+      "Never give your Medicare number to a telemarketer, door-to-door solicitor, or booth representative offering free tests or screenings",
+      "Be suspicious of any unsolicited request for your Medicare information, even if it's framed as a free health benefit",
+      "Report suspected Medicare fraud or genetic testing scams to the HHS-OIG Hotline at 1-800-HHS-TIPS (1-800-447-8477) or online at oig.hhs.gov"
+    ],
+    "datePublished": "2026-12-22T03:53:56.302Z",
+    "howItWorks": "A recruiter or telemarketer approaches a Medicare beneficiary in person, by mail, or by phone and offers a \"free\" genetic test (often framed as cancer risk or general health screening) using only a cheek swab. To \"process\" the free test, the beneficiary is asked to confirm or hand over personal and Medicare information. According to HHS-OIG's fraud alert, a doctor involved in the scheme then orders the test for the beneficiary even if it is not medically necessary and receives a kickback from the recruiter for doing so, after which a lab runs the test and bills Medicare for reimbursement, sharing the proceeds back with the recruiter. The beneficiary's stolen Medicare information can also be reused for other fraudulent billing or identity theft.",
+    "redFlags": [
+      "Unsolicited offer of a 'free' genetic test, cheek swab, or cancer screening in exchange for your Medicare number",
+      "Approach comes via telemarketing calls, door-to-door visits, or a booth at a health fair or public event rather than from your own physician",
+      "You're asked to verify personal or Medicare information before any doctor you know has evaluated you",
+      "A testing kit arrives in the mail that you never discussed with your own physician"
+    ],
+    "realExamples": [
+      "HHS-OIG's fraud alert describes scammers offering Medicare beneficiaries 'free' genetic testing or cheek swabs in order to obtain beneficiaries' personal information for fraudulent purposes, as of the alert's most recent update",
+      "The alert outlines a four-party scheme chain: a recruiter/marketer targets the beneficiary for testing, a doctor orders the test even if medically unnecessary in exchange for a kickback, and a lab runs the test and bills Medicare, sharing proceeds with the recruiter",
+      "News coverage of the alert noted scammers used telemarketing calls, door-to-door visits, and booths at health fairs and other public events to reach Medicare beneficiaries"
+    ],
+    "source": "HHS Office of Inspector General, Consumer Alerts & Fraud Alert: Genetic Testing Scam, https://oig.hhs.gov/fraud/consumer-alerts/ and https://oig.hhs.gov/documents/root/182/genetic-testing-scam-text_1.pdf",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "In-Person/Door-to-Door",
+      "Public Events/Health Fairs",
+      "Mail"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Medicare / Health Insurance Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "low",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [
+      "CGx Scam",
+      "Cheek Swab Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.65,
+    "reasoning": "This is a specific sub-type of Medicare fraud (genetic testing/cheek swab kickback scheme) that falls under the broader existing 'Medicare / Health Insurance Scam' category already in the database; the source text itself is largely a general HHS-OIG index page listing many such alerts (brace scam, urinary catheter scam, etc.) rather than detailed unique content, suggesting this is a variant rather than a wholly new pattern."
+  },
+  "queuedAt": "2026-12-22T03:54:04.687Z"
+}
