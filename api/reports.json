@@ -8,7 +8,7 @@
       "title": "Grandparent Emergency Scam",
       "summary": "Scammers call pretending to be your grandchild in trouble — arrested, in an accident, or at the hospital — and urgently need bail money or medical fees sent via gift cards or wire transfer.",
       "category": "Phone Scam",
-      "firstReported": "2020-01-01T00:00:00Z",
+      "firstReported": "2011-07-01T00:00:00Z",
       "relatedScams": [
         "AI Voice Clone Scam",
         "Fake IRS Tax Refund Scam",
@@ -29,10 +29,10 @@
         "The voice sounds \"a little different\" but is explained away as a bad connection or a swollen jaw from the accident."
       ],
       "realExamples": [
-        "A grandmother in Ohio sent $9,000 in Target gift cards after a caller claiming to be her grandson said he needed bail money after a DUI arrest.",
-        "A retired couple wired $12,000 to a \"lawyer\" after their granddaughter's voice appeared to describe a car accident abroad — the granddaughter was safe at home the entire time."
+        "In July 2016 the Ohio Attorney General said 11 Ohioans had reported losing an average of $3,800 each to the grandparent scam in the past month, most of them paying with iTunes gift cards.",
+        "The Ohio Attorney General's July 2011 newsletter described a grandmother who wired $5,800 after a call about her granddaughter, then kept getting calls and sent $14,600 in all."
       ],
-      "source": "FTC Consumer Advice, \"Family Emergency Scams,\" https://consumer.ftc.gov/all-scams/family-emergency-scams",
+      "source": "FTC Consumer Advice, \"Family Emergency Scams,\" https://consumer.ftc.gov/all-scams/family-emergency-scams; Ohio Attorney General (July 2016), https://ohioattorneygeneral.gov/Media/News-Releases/July-2016/Attorney-General-DeWine-Warns-of-Grandparent-Scams; Ohio Attorney General Consumer Advocate (July 2011), https://ohioattorneygeneral.gov/Media/Newsletters/Consumer-Advocate/July-2011/Don%E2%80%99t-let-your-family-fall-prey-to-grandparent-sca",
       "spreadPlatforms": [
         "Phone Calls",
         "Text Messages",
@@ -1381,7 +1381,7 @@
       "title": "FTC Official Impersonation Bitcoin ATM Scam",
       "summary": "Scammers are cold-calling consumers claiming to be real, named FTC leaders like Chief Privacy Officer John Krebs or Chairman Andrew Ferguson, falsely accusing them of crimes like money laundering and pressuring them to \"resolve\" the matter by depositing cash into a Bitcoin ATM.",
       "category": "Government Scam",
-      "firstReported": "2025-09-01",
+      "firstReported": "2025-02-01",
       "relatedScams": [
         "FTC Impersonator Fake Employee ID Refund Recovery Scam",
         "Spoofed IC3/FBI Fraud-Reporting Website Scam",
@@ -1409,7 +1409,7 @@
         "FTC alert (Sept. 2025) describing scammers falsely claiming to be FTC Commissioners, using spoofed numbers and threats of legal action",
         "Consumer alert describing scammers impersonating FTC Chairman Andrew Ferguson as the 'latest twist' in these schemes"
       ],
-      "source": "FTC Consumer Advice, \"Scammers are impersonating FTC Chief Privacy Officer John Krebs,\" Dec. 9, 2025, https://consumer.ftc.gov/consumer-alerts/2025/12/scammers-are-impersonating-ftc-chief-privacy-officer-john-krebs",
+      "source": "FTC Consumer Advice, \"Scammers are impersonating FTC Chief Privacy Officer John Krebs,\" Dec. 9, 2025, https://consumer.ftc.gov/consumer-alerts/2025/12/scammers-are-impersonating-ftc-chief-privacy-officer-john-krebs; FTC (September 2025), https://consumer.ftc.gov/consumer-alerts/2025/09/no-thats-not-ftc-commissioner-phone; FTC on Chairman Ferguson impersonators, https://consumer.ftc.gov/node/87429",
       "spreadPlatforms": [
         "Phone Calls",
         "Text Messages",
@@ -1578,9 +1578,9 @@
       "realExamples": [
         "FBI Boston documented 103 gold bar and bulk cash courier scam cases across New England from 2023 to May 2025, with losses totaling over $26 million, about 98% involving victims over age 60.",
         "Nationwide, the FBI documented at least 1,737 instances of courier pickups of bulk cash or gold bars during the same period, with losses of roughly $186 million.",
-        "A South Boston man was indicted for allegedly defrauding a 75-year-old man in Berkshire County out of $500,000 through this scheme."
+        "A South Boston man pleaded guilty to taking part in a scheme that took about $500,000 from a 75-year-old man in Berkshire County, Massachusetts. It began with a fake Microsoft pop-up on his computer."
       ],
-      "source": "FBI Boston Division, \"FBI Boston Warns of Increase in Gold Bar and Bulk Cash Courier Scams,\" September 22, 2025, https://www.fbi.gov/contact-us/field-offices/boston/news/fbi-boston-warns-of-increase-in-gold-bar-and-bulk-cash-courier-scams",
+      "source": "FBI Boston Division, \"FBI Boston Warns of Increase in Gold Bar and Bulk Cash Courier Scams,\" September 22, 2025, https://www.fbi.gov/contact-us/field-offices/boston/news/fbi-boston-warns-of-increase-in-gold-bar-and-bulk-cash-courier-scams; U.S. Department of Justice, https://www.justice.gov/usao-ma/pr/south-boston-man-pleads-guilty-role-wire-fraud-conspiracy-defrauded-victim-nearly-500000",
       "spreadPlatforms": [
         "Phone Calls",
         "In-Person",
@@ -1873,12 +1873,12 @@
         "Company name that has no findable, verifiable lending license or history"
       ],
       "realExamples": [
-        "FTC Consumer Alert (Jan. 20, 2026) describing a text \\\"supposedly following up on a $10,000 loan application\\\" from someone who never applied",
+        "FTC Consumer Alert (Jan. 20, 2026) describing a text \"supposedly following up on a $10,000 loan application\" from someone who never applied",
         "New Hampshire Banking Department reissued the FTC's fake loan text alert to warn state residents in January 2026",
-        "Reports describe a persistent operation using the name \\\"CNFI USA\\\" and an \\\"Alexis\\\" persona sending nearly identical pre-approval texts, with complaints filed with BBB and ScamPulse between 2025 and early 2026",
+        "Between May and December 2025, people told BBB Scam Tracker about repeated texts from \"Alexis\" at \"CNFI USA\" following up on loan requests they said they never made.",
         "Military Consumer (a federal consumer-protection site) republished the FTC guidance on spotting fake loan texts in January 2026"
       ],
-      "source": "Federal Trade Commission, Consumer Alert \"Can you spot a fake loan text scam?\" (Jan. 20, 2026), https://consumer.ftc.gov/consumer-alerts/2026/01/can-you-spot-fake-loan-text-scam",
+      "source": "Federal Trade Commission, Consumer Alert \"Can you spot a fake loan text scam?\" (Jan. 20, 2026), https://consumer.ftc.gov/consumer-alerts/2026/01/can-you-spot-fake-loan-text-scam; BBB Scam Tracker, https://www.bbb.org/scamtracker/lookupscam/989112; BBB Scam Tracker, https://www.bbb.org/scamtracker/lookupscam/1143201",
       "spreadPlatforms": [
         "Text Messages",
         "Robocalls"
@@ -1905,7 +1905,7 @@
         "Monitor your bank and credit card statements for unauthorized charges if you've already clicked a suspicious toll link, and consider freezing your credit"
       ],
       "datePublished": "2026-08-07T09:37:40.635Z",
-      "howItWorks": "Victims receive an unsolicited SMS or iMessage claiming they have an outstanding toll balance or violation on a real regional toll system, often threatening late fees, suspended registration, or legal action if they don't pay right away. The message includes a link to a spoofed website that closely mimics the real toll agency's site, where victims are prompted to \"log in\" or enter payment details, Social Security numbers, or other personal data to resolve the supposed debt. Instead of paying a toll, victims hand their credit card numbers and personal information directly to criminals, who can then make fraudulent charges or commit identity theft. The scam has become the leading driver of a broader surge in government-impersonation fraud reported to the FTC.",
+      "howItWorks": "Victims receive an unsolicited SMS or iMessage claiming they have an outstanding toll balance or violation on a real regional toll system, often threatening late fees, suspended registration, or legal action if they don't pay right away. The message includes a link to a spoofed website that closely mimics the real toll agency's site, where victims are prompted to \"log in\" or enter payment details, Social Security numbers, or other personal data to resolve the supposed debt. Instead of paying a toll, victims hand their credit card numbers and personal information directly to criminals, who can then make fraudulent charges or commit identity theft. The FTC says these texts helped drive a 40% rise in government imposter reports in 2025.",
       "redFlags": [
         "Unexpected text about an unpaid toll, especially if you don't use that toll road or an EZ-Pass/SunPass/FasTrak/TxTag account",
         "Urgent, high-pressure language like 'final notice' or threats of late fees, fines, or legal action for not paying immediately",
@@ -1917,9 +1917,9 @@
       "realExamples": [
         "The FTC reported that in 2025 it received more than 1 million imposter scam reports with losses up nearly 20% to $3.5 billion, and that government imposter scam reports rose 40%, driven in part by bogus overdue-toll texts spoofing programs like E-ZPass, SunPass, FasTrak, and TxTag.",
         "Trend Micro documented scam text campaigns impersonating Florida's SunPass and Massachusetts' EZDriveMA toll systems that direct recipients to fake websites designed to harvest credit card numbers and Social Security numbers.",
-        "Consumer Reports and state toll authorities (including Georgia's Peach Pass, Illinois's I-Pass, and Indiana's E-ZPass) have publicly confirmed they never request personal or account information via text or email, after being impersonated in mass phishing campaigns."
+        "In March 2025 the BBB said Scam Tracker had received more than 800 reports of fake toll texts, with Florida's SunPass the most impersonated."
       ],
-      "source": "FTC Consumer Advice, \"New trends in reports of imposter scams,\" https://consumer.ftc.gov/consumer-alerts/2026/05/new-trends-reports-imposter-scams",
+      "source": "FTC Consumer Advice, \"New trends in reports of imposter scams,\" https://consumer.ftc.gov/consumer-alerts/2026/05/new-trends-reports-imposter-scams; Trend Micro, https://news.trendmicro.com/2025/02/25/sunpass-ezdrivema-toll-scam-text; Better Business Bureau, https://www.bbb.org/article/news-releases/30207-bbb-scam-alert-scammers-are-impersonating-road-toll-collection-services-in-text-message-scam",
       "spreadPlatforms": [
         "Text Messages (SMS/iMessage)",
         "Email"
@@ -2598,7 +2598,7 @@
         "Take a breath before reacting to scary ads \"Stop. Take a breath. It's just a ploy to scare you.\" and research any company before paying"
       ],
       "datePublished": "2026-10-03T01:50:18.213Z",
-      "howItWorks": "Companies run scary ads claiming thieves can steal the title to your home, designed to frighten homeowners into buying \"title lock insurance.\" According to the FTC, \"title lock insurance\" is not title insurance, which protects you against challenges to the title, like a lien you didn't know about",
+      "howItWorks": "Companies run scary ads claiming thieves can steal the title to your home, designed to frighten homeowners into buying \"title lock insurance.\" The FTC says this is not title insurance, which covers challenges to your title such as a lien you didn't know about. It is a monitoring service, so you would only find out after your title had already been transferred to someone else.",
       "redFlags": [
         "Ads that claim thieves can easily steal your home's title and create panic to sell a product",
         "A service calling itself 'insurance' or a 'lock' that doesn't actually prevent fraud or restore a stolen title",
@@ -2607,9 +2607,9 @@
       ],
       "realExamples": [
         "FTC consumer alert describing ads that tell homeowners thieves can steal their home's title and then pitch 'title lock insurance' as the fix",
-        "Consumers commenting on the FTC's alert page describe seeing TV commercials that caused panic, with real estate lawyers telling them they'd never heard of an actual title-theft case"
+        "In June 2022 Maryland's Attorney General also issued an advisory explaining that title lock insurance is not title insurance and is not actually insurance of any kind."
       ],
-      "source": "FTC Consumer Advice, https://consumer.ftc.gov/consumer-alerts/2024/08/home-title-lock-insurance-not-lock-all",
+      "source": "FTC Consumer Advice, https://consumer.ftc.gov/consumer-alerts/2024/08/home-title-lock-insurance-not-lock-all; AARP, https://www.aarp.org/money/scams-fraud/title-theft-real-estate-fraud/; Maryland Attorney General (June 2022), https://www.marylandattorneygeneral.gov/press/2022/062722CA.pdf",
       "spreadPlatforms": [
         "Television Ads",
         "Online Ads",
@@ -2726,10 +2726,10 @@
       ],
       "realExamples": [
         "FTC lawsuit and March 2025 federal court order halted a phantom debt collection scheme run under names including Blackrock Services, Blackstone Legal Group, Capital Legal Services, Quest Legal Group, and Viking Legal Services, which sent fictitious debt collection notices and calls nationwide threatening lawsuits, wage garnishment, credit damage, and arrest over debts that never existed",
-        "The FTC filed suit against Global Asset Financial Services Group (GAFS) and fifteen related defendants whose employees falsely claimed to be lawyers or affiliated with law firms despite having no authority to collect debts",
-        "An earlier FTC case against a Charlotte, NC debt collection operation found the 'collectors' used various law-firm-sounding names and threatened people with arrest, jail time, or lawsuits over payday loans or other debts unless they paid immediately by credit or debit card"
+        "In an earlier case, the FTC sued Global Asset Financial Services Group, alleging its operators falsely claimed to be attorneys or tied to attorneys to pressure people over debts they did not owe. The operators were later banned from debt collection",
+        "In June 2025 the FTC announced a proposed settlement that would permanently ban Blackstone Legal, its associated companies, and its owners from the debt collection industry."
       ],
-      "source": "FTC, https://www.ftc.gov/news-events/news/press-releases/2025/03/ftc-action-leads-court-order-halting-phantom-debt-collection-scheme-took-millions-consumers",
+      "source": "FTC, https://www.ftc.gov/news-events/news/press-releases/2025/03/ftc-action-leads-court-order-halting-phantom-debt-collection-scheme-took-millions-consumers; FTC (June 2025), https://www.ftc.gov/node/88465; FTC, https://www.ftc.gov/node/48535",
       "spreadPlatforms": [
         "Phone Calls",
         "Mail",
@@ -2967,11 +2967,11 @@
       ],
       "realExamples": [
         "The FBI's Phoenix field office issued a Tech Tuesday bulletin describing BEC scams where a spoofed email or text from a 'CEO or HR director' tells an employee to purchase gift cards for the executive to give away or use for a party, with the employee told to send back the card number and PIN.",
-        "A cybersecurity write-up citing a January 2026 FBI consumer alert titled about bosses asking for gift cards noted that gift card requests are now a common BEC variant, including text requests sent to employees' personal phones, often relying on data harvested from breached accounts to impersonate executives convincingly.",
-        "Proofpoint research found that since March 2020, over 7,000 CEOs or other executives have been impersonated in these schemes, with a single CEO on average impersonated 102 times across a 90-day period.",
-        "An industry analysis reported that gift card schemes represented 37.9% of all BEC incidents in Q1 2024, calling them the top BEC cash-out method."
+        "A January 2026 FTC consumer alert warned about unexpected texts, emails, or calls from a fake \"boss\" asking for an \"urgent favor\": buying gift cards.",
+        "Proofpoint reported in 2020 that over the previous 90 days, a CEO had been impersonated 102 times on average.",
+        "Hoxhunt, a security training company, reports that gift card schemes made up 37.9% of business email compromise incidents in the first quarter of 2024."
       ],
-      "source": "FBI Phoenix Field Office, https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/fbi-tech-tuesday-business-email-compromise-bec-gift-card-fraud",
+      "source": "FBI Phoenix Field Office, https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/fbi-tech-tuesday-business-email-compromise-bec-gift-card-fraud; FTC (January 2026), https://consumer.ftc.gov/consumer-alerts/2026/01/no-thats-not-your-boss-asking-you-buy-gift-cards; Proofpoint, https://www.proofpoint.com/us/blog/threat-protection/understanding-bec-scams-gift-card-scams; Hoxhunt, https://hoxhunt.com/blog/business-email-compromise-statistics",
       "spreadPlatforms": [
         "Email",
         "Text Messages",
@@ -3088,7 +3088,7 @@
       ],
       "realExamples": [
         "FTC complaint alleges Credit Glory, a network of 16 related entities and five principals, scammed consumers out of nearly $200 million through unlawful up-front and recurring charges since at least 2016.",
-        "The FTC's complaint notes the defendants used paid search advertising to specifically target military servicemembers owing debts to military-related creditors such as Army & Air Force Exchange Service and USAA, falsely promising to improve their credit."
+        "The FTC's complaint notes the defendants used paid search advertising in some instances to target military servicemembers owing debts to military-related creditors such as Army & Air Force Exchange Service and USAA, falsely promising to improve their credit."
       ],
       "source": "FTC, \"FTC Stops Sprawling Credit Repair Scheme that Scammed Consumers Out of Nearly $200 Million,\" https://www.ftc.gov/news-events/news/press-releases/2026/08/ftc-stops-sprawling-credit-repair-scheme-scammed-consumers-out-nearly-200-million",
       "spreadPlatforms": [
@@ -3371,7 +3371,7 @@
       "realExamples": [
         "Callers falsely claim that a consumer's phone number is under investigation for criminal activity, then demand immediate payment or personal financial information to resolve the supposed issue, sometimes using the names of actual FCC employees to make the scheme seem more convincing."
       ],
-      "source": "FCC, \"How to Spot FCC Imposters\" consumer alert, https://www.fcc.gov/consumers/scam-alert/how-spot-fcc-imposters",
+      "source": "FCC, \"How to Spot FCC Imposters\" consumer alert, https://www.fcc.gov/consumers/scam-alert/how-spot-fcc-imposters; FCC consumer alert (August 10, 2026), https://docs.fcc.gov/public/attachments/DOC-424107A1.pdf",
       "spreadPlatforms": [
         "Phone Calls",
         "Text Messages",
@@ -3399,7 +3399,7 @@
         "Report suspicious calls or letters to ic3.gov, reportfraud.ftc.gov, and your professional board's investigations division"
       ],
       "datePublished": "2026-10-12T23:23:52.084Z",
-      "howItWorks": "Fraudsters call, email, or send fake letterhead mail to licensed practitioners claiming to be DEA agents or state medical/dental board investigators, reciting a fabricated badge number and alleging the victim's professional license is expiring, suspended, or was used in a crime. The FBI's September 2026 update to its law-enforcement impersonation warning notes that scammers may accuse medical practitioners of having an expiring medical license or claim their license was used in the commission of a crime, then threaten to revoke the practitioner's license, compelling the practitioner to pay to renew their license or protect their professional reputation",
+      "howItWorks": "Fraudsters call, email, or send fake letterhead mail to licensed practitioners claiming to be DEA agents or state medical/dental board investigators, reciting a fabricated badge number and alleging the victim's professional license is expiring, suspended, or was used in a crime. The FBI's September 2026 update to its law-enforcement impersonation warning notes that scammers may accuse medical practitioners of having an expiring medical license or claim their license was used in the commission of a crime, then threaten to revoke the practitioner's license, compelling the practitioner to pay to renew their license or protect their professional reputation.",
       "redFlags": [
         "Caller claims to be a DEA 'Officer' and opens by reciting a badge number before explaining the call",
         "Demands for payment by prepaid card, courier, bank wire, or cryptocurrency, including cash put into a cryptocurrency kiosk",
@@ -3795,7 +3795,7 @@
         "Be skeptical of merchandise offers tied to campaigns that require upfront payment with vague delivery promises"
       ],
       "datePublished": "2026-10-17T18:58:52.238Z",
-      "howItWorks": "The FBI's Internet Crime Complaint Center (IC3) issued a PSA warning that scammers are impersonating political campaigns, using AI-generated voices, images, and messages to create convincing fake solicitations for donations, undelivered merchandise, or voter registration schemes designed to harvest personally identifiable information",
+      "howItWorks": "The FBI's Internet Crime Complaint Center (IC3) issued a PSA warning that scammers are impersonating political campaigns, using AI-generated voices, images, and messages to create convincing fake solicitations for donations, undelivered merchandise, or voter registration schemes designed to harvest personally identifiable information.",
       "redFlags": [
         "A text or email claims you are not registered to vote and links to an unfamiliar \"voter registration\" page asking for personal details",
         "A \"campaign\" or PAC guarantees your donation will grow in value or be paid back as a financial return",
@@ -4522,9 +4522,9 @@
       "realExamples": [
         "Vigilance Security researchers counted tens of thousands of malicious pages seeded with fake support numbers, email addresses, login pages, and software-update instructions, affecting at least 374 companies including Fortune 100 firms, airlines, banks, travel companies, and software providers.",
         "Named brands caught up in the campaign reportedly included Delta, Lufthansa, Qatar Airways, Chase, Bank of America, Airbnb, and TripAdvisor.",
-        "Vigilance told Dark Reading it had seen a few occurrences of people complaining about being scammed into giving up payment card details after a chatbot-provided phone number connected them to someone who offered to help move a flight or unlock a bank account before asking for credit card details."
+        "Researchers called some of the numbers the chatbots gave out. A person answered, offered to help move a flight or unlock a bank account, and then asked for credit card details."
       ],
-      "source": "Dark Reading, https://www.darkreading.com/threat-intelligence/attackers-manipulate-ai-chatbots-mass-disinformation-phishing-campaign",
+      "source": "Dark Reading, https://www.darkreading.com/threat-intelligence/attackers-manipulate-ai-chatbots-mass-disinformation-phishing-campaign; Paubox, https://www.paubox.com/blog/fake-support-numbers-planted-in-ai-chatbot-answers",
       "spreadPlatforms": [
         "AI Chatbots (ChatGPT, Google Gemini)",
         "Google AI Overview / AI Search Results",
@@ -5759,9 +5759,9 @@
         "The host provides no prior documentation, inspection report, or communication about the alleged damage during the stay itself"
       ],
       "realExamples": [
-        "A Manhattan Airbnb superhost allegedly used AI-altered photos to accuse a London guest of causing more than $16,000 in damage, including a cracked coffee table, stained mattress, and damaged robot vacuum, sofa, microwave, TV, and air conditioner, after she ended her 2.5-month stay early; Airbnb initially sided with the host but later apologized and issued a full refund after an internal review following media scrutiny."
+        "A Manhattan Airbnb superhost allegedly used AI-altered photos to accuse a London guest of causing more than $16,000 in damage, including a cracked coffee table, stained mattress, and damaged robot vacuum, sofa, microwave, TV, and air conditioner, after she ended her 2.5-month stay early; Airbnb initially sided with the host but later apologized, refunded her about $5,730, and opened an internal review."
       ],
-      "source": "Frommers, https://www.frommers.com/tips/money-and-currency/airbnb-scam-warning-ai-altered-photos-used-to-accuse-guest-of-16-000-in-damages/",
+      "source": "Frommers, https://www.frommers.com/tips/money-and-currency/airbnb-scam-warning-ai-altered-photos-used-to-accuse-guest-of-16-000-in-damages/; PetaPixel, https://petapixel.com/2025/08/04/airbnb-host-allegedly-edited-images-to-make-false-damages-claim-against-guest",
       "spreadPlatforms": [
         "Airbnb and Vacation Rental Platforms",
         "Mobile Apps",
@@ -5917,9 +5917,9 @@
         "Orders appearing on your account that you did not accept, followed by gift cards being purchased instead of groceries"
       ],
       "realExamples": [
-        "Forbes reported that eight men were indicted for hacking more than 7,500 Instacart and Shipt gig worker accounts by tricking workers into sharing one-time passcodes, defrauding the companies of as much as $30 million by using shopper debit card funds to buy gift cards instead of purchasing ordered groceries; the FBI said Instacart lost just over $16 million across 5,500 compromised accounts, while Shipt lost $14.3 million across 2,215 compromised accounts"
+        "Forbes reported that eight men were indicted, accused of hacking more than 7,500 Instacart and Shipt gig worker accounts by tricking workers into sharing one-time passcodes, defrauding the companies of as much as $30 million by using shopper debit card funds to buy gift cards instead of purchasing ordered groceries; the FBI said Instacart lost just over $16 million across 5,500 compromised accounts, while Shipt lost $14.3 million across 2,215 compromised accounts"
       ],
-      "source": "Forbes, https://www.forbes.com/sites/thomasbrewster/2025/08/27/instacart-target-shipt-gig-workers-hacked/",
+      "source": "Forbes, https://www.forbes.com/sites/thomasbrewster/2025/08/27/instacart-target-shipt-gig-workers-hacked/; U.S. Department of Justice, https://www.justice.gov/usao-ndca/pr/eight-defendants-charged-nationwide-scheme-defraud-two-mobile-shopping-service",
       "spreadPlatforms": [
         "Phone Calls",
         "Text Messages",

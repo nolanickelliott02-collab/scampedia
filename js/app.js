@@ -409,7 +409,7 @@ const FALLBACK_REPORTS = [
   {
     id: "1", title: "Grandparent Emergency Scam",
     summary: "Scammers call pretending to be your grandchild in trouble needing urgent money via gift cards.",
-    category: "Phone Scam", firstReported: "2020-01-01T00:00:00Z", relatedScams: ["AI Voice Clone Scam"],
+    category: "Phone Scam", firstReported: "2011-07-01T00:00:00Z", relatedScams: ["AI Voice Clone Scam"],
     safetyTips: ["Never send money without calling back on a known number.", "Create a secret family code word."]
   },
   {
