@@ -81,9 +81,9 @@
       "id": "3",
       "slug": "fake-irs-tax-refund-scam",
       "title": "Fake IRS Tax Refund Scam",
-      "summary": "Calls, texts, or emails claiming you owe back taxes and will be arrested, or that you are owed a refund that requires you to pay a processing fee first — often via gift cards.",
+      "summary": "Calls, texts, or emails claiming you owe back taxes and will be arrested, with payment often demanded in gift cards. Some instead claim you are owed a refund, to get your personal information.",
       "category": "Government Scam",
-      "firstReported": "2015-06-01T00:00:00Z",
+      "firstReported": "2013-10-31T00:00:00Z",
       "relatedScams": [
         "Medicare / Health Insurance Scam",
         "Grandparent Emergency Scam",
@@ -96,15 +96,14 @@
         "The IRS contacts taxpayers by mail first, never phone or email."
       ],
       "datePublished": "2015-06-01T00:00:00Z",
-      "howItWorks": "A caller, robocall, text, or email impersonates the IRS, claiming the victim owes back taxes and will be arrested, sued, or have their wages garnished unless they pay immediately, or alternatively dangling an unexpected refund that requires paying a \"processing fee\" first. The message manufactures panic, directs the victim to pay via gift cards, wire transfer, or a prepaid debit card, and often spoofs caller ID to display a Washington D.C. area code or an official-looking name to appear legitimate.",
+      "howItWorks": "A caller, robocall, text, or email impersonates the IRS, claiming the victim owes back taxes and will be arrested, sued, or have their wages garnished unless they pay immediately. Other callers claim the victim is owed a refund, to get personal and financial information. The message manufactures panic, directs the victim to pay via gift cards, wire transfer, or a prepaid debit card, and often spoofs caller ID to display a Washington D.C. area code or an official-looking name to appear legitimate.",
       "redFlags": [
         "Threats of immediate arrest, deportation, or license revocation for unpaid taxes.",
-        "Demand for payment specifically via gift cards, wire transfer, or cryptocurrency.",
-        "Caller ID is spoofed to look like a government number.",
-        "Refusal to let the taxpayer ask questions or call back through an official number."
+        "Demand for payment specifically by gift card, wire transfer, or prepaid debit card.",
+        "Caller ID is spoofed to look like a government number."
       ],
       "realExamples": [],
-      "source": "IRS.gov, \"How taxpayers can protect themselves from gift card scams,\" https://www.irs.gov/newsroom/how-taxpayers-can-protect-themselves-from-gift-card-scams",
+      "source": "IRS.gov, \"How taxpayers can protect themselves from gift card scams,\" https://www.irs.gov/newsroom/how-taxpayers-can-protect-themselves-from-gift-card-scams; IRS, https://www.irs.gov/newsroom/phone-scams-pose-serious-threat-remain-on-irs-dirty-dozen-list-of-tax-scams; IRS news release IR-2013-84 (October 31, 2013), https://www.irs.gov/pub/irs-news/IR-13-084.pdf; New York Attorney General, https://ag.ny.gov/publications/irs-phone-scam; Florida Attorney General, https://www.myfloridalegal.com/sites/default/files/irsimposters_en.pdf",
       "spreadPlatforms": [
         "Phone Calls",
         "Email",
@@ -235,13 +234,13 @@
       "datePublished": "2018-01-01T00:00:00Z",
       "howItWorks": "A caller claims to represent Medicare or a health insurance company and offers something enticing — free genetic testing, a back or knee brace, or an updated Medicare card — but needs to \"verify\" the victim's Medicare number and other personal details first. The stolen Medicare number is then used to submit fraudulent claims for equipment or services the victim never received, which can max out benefits and complicate coverage for legitimate future care.",
       "redFlags": [
-        "An unsolicited call or text offering free medical equipment or a \"new\" Medicare card.",
+        "An unsolicited call offering free medical equipment or a \"new\" Medicare card.",
         "A request to confirm your Medicare number over the phone.",
         "Pressure to accept a product or service you didn't ask for.",
         "Claims to be a Medicare representative but calls from an unfamiliar or spoofed number."
       ],
       "realExamples": [],
-      "source": "HHS Office of Inspector General, \"Fraud Alert: Genetic Testing Scam,\" https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-genetic-testing-scam",
+      "source": "HHS Office of Inspector General, \"Fraud Alert: Genetic Testing Scam,\" https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-genetic-testing-scam; FTC, https://consumer.ftc.gov/consumer-alerts/2024/06/your-medicare-number-valuable-protect-it; FTC (September 2018), https://consumer.ftc.gov/consumer-alerts/2018/09/hang-medicare-card-scams; FTC, https://www.ftc.gov/node/48011",
       "spreadPlatforms": [
         "Phone Calls",
         "Text Messages"
@@ -287,7 +286,7 @@
       "title": "Wangiri / One-Ring Callback Scam",
       "summary": "A call rings once from an unfamiliar international number and hangs up before you can answer, banking on curiosity making you call back. The returned call connects to a premium-rate line that racks up enormous per-minute charges, a cut of which goes to the scammer.",
       "category": "Phone Scam",
-      "firstReported": "2016-01-01T00:00:00Z",
+      "firstReported": "2014-02-01T00:00:00Z",
       "relatedScams": [
         "Lottery / Prize Notification Scam",
         "\"Can You Hear Me?\" Robocall Scam",
@@ -300,7 +299,7 @@
         "Contact your carrier if you're billed for a call you never intentionally placed."
       ],
       "datePublished": "2016-01-01T00:00:00Z",
-      "howItWorks": "An automated system dials thousands of numbers and lets each ring exactly once before hanging up, leaving a missed call from an unfamiliar international number. Curious or concerned victims call back, unknowingly connecting to a premium-rate number set up by the scammer, and the call is deliberately kept going with hold music, fake menus, or a \"please stay on the line\" recording so it racks up per-minute international charges, a portion of which is paid out to whoever set up the number.",
+      "howItWorks": "A robocall lets your phone ring once and then hangs up, leaving a missed call from an unfamiliar international number. Curious or concerned victims call back, unknowingly connecting to a premium-rate number set up by the scammer, and the call is deliberately kept going with hold music, fake menus, or a \"please stay on the line\" recording so it racks up per-minute international charges, a portion of which is paid out to whoever set up the number.",
       "redFlags": [
         "A missed call from an unfamiliar international number that only rang once.",
         "An unrecognized country code, especially ones associated with premium-rate scams.",
@@ -308,7 +307,7 @@
         "An unusually large charge for a single international call appears on your phone bill."
       ],
       "realExamples": [],
-      "source": "Montgomery County (MD) Police Department, \"One Ring Scam,\" https://www.montgomerycountymd.gov/montgomery-county-police-department/how-do-i/frauds-scams/one-ring-scam",
+      "source": "Montgomery County (MD) Police Department, \"One Ring Scam,\" https://www.montgomerycountymd.gov/montgomery-county-police-department/how-do-i/frauds-scams/one-ring-scam; FCC, https://www.fcc.gov/node/23761; FTC (February 2014), https://consumer.ftc.gov/consumer-alerts/2014/02/one-ring-cell-phone-scam-can-ding-your-wallet",
       "spreadPlatforms": [
         "Phone Calls"
       ],
@@ -333,7 +332,7 @@
         "Register your number on the National Do Not Call Registry to cut down on robocalls."
       ],
       "datePublished": "2017-01-01T00:00:00Z",
-      "howItWorks": "A robocall or live scammer opens with an innocuous-sounding question such as \"Can you hear me?\" hoping the victim instinctively answers \"yes.\" Scammers have claimed a recorded \"yes\" can be spliced together with an unrelated recorded question to fake consent for a purchase or service the victim never agreed to. Whether the direct fraud through this exact recording is common has been debated by researchers, but the tactic remains widely used as an opener to keep victims engaged for further social engineering.",
+      "howItWorks": "A robocall or live scammer opens with an innocuous-sounding question such as \"Can you hear me?\" hoping the victim instinctively answers \"yes.\" Scammers have claimed a recorded \"yes\" can be spliced together with an unrelated recorded question to fake consent for a purchase or service the victim never agreed to. AARP's fraud experts say criminals can't do much with a recorded \"yes\" alone, but the safest response is still to hang up.",
       "redFlags": [
         "The call opens with a simple yes/no question from an unfamiliar or robotic-sounding caller.",
         "The caller pushes to keep you talking and answering questions after the opener.",
@@ -341,7 +340,7 @@
         "You're later asked to confirm personal or account information on the same or a follow-up call."
       ],
       "realExamples": [],
-      "source": "Minnesota Attorney General's Office, \"'Can You Hear Me?' Scam Calls,\" https://www.ag.state.mn.us/consumer/Publications/CanYouHearMe.asp",
+      "source": "Minnesota Attorney General's Office, \"'Can You Hear Me?' Scam Calls,\" https://www.ag.state.mn.us/consumer/Publications/CanYouHearMe.asp; FCC consumer alert (March 27, 2017), https://www.fcc.gov/node/203486; AARP, https://www.aarp.org/money/scams-fraud/unknown-number-do-not-answer/",
       "spreadPlatforms": [
         "Phone Calls"
       ],
@@ -538,7 +537,7 @@
         "Caller ID spoofed to appear as a government agency."
       ],
       "realExamples": [],
-      "source": "USCIS, \"Common Scams,\" https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/common-scams",
+      "source": "USCIS, \"Common Scams,\" https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/common-scams; FTC, https://consumer.ftc.gov/consumer-alerts/2022/07/scammers-impersonate-us-immigration-officers; DHS, https://www.dhs.gov/blog/2020/01/02/avoid-scams; CNN Money, https://money.cnn.com/2017/04/20/pf/immigration-phone-scam/index.html",
       "spreadPlatforms": [
         "Phone Calls"
       ],
@@ -959,7 +958,7 @@
         "Pressure to buy immediately before \"it's too late.\""
       ],
       "realExamples": [],
-      "source": "Investor.gov (U.S. SEC), \"Social Media and Stock Tip Scams – Investor Alert,\" https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/social-media-stock-scams",
+      "source": "Investor.gov (U.S. SEC), \"Social Media and Stock Tip Scams – Investor Alert,\" https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/social-media-stock-scams; SEC press release 2000-124 (September 6, 2000), https://www.sec.gov/news/press/2000-124.txt",
       "spreadPlatforms": [
         "Social Media",
         "Email",
@@ -1051,12 +1050,12 @@
         "Never wire money or use gift cards to pay a loan \"fee.\""
       ],
       "datePublished": "2005-01-01T00:00:00Z",
-      "howItWorks": "A lender advertises loans with guaranteed approval regardless of credit history, appealing to people who have been turned down elsewhere. After the victim applies, they're told an upfront payment is required for insurance, processing, or as refundable collateral before the loan can be disbursed, and after that fee is paid the \"lender\" either invents another fee or disappears entirely, with the promised loan never materializing.",
+      "howItWorks": "A lender advertises loans with guaranteed approval regardless of credit history, appealing to people who have been turned down elsewhere. After the victim applies, they're told an upfront payment is required for insurance, processing, or as refundable collateral before the loan can be disbursed, and after that fee is paid the loan never arrives and attempts to get a refund go nowhere.",
       "redFlags": [
         "Guaranteed loan approval with no credit check.",
         "A required upfront fee before the loan is disbursed.",
-        "Pressure to pay via gift card, wire transfer, or prepaid card.",
-        "The lender isn't licensed in your state or has no verifiable physical address."
+        "Pressure to pay by wire transfer or money order.",
+        "The lender has no physical address you can verify."
       ],
       "realExamples": [],
       "source": "Michigan Department of Attorney General, \"Advance-Fee Loan Scams,\" https://www.michigan.gov/consumerprotection/protect-yourself/consumer-alerts/credit/advance-fee-loan-scams",
@@ -1089,10 +1088,10 @@
         "Prices are dramatically lower than any other retailer for the same brand-name item.",
         "The store was discovered through a social media ad rather than a search or direct visit.",
         "No verifiable physical address or working customer service contact.",
-        "Checkout only accepts unusual payment methods like wire transfer or cryptocurrency."
+        "The seller insists on a wire transfer, gift card, payment app, or cryptocurrency."
       ],
       "realExamples": [],
-      "source": "Better Business Bureau, \"Think twice before buying from these social media ads,\" https://www.bbb.org/all/social-media-scams/think-twice-before-buying-from-these-social-media-ads",
+      "source": "Better Business Bureau, \"Think twice before buying from these social media ads,\" https://www.bbb.org/all/social-media-scams/think-twice-before-buying-from-these-social-media-ads; FTC, https://consumer.ftc.gov/node/86798",
       "spreadPlatforms": [
         "Social Media",
         "Fake Websites"
@@ -1215,7 +1214,7 @@
         "Forward suspicious delivery texts to 7726 (SPAM) to report them."
       ],
       "datePublished": "2020-01-01T00:00:00Z",
-      "howItWorks": "A text message claims a package couldn't be delivered because of a small unpaid fee or an incomplete address, impersonating a well-known carrier like USPS, FedEx, or UPS, and includes a link to \"resolve\" the issue. The link leads to a fake site styled to match the real carrier's branding, where the victim is prompted to enter payment card details to pay the small fee, which are then captured and can be used for larger unauthorized charges or sold to other scammers.",
+      "howItWorks": "A text message claims a package couldn't be delivered because of a small unpaid fee or an incomplete address, impersonating a well-known carrier like USPS, FedEx, or UPS, and includes a link to \"resolve\" the issue. The link leads to a fake site styled to match the real carrier's branding, where the victim is prompted to enter payment card details to pay the small fee, which are then captured and can be used for larger unauthorized charges.",
       "redFlags": [
         "An unexpected text about a delivery problem or small unpaid fee.",
         "The link goes to a domain that doesn't match the carrier's official website.",
@@ -1223,7 +1222,7 @@
         "Poor grammar or a generic greeting instead of your name or tracking number."
       ],
       "realExamples": [],
-      "source": "United States Postal Inspection Service, \"Smishing: Package Tracking Text Scams,\" https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams",
+      "source": "United States Postal Inspection Service, \"Smishing: Package Tracking Text Scams,\" https://www.uspis.gov/news/scam-article/smishing-package-tracking-text-scams; AARP, https://www.aarp.org/money/scams-fraud/fake-usps-ups-smishing-texts/; FTC (February 2020), https://consumer.ftc.gov/consumer-alerts/2020/02/text-message-about-your-fedex-package-really-scam",
       "spreadPlatforms": [
         "Text Messages"
       ],
@@ -1305,7 +1304,7 @@
       "title": "Video Call Deepfake Extortion Scam",
       "summary": "A stranger video calls you out of nowhere (FaceTime, WhatsApp, or similar), keeps you on briefly while secretly capturing your face, then contacts you later with an AI-manipulated image designed to falsely implicate you in something serious — demanding payment to keep it quiet.",
       "category": "AI Scam",
-      "firstReported": "2024-01-01T00:00:00Z",
+      "firstReported": "2023-06-05T00:00:00Z",
       "datePublished": "2026-07-09T00:00:00Z",
       "relatedScams": [
         "AI Voice Clone Scam"
@@ -1318,14 +1317,13 @@
         "If a fabricated intimate image is involved, StopNCII.org (for adults 18+) can help get it removed from participating platforms without ever uploading the image itself.",
         "Report it to the FBI's Internet Crime Complaint Center (ic3.gov) and your local police — you are the victim of a crime, not a suspect, and this is a recognized, well-documented scam pattern."
       ],
-      "howItWorks": "The scam starts with an unsolicited video call from a number you don't recognize, sometimes with the caller claiming it's a wrong number or pretending to know you. The call is often brief, and the scammer's real goal is just to get a few seconds of your face on camera, which they screen-record. Days or weeks later, using AI image-generation tools, they digitally alter the captured footage into a fabricated image meant to make it look like you did something illegal or deeply shameful. They then contact you demanding immediate, untraceable payment — usually gift cards, wire transfer, or cryptocurrency — threatening to send the fake image to your family, employer, or the police if you don't pay.",
+      "howItWorks": "The scam starts with an unsolicited video call from a number you don't recognize. The call is often brief, and the scammer's real goal is just to get a few seconds of your face on camera, which they screen-record. Days or weeks later, using AI image-generation tools, they digitally alter the captured footage into a fabricated image meant to make it look like you did something illegal or deeply shameful. They then contact you demanding payment, such as money or gift cards, and threatening to send the fake image to your family or social media friends if you don't pay.",
       "redFlags": [
-        "An unexpected video call from an unknown or international number that ends abruptly.",
+        "An unexpected video call from an unknown number that ends abruptly.",
         "The caller seems more focused on getting you on camera than having an actual conversation.",
         "Sudden contact later, out of nowhere, with a threatening message and an attached image.",
         "Extreme urgency paired with a demand for immediate, anonymous payment.",
-        "The person refuses to slow down, answer questions, or let you verify anything — pure pressure.",
-        "The call often opens with a 'wrong number' or 'do I know you?' pretext to get you talking on camera."
+        "The person refuses to slow down, answer questions, or let you verify anything — pure pressure."
       ],
       "realExamples": [],
       "source": "FBI Internet Crime Complaint Center (IC3), \"Malicious Actors Manipulating Photos and Videos to Create Explicit Content and Sextortion Schemes,\" https://www.ic3.gov/PSA/2023/psa230605",
@@ -1669,7 +1667,7 @@
         "The BBB warned about a fake RV dealership, listed as Accelerated Motors LLC, that advertised on Facebook with a Baton Rouge address that was actually an empty parking lot with no RVs, using AI-altered photos and a misspelled business name.",
         "Risk management firm Point Predictive identified more than 100 'dealership cloning' websites impersonating active or defunct dealerships nationwide."
       ],
-      "source": "Auto Finance News, https://www.autofinancenews.net/allposts/risk-management/ai-cloning-scam-impersonates-dealerships-with-fake-websites/; Autoblog, https://www.autoblog.com/news/ai-is-making-fake-car-dealerships-look-real-and-its-costing-buyers-thousands; WAFB, https://www.wafb.com/2026/07/22/bbb-warns-ai-powered-rv-dealer-scam-targeting-facebook-users/",
+      "source": "Auto Finance News, https://www.autofinancenews.net/allposts/risk-management/ai-cloning-scam-impersonates-dealerships-with-fake-websites/; Autoblog, https://www.autoblog.com/news/ai-is-making-fake-car-dealerships-look-real-and-its-costing-buyers-thousands; WAFB, https://www.wafb.com/2026/07/22/bbb-warns-ai-powered-rv-dealer-scam-targeting-facebook-users/; Carscoops, https://www.carscoops.com/2026/04/ai-dealership-website-cloning/; NIADA, https://niada.com/dashboard/ai-powered-dealership-cloning-scams-what-your-business-needs-to-know/",
       "spreadPlatforms": [
         "Facebook",
         "Social Media Ads",
@@ -1786,14 +1784,14 @@
         "Free VPN apps that request excessive permissions, such as access to contacts, messages, or storage",
         "Apps found outside official stores, or promoted via aggressive/suggestive ads or sensational geopolitical headlines",
         "Slight misspellings or subtle URL/branding differences from the real VPN provider's official app or website",
-        "Unverified developer names or a fraudulent 'security firm' publishing multiple similar VPN apps"
+        "A VPN app in Google Play that does not show the verified VPN badge"
       ],
       "realExamples": [
         "Google's November 2025 frauds and scams advisory identified threat actors distributing malicious applications disguised as legitimate VPN services across multiple platforms, impersonating trusted enterprise and consumer VPN brands.",
-        "Reported cases included a fraudulent security firm publishing malicious VPN apps on official app stores to spread malware and scams, affecting Android users globally.",
-        "Security researchers noted malicious VPN apps used sexually suggestive ads, geopolitical headlines, and fake privacy claims to lure victims into quick downloads."
+        "Infoblox researchers reported in 2025 that VexTrio Viper, a fraudulent ad-tech group, had published apps posing as VPNs and other tools on official app stores.",
+        "Google said these campaigns use sexually suggestive ads, geopolitical headlines, and fake privacy claims to draw people into downloading."
       ],
-      "source": "Google Safety & Security Blog, \"Google's November 2025 frauds and scams advisory,\" https://blog.google/innovation-and-ai/technology/safety-security/fraud-and-scams-advisory-november-2025/; Forbes, https://www.forbes.com/sites/daveywinder/2025/11/11/google-issues-critical-vpn-threat-warning-for-billions-of-users/",
+      "source": "Google Safety & Security Blog, \"Google's November 2025 frauds and scams advisory,\" https://blog.google/innovation-and-ai/technology/safety-security/fraud-and-scams-advisory-november-2025/; Fox News, https://www.foxnews.com/tech/google-issues-warning-fake-vpn-apps; TechRadar, https://www.techradar.com/vpn/vpn-privacy-security/this-fake-vpn-could-have-been-spying-on-you-all-this-time",
       "spreadPlatforms": [
         "Mobile App Stores",
         "Browser Extensions",
@@ -1857,7 +1855,7 @@
         "Smishing Text Message Scam"
       ],
       "safetyTips": [
-        "Don't reply to or click links in unsolicited loan texts \\u2014 delete them",
+        "Don't reply to or click links in unsolicited loan texts — delete them",
         "Never give a Social Security number or bank account number in response to an unexpected text",
         "Forward suspicious texts to 7726 (SPAM) and report them at ReportFraud.ftc.gov",
         "Verify any loan offer independently by contacting a lender through its official, verified website or phone number, not the one in the text",
@@ -2305,7 +2303,7 @@
       "title": "Car Wrap Advertising Scam",
       "summary": "Scammers offer people hundreds of dollars a week to drive around with their car wrapped in a major brand's advertising, then send a fake cashier's check that leaves victims owing the bank money after they wire funds to a \"vendor.\"",
       "category": "Employment Scam",
-      "firstReported": "2020-06-01",
+      "firstReported": "2021-02-19",
       "relatedScams": [
         "Mystery Shopper Check Scam",
         "Fake Check Scam Targeting Childcare Providers",
@@ -2507,7 +2505,7 @@
       "id": "69",
       "slug": "fake-social-security-statement-email-scam",
       "title": "Fake Social Security Statement Email Scam",
-      "summary": "Scammers are mass-emailing fake notices claiming your Social Security statement is ready to download, tricking recipients into clicking malicious links or opening attachments. The SSA's Office of Inspector General warns this is a surge in government imposter phishing, separate from phone-based SSN \"suspension\" scams.",
+      "summary": "Scammers are mass-emailing fake notices claiming your Social Security statement is ready to download, tricking recipients into clicking malicious links or opening attachments. The SSA's Office of Inspector General warns this is a surge in government imposter phishing.",
       "category": "Government Scam",
       "firstReported": "2026-02-19",
       "relatedScams": [
@@ -2995,7 +2993,7 @@
         "Disaster Recovery Contractor Scam"
       ],
       "safetyTips": [
-        "Know that 'free' or 'no cost' solar panel offers are always scams \\u2014 check the Department of Energy's or Department of Treasury's official guidance before considering solar",
+        "Know that 'free' or 'no cost' solar panel offers are always scams — check the Department of Energy's or Department of Treasury's official guidance before considering solar",
         "Take your time; anyone who pressures you into a contract or demands up-front or immediate payment is a scammer",
         "Legitimate businesses and government agencies don't pressure you to act immediately and won't ask you to pay with cash, gift cards, wire transfers, payment apps, or cryptocurrency",
         "Protect your personal information; don't respond to unexpected requests online or on social media for your name, address, or other personal information to 'see if you qualify'",
@@ -3035,7 +3033,7 @@
         "Advance Fee Loan Scam"
       ],
       "safetyTips": [
-        "Never pay a fee to 'unlock' or withdraw money that is supposedly already yours \\u2014 legitimate platforms do not charge you to access your own funds",
+        "Never pay a fee to 'unlock' or withdraw money that is supposedly already yours — legitimate platforms do not charge you to access your own funds",
         "Don't log into any crypto site or wallet using credentials someone else sent you in a DM",
         "Treat any unsolicited inheritance, gift, or 'last goodbye' message on social media as a scam, especially from brand-new accounts",
         "Verify any crypto balance independently on a public blockchain explorer rather than trusting an in-app dashboard",
@@ -3053,10 +3051,9 @@
       ],
       "realExamples": [
         "Malwarebytes documented TikTok DMs using a \"terminal illness, last goodbye\" story with a ready-made crypto site login, where any withdrawal attempt was blocked by a demand for a withdrawal key the victim never had.",
-        "Forbes reported on the same \"VIP Membership Upgrade\" scam, with a researcher explaining that victims see what looks like a real account with a large balance, but withdrawal attempts prompt a requirement for a key the scammer holds.",
-        "PhishFort's analysis described victims being asked to pay escalating 'upgrade' fees \\u2014 from 50 USDT up to 50,000 USDT \\u2014 to supposedly unlock a fabricated locked balance."
+        "PhishFort's analysis described victims being asked to pay escalating 'upgrade' fees — from 50 USDT up to 50,000 USDT — to supposedly unlock a fabricated locked balance."
       ],
-      "source": "Malwarebytes, https://www.malwarebytes.com/blog/news/2025/10/tiktok-scam-sells-you-access-to-your-own-fake-money ; Forbes, https://www.forbes.com/sites/daveywinder/2025/10/18/tiktok-users-warned-as-vip-upgrade-attack-strikes/ ; PhishFort, https://phishfort.com/vip-upgrade-crypto-scam/",
+      "source": "Malwarebytes, https://www.malwarebytes.com/blog/news/2025/10/tiktok-scam-sells-you-access-to-your-own-fake-money; PhishFort, https://phishfort.com/vip-upgrade-crypto-scam/",
       "spreadPlatforms": [
         "Social Media",
         "TikTok Direct Messages"
@@ -3243,7 +3240,7 @@
         "Give locally by contacting your local or state animal shelters or other agencies directly to ask how you can support them"
       ],
       "datePublished": "2026-10-10T20:25:43.927Z",
-      "howItWorks": "While scrolling TikTok or another social platform, a user sees a video of an older adult asking for help, often showing cats or other animals in a shelter along with captions claiming the person is struggling to keep their shelter open and is making products like cat toys or slippers to fund it. The video shows craft-store footage and a finished product, uses emotional music and urgent captions, and includes a link in the description directing viewers to a website to buy the item \"to support the cause.\" Shoppers who order the merchandise never receive anything, and it is unclear whether any money actually goes to a real charity; BBB has found the accompanying videos, photos, and backstories are frequently AI-generated or stolen from other accounts rather than depicting a real shelter or person.",
+      "howItWorks": "While scrolling TikTok or another social platform, a user sees a video of an older adult asking for help, often showing cats or other animals in a shelter along with captions claiming the person is struggling to keep their shelter open and is making products like cat toys or slippers to fund it. The video shows craft-store footage and a finished product, uses emotional music and urgent captions, and includes a link in the description directing viewers to a website to buy the item \"to support the cause.\" In one report to the BBB, a buyer paid and nothing was ever sent. The BBB says the videos may be AI-generated or may use videos and images stolen from other accounts.",
       "redFlags": [
         "Videos use urgent emotional pleas like \"please stay for 8 seconds to help my cat shelter from shutting down\" or \"please don't scroll for 12 seconds to help my failing animal shelter\"",
         "The featured charity or shelter has no verifiable information, address, or nonprofit status anywhere online",
@@ -3254,7 +3251,7 @@
       "realExamples": [
         "BBB Scam Tracker received a report describing a TikTok account called FlappyBirdUS showing \"a little old man and his wife who 'make cat toys to support their failing cat shelter'\" that led to a site called meowwings.com where buyers paid but received nothing and could find no real information about the shelter, with the same fake, AI-generated videos recycled under other accounts selling cow slippers instead."
       ],
-      "source": "Better Business Bureau (BBB Scam Tracker / BBB of Eastern Carolinas) - https://www.bbb.org/scamtracker/lookupscam/992747 and https://lakeoconeebreeze.net/2025/06/20/bbb-scam-alert-tiktok-videos-use-sad-stories-in-fake-donation-request/",
+      "source": "Better Business Bureau (BBB Scam Tracker), https://www.bbb.org/scamtracker/lookupscam/992747; BBB alert in the Union-Recorder, https://unionrecorder.com/?p=225114",
       "spreadPlatforms": [
         "TikTok",
         "Social Media"
@@ -3281,7 +3278,7 @@
         "Report suspected mail theft or check fraud immediately to your bank, local police, and the U.S. Postal Inspection Service"
       ],
       "datePublished": "2026-10-11T20:44:10.456Z",
-      "howItWorks": "Fraudsters obtain legitimate, signed checks by stealing them from residential mailboxes, USPS blue collection boxes after the last pickup, or through burglary, robbery, or bribery of postal facilities/employees. Once they have a check, they either \"wash\" it using chemicals to erase the original ink and rewrite the payee and dollar amount, or they \"cook\" it by digitally editing a photographed image of the check with photo-editing software and high-end printers, which lets them manufacture multiple counterfeit checks — often in smaller amounts — from a single stolen check image. Unaltered stolen checks are sometimes deposited directly using forged endorsements. Because banking regulations require funds from deposited checks to be made available to the depositor within a short window, the forged or altered checks often clear and the money is withdrawn by the criminals before the fraud is detected by the bank, the original account holder, or law enforcement.",
+      "howItWorks": "Fraudsters obtain legitimate, signed checks by stealing them from residential mailboxes, from USPS blue collection boxes after the last pickup, from USPS facilities, or during delivery. Once they have a check, they either \"wash\" it using chemicals to erase the original ink and rewrite the payee and dollar amount, or they \"cook\" it by digitally editing a photographed image of the check with photo-editing software and high-end printers, which lets them manufacture multiple counterfeit checks — often in smaller amounts — from a single stolen check image. Unaltered stolen checks are sometimes deposited directly using forged endorsements. Because banking regulations require funds from deposited checks to be made available to the depositor within a short window, the forged or altered checks often clear and the money is withdrawn by the criminals before the fraud is detected by the bank, the original account holder, or law enforcement.",
       "redFlags": [
         "Unfamiliar transactions or a check cleared for a different amount or payee than you wrote appear on your bank statement",
         "Your bank calls about a check or withdrawal you don't recognize",
@@ -3405,17 +3402,17 @@
       "howItWorks": "Fraudsters call, email, or send fake letterhead mail to licensed practitioners claiming to be DEA agents or state medical/dental board investigators, reciting a fabricated badge number and alleging the victim's professional license is expiring, suspended, or was used in a crime. The FBI's September 2026 update to its law-enforcement impersonation warning notes that scammers may accuse medical practitioners of having an expiring medical license or claim their license was used in the commission of a crime, then threaten to revoke the practitioner's license, compelling the practitioner to pay to renew their license or protect their professional reputation",
       "redFlags": [
         "Caller claims to be a DEA 'Officer' and opens by reciting a badge number before explaining the call",
-        "Demands for payment via prepaid cards, wire transfers, cash mailed or deposited into cryptocurrency ATMs/kiosks, or gift cards",
+        "Demands for payment by prepaid card, courier, bank wire, or cryptocurrency, including cash put into a cryptocurrency kiosk",
         "Urgent, aggressive tone insisting you not tell colleagues, family, or your actual licensing board about the call",
         "Threats to suspend or revoke a professional license unless you pay immediately or provide personal/financial information",
-        "Fake letters on official-looking board letterhead with forged signatures of real board executives"
+        "Fake letters on official-looking board letterhead with a forged signature of the board's executive director"
       ],
       "realExamples": [
-        "The Mississippi State Board of Medical Licensure reported that several Mississippi physicians, including the board's own executive director, received voicemails from callers claiming to be DEA officers with fake badge numbers, alleging the physicians were under investigation for 'illegal activity' and threatening license suspension or revocation if they did not call back quickly.",
-        "The Mississippi board separately warned licensees about fraudulent letters on forged board letterhead, with a forged signature of the Executive Director, falsely notifying recipients that their medical license had been suspended due to federal criminal charges.",
+        "The Mississippi State Board of Medical Licensure reported that several Mississippi licensees, including the board's own executive director, received voicemails from callers claiming to be DEA officers with fake badge numbers, alleging the licensees were under investigation for 'illegal activity' and threatening license suspension or revocation if they did not call back quickly.",
+        "The Mississippi board separately warned about false letters that appear to be on board letterhead and carry a forged signature of its executive director.",
         "The FBI's nationwide PSA update reported that between January 2025 and July 2026 it received 3,322 IC3 complaints specifically for this license-threat variant of government impersonation fraud, with losses totaling more than $37 million."
       ],
-      "source": "FBI/IC3 PSA (I-091726-PSA), https://www.ic3.gov/PSA/2026/PSA260917 and Mississippi State Board of Medical Licensure, https://www.msbml.ms.gov/news/scam-alert-dea-impersonation-2026",
+      "source": "FBI/IC3 PSA (I-091726-PSA), https://www.ic3.gov/PSA/2026/PSA260917 and Mississippi State Board of Medical Licensure, https://www.msbml.ms.gov/news/scam-alert-dea-impersonation-2026; Mississippi board fraud alert, https://www.msbml.ms.gov/node/5; DEA press release (October 24, 2024), https://www.dea.gov/press-releases/2024/10/24/dea-warns-healthcare-workers-impersonation-scam-targeting-doctors-and",
       "spreadPlatforms": [
         "Phone Calls",
         "Mail",
@@ -3492,9 +3489,7 @@
         "Claims to be doing a \"forensic audit\" of your loan",
         "Pressures you to sign papers or contracts you don't understand or to act immediately"
       ],
-      "realExamples": [
-        "A mortgage assistance or foreclosure relief scheme may charge up-front fees, tell a homeowner to stop making mortgage payments, direct payments to someone other than the lender or servicer, and pressure the homeowner to sign over the title to their property in a so-called \"rent to buy\" scheme."
-      ],
+      "realExamples": [],
       "source": "Consumer Financial Protection Bureau, https://www.consumerfinance.gov/consumer-tools/mortgages/how-to-spot-and-avoid-foreclosure-relief-scams/",
       "spreadPlatforms": [
         "Mail",
@@ -3794,7 +3789,7 @@
       ],
       "safetyTips": [
         "Verify any Political Action Committee, Party Committee, or Candidate Committee's registration and financial filings directly on the Federal Election Commission (FEC) website before donating",
-        "Remember that campaign donations are not investments \\u2014 they will not increase in value or be returned",
+        "Remember that campaign donations are not investments — they will not increase in value or be returned",
         "Never click links in unsolicited texts or emails about voter registration; go directly to your state's official election website to check or update your registration",
         "Do not provide personally identifiable information to callers, texters, or emailers you don't know, even if they reference a candidate or election deadline",
         "Be skeptical of merchandise offers tied to campaigns that require upfront payment with vague delivery promises"
@@ -3842,7 +3837,7 @@
         "Don't click a link, call a number supplied in the conversation, scan a QR code, or share a one-time code or screenshot of a security message"
       ],
       "datePublished": "2026-10-17T19:00:05.477Z",
-      "howItWorks": "Victims receive an unsolicited text (often via iMessage) asking \"Is this still available for purchase?\" with an attached screenshot of what looks like a real Facebook Marketplace listing. When the recipient looks closely, the \"seller\" name on the listing matches their own name, even though the profile photo belongs to a different person. Malwarebytes researchers describe this as a \"conversation lure\" — a message crafted to feel personal so the recipient reacts with \"that isn't me\" and replies to correct it. Researchers believe scammers pair names with phone numbers obtained from data breaches to mass-produce these personalized fake listings, and that AI tools now make it cheap and fast to generate convincing, individualized screenshots at scale for huge lists of targets. Once a victim replies at all — even just to say \"wrong number\" or \"that's not me\" — it confirms the number is active and being monitored, making it a more valuable target that can be resold to other scammers or used in other cybercrimes such as downloading malware, beginning a relationship that leads to fraud, or taking over the victim's Facebook account.",
+      "howItWorks": "Victims receive an unsolicited text (often via iMessage) asking \"Is this still available for purchase?\" with an attached screenshot of what looks like a real Facebook Marketplace listing. When the recipient looks closely, the \"seller\" name on the listing matches their own name, even though the profile photo belongs to a different person. Malwarebytes researcher Pieter Arntz describes this as a \"conversation lure\" — a message crafted to feel personal so the recipient reacts with \"that isn't me\" and replies to correct it. He believes scammers pair names with phone numbers obtained from data breaches to mass-produce these personalized fake listings, and that AI tools now make it cheap and fast to generate convincing, individualized screenshots at scale for huge lists of targets. Once a victim replies at all — even just to say \"wrong number\" or \"that's not me\" — it confirms the number is active and being monitored, making it a more valuable target that can be resold to other scammers or used in other cybercrimes such as downloading malware, beginning a relationship that leads to fraud, or taking over the victim's Facebook account.",
       "redFlags": [
         "Unsolicited text with a Marketplace or classifieds screenshot asking if an item is 'still available'",
         "The listing shows your own name as the seller for an item you never posted",
@@ -3876,12 +3871,12 @@
       ],
       "safetyTips": [
         "Identify two trusted individuals (your real estate and settlement agents) ahead of closing and agree on a phone number or code phrase to confirm any payment instructions, rather than trusting email alone",
-        "Call the title company or real estate agent using a phone number you previously agreed to \\u2014 never a number or link from an email \\u2014 before wiring any funds",
+        "Call the title company or real estate agent using a phone number you previously agreed to — never a number or link from an email — before wiring any funds",
         "Avoid clicking on any links or downloading attachments without first confirming with your trusted representatives, and do not email financial information since email is never a secure way to send it",
         "If you've already wired funds and suspect fraud, immediately contact your bank or wire-transfer company to request a wire recall and file a complaint with the FBI's Internet Crime Complaint Center (IC3.gov)"
       ],
       "datePublished": "2026-10-20T01:40:15.092Z",
-      "howItWorks": "According to the CFPB, scammers are increasingly targeting real estate professionals, seeking to compromise their email in order to monitor email correspondences with clients and identify upcoming real estate transactions. During the closing process, scammers send spoofed emails to homebuyers, posing as the real estate agent, settlement agent, legal representative, or another trusted individual, with false instructions for wiring closing funds, aiming to divert the homebuyer's closing costs and down payment into a fraudulent account.",
+      "howItWorks": "The CFPB, citing FBI reports, warns that homebuyers are a growing target during closing. Scammers try to break into real estate professionals' email accounts so they can follow client messages and spot upcoming sales. During the closing process, scammers send spoofed emails to homebuyers, posing as the real estate agent, settlement agent, legal representative, or another trusted individual, with false instructions for wiring closing funds, aiming to divert the homebuyer's closing costs and down payment into a fraudulent account.",
       "redFlags": [
         "Receiving an email with last-minute changes to wiring instructions right before your closing date",
         "A real estate agent, settlement agent, or legal representative asks you to send closing funds via a new or different account than previously discussed",
@@ -3926,10 +3921,10 @@
         "Threats that more fake reviews will be posted or the attack will escalate if payment isn't made"
       ],
       "realExamples": [
-        "A Los Angeles contractor received a WhatsApp message from a number in Pakistan warning that someone had ordered 20 negative reviews of her business; her once-perfect 5-star Google rating soon plunged to 3.6, and she paid $250 in two separate payments before realizing the cycle would not stop.",
-        "A moving company owner in Georgia received a WhatsApp message from a man who later admitted to selling negative Google reviews for $100 per batch of 20; the fake reviews described elaborate false complaints like boxes smashed in front of customers, and new fakes kept appearing even after Google removed some."
+        "A Los Angeles contractor received a WhatsApp message from a number in Pakistan warning that someone had ordered 20 negative reviews of her business; her once-perfect 5-star Google rating soon plunged to 3.6, and she paid $250 in all to have reviews removed, only for more to appear.",
+        "A moving company owner in Georgia got a WhatsApp message warning of 20 fake one-star reviews. The sender later told The New York Times that he charges $100 for a batch of 20 negative Google reviews."
       ],
-      "source": "Google Fraud and Scams Advisory, November 2025, https://blog.google/technology/safety-security/fraud-and-scams-advisory-november-2025/ ; ConsumerAffairs, https://www.consumeraffairs.com/news/small-businesses-hit-by-global-scam-of-fake-negative-google-reviews-091125.html",
+      "source": "Google Fraud and Scams Advisory, November 2025, https://blog.google/technology/safety-security/fraud-and-scams-advisory-november-2025/ ; ConsumerAffairs, https://www.consumeraffairs.com/news/small-businesses-hit-by-global-scam-of-fake-negative-google-reviews-091125.html; Patch, https://patch.com/us/across-america/amp/33184305/small-businesses-targeted-in-negative-review-extortion-scam",
       "spreadPlatforms": [
         "Google Business Profile",
         "WhatsApp",
@@ -4165,7 +4160,7 @@
         "Report suspicious inheritance emails to the FTC, your state Attorney General, and forward phishing emails to the appropriate reporting address"
       ],
       "datePublished": "2026-10-22T20:26:05.303Z",
-      "howItWorks": "Victims receive an unsolicited, professional-looking email informing them they are a \"Primary Potential Beneficiary\" of an unclaimed inheritance or estate, often from a distant relative or tied to a fabricated organization. The message creates urgency with a short deadline, warning the funds will be forfeited or reassigned if the recipient doesn't act immediately, and includes a button or link to \"claim\" the money, which actually harvests personal and financial data. In a related, more elaborate version, scammers impersonate real state government employees (such as from an insurance department or banking agency) and a foreign credit union, telling an older victim a wealthy distant relative left them an inheritance, then pressuring them to wire upfront \"release\" fees through legitimate, licensed financial institutions over an extended period before any inheritance is ever paid out.",
+      "howItWorks": "Victims receive an unsolicited, professional-looking email informing them they are a \"Primary Potential Beneficiary\" of an unclaimed inheritance or estate, often from a distant relative or tied to a fabricated organization. The message creates urgency with a short deadline, warning the funds will be forfeited or reassigned if the recipient doesn't act immediately, and includes a button or link to \"claim\" the money, which actually harvests personal and financial data. In a related, more elaborate version, scammers pose as a state government employee and a representative of a foreign credit union, telling an older victim a wealthy distant relative left them an inheritance, then pressuring them to wire upfront \"release\" fees through legitimate, licensed financial institutions over an extended period before any inheritance is ever paid out.",
       "redFlags": [
         "Unsolicited email claiming you're owed a large unclaimed inheritance you never knew about",
         "Artificial urgency, such as a short countdown (e.g., 48 hours) before funds are supposedly forfeited",
@@ -4293,7 +4288,7 @@
         "Reviews that sound 'too perfect' with no mention of downsides or imperfections"
       ],
       "realExamples": [
-        "State consumer protection officials report that businesses are increasingly using AI to generate customer reviews that are not based on real purchases, sometimes as part of larger schemes where fraudulent websites use the fake reviews to lure shoppers into purchases or sign-ups that end in theft of personal or financial information."
+        "The Ohio Attorney General's office reports that businesses are increasingly using AI to generate customer reviews that are not based on real purchases, sometimes as part of larger schemes where fraudulent websites use the fake reviews to lure shoppers into purchases or sign-ups that end in theft of personal or financial information."
       ],
       "source": "Ohio Attorney General, Consumer Advocate Newsletter (December 2025), https://www.ohioattorneygeneral.gov/Media/Newsletters/Consumer-Advocate/December-2025/Beware-of-AI-generated-customer-reviews",
       "spreadPlatforms": [
@@ -4450,9 +4445,9 @@
       ],
       "realExamples": [
         "A 41-year-old Kolkata businessman lost INR 7.55 million over a 12-day digital arrest after scammers accused him of money laundering starting February 23, 2025, calling constantly and keeping him under surveillance until he made multiple transactions.",
-        "A reported ₹58.13 crore fraud investigated by Mumbai cyber-police targeted a 72-year-old victim, involving multiple arrests and the discovery of thousands of fake bank accounts used for laundering."
+        "A 72-year-old Mumbai businessman lost ₹58.13 crore over about 40 days in 2025 after callers staged fake court proceedings and police interrogations on video. Maharashtra Cyber police first arrested seven people and later traced the money through thousands of mule bank accounts."
       ],
-      "source": "ISACA Industry News, https://www.isaca.org/resources/news-and-trends/industry-news/2025/trapped-virtually-understanding-digital-arrest-scams; Wikipedia, https://en.wikipedia.org/wiki/Digital_arrest_scam; Free Press Journal, https://www.freepressjournal.in/tech/digital-arrest-fraud-over-21900-complaints-involving-647-crore-registered-in-2026-centre-tells-supreme-court",
+      "source": "ISACA Industry News, https://www.isaca.org/resources/news-and-trends/industry-news/2025/trapped-virtually-understanding-digital-arrest-scams; Wikipedia, https://en.wikipedia.org/wiki/Digital_arrest_scam; Free Press Journal, https://www.freepressjournal.in/tech/digital-arrest-fraud-over-21900-complaints-involving-647-crore-registered-in-2026-centre-tells-supreme-court; Free Press Journal, https://www.freepressjournal.in/mumbai/maharashtra-cyber-dept-detects-indias-largest-digital-arrest-scam-worth-5813-crore-7-arrested; Deccan Herald, https://www.deccanherald.com/india/maharashtra/digital-arrest-scam-busted-rs-58-crore-laundered-through-6500-mule-accounts-7-arrested-3767622",
       "spreadPlatforms": [
         "Phone Calls",
         "Video Calls (WhatsApp/Skype)",
@@ -4680,7 +4675,7 @@
         "The support number appears inside a search results box on the page rather than in the company's normal official contact page",
         "You reached the page by clicking a sponsored/ad link from a search engine rather than typing the company's URL or using its app",
         "The phone agent immediately asks for passwords, account credentials, or remote-access software installation",
-        "The displayed number differs from the number listed in the company's official app or billing statements"
+        "The displayed number differs from the number listed in earlier messages you have received from the company"
       ],
       "realExamples": [
         "Malwarebytes identified fake support numbers inserted into real pages for Apple, Bank of America, Facebook, HP, Microsoft, Netflix, and PayPal via sponsored search ads using malicious URL parameters.",
@@ -4795,7 +4790,7 @@
         "If you or your child already entered login details on one of these sites, change the password immediately and avoid reusing it on other accounts"
       ],
       "datePublished": "2026-11-03T22:07:19.799Z",
-      "howItWorks": "Scam pages mimic official Fortnite promotions and spread by the dozen every day, recycled under different names and designs. One common lure offers a cash reward tied to a fake brand \"collaboration,\" while another claims it can calculate how much a player's item locker (their collection of skins, emotes, and pickaxes) is worth in real money. Both types of pages funnel the visitor to the same destination: a convincing but fake Epic Games login page that harvests the player's username and password once entered. The scam exploits a real kernel of truth — rare or discontinued skins do resell for hundreds of dollars on unofficial marketplaces — even though Epic provides no official way to cash out V-Bucks and selling accounts violates its terms of service. A separate variant piggybacks on Epic's real $520 million FTC settlement over unwanted in-game charges, directing victims to a fake claims page that asks them to log in to receive \"V-Bucks\" through a bogus \"Epic Games Locker,\" even though the real settlement pays cash through the FTC's own process and that claim window closed in July 2025.",
+      "howItWorks": "Scam pages mimic official Fortnite promotions and spread by the dozen every day, recycled under different names and designs. One common lure offers a cash reward tied to a fake brand \"collaboration,\" while another claims it can calculate how much a player's item locker (their collection of skins, emotes, and pickaxes) is worth in real money. Both types of pages funnel the visitor to the same destination: a convincing but fake Epic Games login page that harvests the player's username and password once entered. The scam exploits a real kernel of truth — rare or discontinued skins do resell for hundreds of dollars on unofficial marketplaces — even though Epic provides no official way to cash out V-Bucks and selling accounts violates its terms of service. A separate variant piggybacks on Epic's real $520 million FTC settlement, which included $245 million in refunds for unwanted purchases, directing victims to a fake claims page that asks them to log in to receive \"V-Bucks\" through a bogus \"Epic Games Locker,\" even though the real settlement pays cash through the FTC's own process and that claim window closed in July 2025.",
       "redFlags": [
         "A website asks you to log in with your Epic Games account to claim a free reward, calculate your locker's value, or process a settlement payment",
         "Offers of free V-Bucks, surprise cash rewards, or brand \"collaborations\" that don't appear on fortnite.com or epicgames.com",
@@ -4806,7 +4801,7 @@
         "Malwarebytes documented fake Fortnite reward pages in July 2026 offering a fake $50 superhero-brand collaboration and a \"locker value calculator,\" both redirecting to fake Epic Games login pages",
         "Scammers created a fake claims page referencing Epic Games' real $520 million FTC settlement, promising payouts through a bogus \"Epic Games Locker\" in V-Bucks rather than the real cash settlement process, which closed in July 2025"
       ],
-      "source": "Malwarebytes, https://www.malwarebytes.com/blog/scams/2026/07/fake-fortnite-rewards-are-stealing-players-accounts",
+      "source": "Malwarebytes, https://www.malwarebytes.com/blog/scams/2026/07/fake-fortnite-rewards-are-stealing-players-accounts; FTC, https://www.ftc.gov/node/88516",
       "spreadPlatforms": [
         "Websites",
         "Social Media",
@@ -4879,7 +4874,7 @@
         "Report suspicious tools or sellers to Roblox support within 30 days of a suspected compromise, since recovery of lost items is not guaranteed"
       ],
       "datePublished": "2026-11-06T21:52:16.611Z",
-      "howItWorks": "Scammers build fake \"game-enhancement\" tools, cheats, cracks, or key generators that claim to give players extra abilities or free in-game currency in Roblox. When a player downloads and installs the tool, it secretly runs infostealer malware that captures saved login credentials and session cookies from the device and sends them back to the attackers. The criminals then rank stolen accounts by value based on inventory rarity, Robux balances, and the presence of limited-edition items no longer obtainable through normal means, before selling high-value \"elite\" accounts in bulk through underground websites and closed online communities.",
+      "howItWorks": "Scammers build fake \"game-enhancement\" tools, cheats, cracks, or key generators that claim to give players extra abilities or free in-game currency in Roblox. When a player downloads and installs the tool, it secretly runs infostealer malware that captures saved login credentials and session cookies from the device and sends them back to the attackers. The criminals then rank stolen accounts by value based on inventory rarity, Robux balances, and the presence of limited-edition items no longer obtainable through normal means, and sell them through a website and closed online communities.",
       "redFlags": [
         "Any website or video promising a downloadable 'game enhancer,' cheat, crack, or key for Roblox",
         "Offers of 'free Robux' or free rare items that require installing software or logging in through an unofficial link",
@@ -4903,7 +4898,7 @@
       "id": "129",
       "slug": "fake-concert-event-ticket-resale-scam",
       "title": "Fake Concert & Event Ticket Resale Scam",
-      "summary": "Scammers build convincing fake ticket-resale websites and social media listings — now often using AI to generate realistic PDFs with fake barcodes — to sell tickets to concerts, festivals and sporting events that don't exist or that get resold to multiple buyers.",
+      "summary": "Scammers build convincing fake ticket-resale websites and social media listings — sometimes using AI to generate realistic PDFs with fake barcodes — to sell tickets to concerts, festivals and sporting events that don't exist or that get resold to multiple buyers.",
       "category": "Shopping Scam",
       "firstReported": "2026-07-28",
       "relatedScams": [
@@ -4919,7 +4914,7 @@
         "Be skeptical of prices at or below face value for a sold-out show and of pressure to decide quickly"
       ],
       "datePublished": "2026-11-07T20:37:24.638Z",
-      "howItWorks": "As in-demand concerts, festivals and sporting events sell out, scammers create lookalike ticketing websites, fake \"verified resale\" listings, phony waitlist pages, and social media posts (especially on Facebook Marketplace and Craigslist) offering tickets at tempting prices. Buyers pay by card, Zelle, Venmo, Cash App, wire transfer, or crypto and either receive nothing, a PDF or screenshot \"ticket\" that was already sold to several other people, or a counterfeit electronic ticket/wristband that fails to scan at the gate. Increasingly, AI tools are used to generate convincing fake ticket PDFs complete with realistic barcodes, venue branding and seat details, or to clone a legitimate resale platform's login page to steal both payment and account credentials.",
+      "howItWorks": "As in-demand concerts, festivals and sporting events sell out, scammers create lookalike ticketing websites, fake \"verified resale\" listings, phony waitlist pages, and social media posts (especially on Facebook Marketplace and Craigslist) offering tickets at tempting prices. Buyers pay by card, Zelle, Venmo, Cash App, wire transfer, or crypto and either receive nothing, a PDF or screenshot \"ticket\" that was already sold to several other people, or a counterfeit electronic ticket/wristband that fails to scan at the gate. Some scammers use AI tools to generate convincing fake ticket PDFs complete with realistic barcodes, venue branding and seat details. Others copy the look of a legitimate resale platform to steal payment and personal details.",
       "redFlags": [
         "Price for a sold-out event is at or below face value",
         "Seller wants payment via Zelle, Venmo, Cash App, wire, gift cards, or crypto instead of a buyer-protected method",
@@ -4930,8 +4925,7 @@
       ],
       "realExamples": [
         "The BBB warned Lollapalooza fans in July 2026 about fake ticket websites, phony 'Wait List' pages, and counterfeit wristbands designed to steal money and personal information.",
-        "BBB data cited via Surfshark Research found that 38% of ticket scam cases in 2025 involved fake websites built to look like official resale platforms, with Facebook accounting for another 28% of cases.",
-        "A seller sends what looks like a real e-ticket, but the same barcode has already been sold to other buyers or the seller keeps a copy and uses it first, so the ticket shows as already used at the door — a pattern seen with PDFs and screenshots sent instead of an official in-app transfer."
+        "BBB data cited via Surfshark Research found that 38% of ticket scam cases in 2025 involved fake websites built to look like official resale platforms, with Facebook accounting for another 28% of cases."
       ],
       "source": "Better Business Bureau / WLS-AM, https://www.wlsam.com/2026/07/28/bbb-warns-of-ticket-scam/; Guardio, https://guard.io/blog/stubhub-ticketmaster-resale-scams-verify-ticket",
       "spreadPlatforms": [
@@ -5185,7 +5179,7 @@
       "title": "AI-Cloned Fake Immigration Attorney Scam",
       "summary": "Scammers use AI to clone the face, voice, and even signature of real, licensed immigration attorneys and law firms, then run fake social media ads and websites promising guaranteed green cards, work permits, or citizenship to lure fearful immigrants into paying thousands for services that never materialize.",
       "category": "Government Scam",
-      "firstReported": "2025-05-01",
+      "firstReported": "2026-05-01",
       "relatedScams": [
         "USCIS / Immigration Scam",
         "AI Voice Clone Scam",
@@ -5204,7 +5198,7 @@
         "Immigration help offered through a Facebook, TikTok, or WhatsApp ad or comment rather than a verified attorney referral",
         "Guarantees of a green card, work permit, or citizenship, especially promised quickly or \"without an exam\"",
         "Requests to pay via Western Union, Zelle, or wire transfer instead of a law firm's official payment system",
-        "Virtual \"hearings\" or \"USCIS appointments\" conducted over WhatsApp or Zoom instead of official USCIS channels",
+        "Virtual \"hearings\" or meetings with a \"USCIS officer\" conducted over WhatsApp or Zoom instead of official USCIS channels",
         "Documents or contracts bearing an old, distorted, or slightly-off American Bar Association or law firm logo"
       ],
       "realExamples": [
@@ -5212,7 +5206,7 @@
         "The FBI's Chicago office issued a public warning about scammers posing as immigration lawyers or officials who directed victims to pay a \"bond\" under the false claim it would keep them out of jail.",
         "The American Bar Association found fraudulent contracts bearing a distorted version of its logo promising immigration bond and court representation services signed with stolen attorney identities, and scammers posing as members of real multi-office firms."
       ],
-      "source": "ABA Journal, \"Immigration lawyers continue to fight scammers,\" https://www.abajournal.com/news/article/immigration-lawyers-continuing-to-fight-scammers; NBC News, https://www.nbcnews.com/news/us-news/scammers-impersonate-immigration-lawyers-rcna348238",
+      "source": "ABA Journal, \"Immigration lawyers continue to fight scammers,\" https://www.abajournal.com/news/article/immigration-lawyers-continuing-to-fight-scammers; NBC News, https://www.nbcnews.com/news/us-news/scammers-impersonate-immigration-lawyers-rcna348238; WUSF, https://wusf.org/courts-law/2026-08-20/scammers-use-ai-to-impersonate-immigration-attorneys-to-dupe-immigrants-with-fake-legal-services; Mother Jones, https://www.motherjones.com/politics/2026/04/the-scammers-profiting-off-trumps-immigration-crackdown/; Documented, https://documentedny.com/2025/06/09/fake-immigration-courts-advantage-immigrants-desperate-for-answers/",
       "spreadPlatforms": [
         "Social Media",
         "WhatsApp",
@@ -5242,7 +5236,7 @@
       "datePublished": "2026-11-12T03:46:23.003Z",
       "howItWorks": "Ahead of the 2026 FIFA World Cup, threat actors are building large numbers of websites that mimic the real fifa.com site using typosquatted or lookalike domain names. The FBI/IC3 says these fake sites are used to collect victims' personal information, sell counterfeit World Cup tickets and hospitality products, and possibly facilitate other malicious activity, including fake job and HR recruitment pages. Victims searching for tickets, hospitality packages, or even FIFA job openings can land on one of these spoofed pages, enter payment or account details, and end up with stolen credentials, stolen money, or bogus tickets that won't get them into any match.",
       "redFlags": [
-        "Web addresses that resemble fifa.com but contain extra words, hyphens, or altered spelling, such as fifa-ticket[.]live, wvvw-fifa[.]com, or fifa-com[.]services",
+        "Web addresses that resemble fifa.com but contain extra words, hyphens, or altered spelling, such as fifa-ticket[.]live, wvvw-fifa[.]com, or www.fifa-com[.]services",
         "Ticket, hospitality, job, or HR pages reached through a search ad or social media link instead of navigating directly from the official FIFA homepage",
         "Pressure to buy tickets or hospitality packages quickly from a site you didn't reach by typing www.fifa.com yourself"
       ],
@@ -5320,7 +5314,7 @@
         "Report suspicious texts to your carrier (forward to 7726/SPAM) and to the FTC or FCC"
       ],
       "datePublished": "2026-11-12T22:34:24.146Z",
-      "howItWorks": "Instead of spoofing a random number, scammers break into the backend of a legitimate bulk-SMS provider that governments, nonprofits, and organizations pay to send real alerts and newsletters. Because the texts go out from the same short code or number subscribers already trust and have previously received real messages from, spam filters and recipients' own skepticism are bypassed. In the documented case, hackers compromised mass-texting company Mobile Commons and used it to push messages to subscribers of New York state alerts, the charity Catholic Relief Services, and the political organizing group Fight for a Union, all referencing a transaction that never happened and urging the recipient to call a phone number for details, funneling victims into a follow-up phone scam.",
+      "howItWorks": "Instead of spoofing a random number, scammers break into the backend of a legitimate bulk-SMS provider that governments, nonprofits, and organizations pay to send real alerts and newsletters. Because the texts go out from the same short code or number subscribers already trust and have previously received real messages from, spam filters and recipients' own skepticism are bypassed. In the documented case, hackers compromised mass-texting company Mobile Commons and used it to push messages to subscribers of New York state alerts, the charity Catholic Relief Services, and the political organizing group Fight for a Union, all referencing a transaction that never happened and urging the recipient to call a phone number for details. It was unclear whether anyone lost money.",
       "redFlags": [
         "A text about a 'transaction' or charge arrives from a number you've previously gotten legitimate government, charity, or organizational alerts from",
         "The message urges you to call an unfamiliar phone number rather than log into an official account or app",
@@ -5438,10 +5432,10 @@
         "Only join meetings through official apps using an official invite code rather than clicking embedded links"
       ],
       "datePublished": "2026-11-14T21:04:09.718Z",
-      "howItWorks": "The FBI describes a six-stage, self-repeating chain called FaceStealer. First, hackers take over a victim's accounts on platforms like Telegram, LinkedIn, Slack or Discord and scan them for crypto wallets, seed phrases and contact lists while secretly recording the victim's webcam. They then use a legitimate scheduling tool like Calendly to invite one of that victim's real contacts to a \"meeting,\" but the link actually opens a fake video-conferencing site built to look like Zoom, Microsoft Teams or Google Meet. When the new target joins, the attackers play the stolen webcam footage of the person they know (sometimes supplemented with an AI-generated deepfake of a well-known crypto or Web3 figure) to simulate a normal, trusted call, occasionally with extra fake \"participants\" for social proof. Partway through, the attacker claims a technical glitch, saying the microphone isn't working, and sends a \"fix\" link or script to resolve it. Running that fix installs malware that captures keystrokes, takes screenshots, harvests browser cookies and opens a backdoor, while also quietly recording the new victim's own webcam from the moment they clicked the link. With that access, the hackers drain cryptocurrency, hijack the victim's messaging accounts, and repeat the entire scheme against that person's own contacts, letting each victim unknowingly recruit the next.",
+      "howItWorks": "The FaceStealer scheme runs as a six-stage, self-repeating chain, according to security firm JumpSec. First, hackers take over a victim's accounts on platforms like Telegram, LinkedIn, Slack or Discord and scan them for crypto wallets, seed phrases and contact lists while secretly recording the victim's webcam. They then use a legitimate scheduling tool like Calendly to invite one of that victim's real contacts to a \"meeting,\" but the link actually opens a fake video-conferencing site built to look like Zoom or Microsoft Teams. When the new target joins, the attackers play the stolen webcam footage of the person they know (sometimes supplemented with an AI-generated deepfake of a well-known crypto or Web3 figure) to simulate a normal, trusted call, occasionally with extra fake \"participants\" for social proof. Partway through, the attacker claims a technical glitch, saying the microphone isn't working, and sends a \"fix\" link or script to resolve it. Running that fix installs malware that captures keystrokes, takes screenshots, harvests browser cookies and opens a backdoor, while also quietly recording the new victim's own webcam from the moment they clicked the link. With that access, the hackers drain cryptocurrency, hijack the victim's messaging accounts, and repeat the entire scheme against that person's own contacts, letting each victim unknowingly recruit the next.",
       "redFlags": [
         "An unexpected video meeting invite, even one that appears to come from a real contact's account",
-        "A scheduling link (e.g., Calendly) that redirects to an unfamiliar or oddly-branded video conferencing website instead of the official Zoom/Teams/Meet app",
+        "A scheduling link (e.g., Calendly) that redirects to an unfamiliar or oddly-branded video conferencing website instead of the official Zoom or Teams app",
         "A call where the other person's video feels delayed, scripted, or slightly off, or extra silent 'participants' are present",
         "The host or a participant says their microphone isn't working and asks you to click a link or run a script/update to fix it",
         "Pressure to quickly download software or enter a code during the call to join or fix a technical issue"
@@ -5517,9 +5511,9 @@
         "Report any site or message charging for free SSA services to the SSA Office of Inspector General at oig.ssa.gov/report"
       ],
       "datePublished": "2026-11-16T02:43:27.863Z",
-      "howItWorks": "Someone needing a new, replacement, or corrected Social Security card — or a card for a child or after a name change — searches online or responds to an ad and lands on one of many third-party websites offering to handle the paperwork for a fee. These sites mimic the look of an official government site but are not affiliated with SSA, and after collecting payment (and often sensitive data like Social Security number, birthdate, and credit card details) they may simply pocket the money, steal the victim's identity, or both. The SSA OIG explicitly reminds the public that whether applying for a first-time card, a replacement, or a card for a name change, the Social Security Administration will help you get your new or replacement Social Security card for FREE.",
+      "howItWorks": "Someone needing a new, replacement, or corrected Social Security card — or a card for a child or after a name change — searches online or responds to an ad and lands on one of many third-party websites offering to handle the paperwork for a fee. These sites are not affiliated with SSA, and imposter sites use the forms to collect Social Security numbers, birthdates, and credit card details. The SSA OIG explicitly reminds the public that whether applying for a first-time card, a replacement, or a card for a name change, the Social Security Administration will help you get your new or replacement Social Security card for FREE.",
       "redFlags": [
-        "A website or ad charges a fee for a Social Security card, correction, replacement, or Social Security Statement",
+        "A website or ad charges a fee for a new, corrected, or replacement Social Security card",
         "The site is not an official .gov domain or doesn't match ssa.gov/number-card",
         "Requests for your Social Security number, birthdate, and credit card information together on a third-party form",
         "Social media accounts or ads claiming to offer expedited or 'official' card services for payment"
@@ -5594,19 +5588,19 @@
         "Use the Postal Inspection Service's Counterfeit Postage Reporting System (CPRS) to report suspected counterfeit stamps, labels, or sellers"
       ],
       "datePublished": "2026-11-18T04:12:59.799Z",
-      "howItWorks": "Fraudsters run websites, social media storefronts, and pop-up ads offering USPS postage stamps or printable shipping labels at prices far below face value — sometimes a single flat fee no matter how much a package weighs or where it's going. Customers, often online sellers trying to cut shipping costs, buy and use these labels or stamps to mail packages, but the postage was never actually paid to USPS; it's a counterfeit reproduction or a fraudulently generated label. USPS's detection technology flags the fake postage, and under current rules items mailed with counterfeit postage are treated as abandoned and can be opened and disposed of at the Postal Service's discretion, while buyers who knowingly use fake postage can face action from the U.S. Postal Inspection Service.",
+      "howItWorks": "Fraudsters run websites, social media storefronts, and pop-up ads offering USPS postage stamps or printable shipping labels at prices far below face value — sometimes a single flat fee no matter how much a package weighs or where it's going. Customers, often online sellers trying to cut shipping costs, buy and use these labels or stamps to mail packages, but the postage was never actually paid to USPS; it's a counterfeit reproduction or a fraudulently generated label. Postal inspectors work with USPS engineers to identify counterfeit postage, and under rules adopted in 2023 items mailed with counterfeit postage are treated as abandoned and can be opened and disposed of at the Postal Service's discretion.",
       "redFlags": [
         "Postage or shipping labels offered at one flat low price regardless of a package's weight, size, or destination",
-        "Stamps or labels advertised at a large discount (commonly 20-50% off face value) through social media, pop-up ads, or third-party e-commerce sites rather than usps.com",
+        "Stamps or labels advertised at a large discount through social media, pop-up ads, or third-party e-commerce sites rather than usps.com",
         "Seller found through an unsolicited online ad or storefront instead of USPS or an Approved Postal Provider",
         "Being offered a job to reship packages using someone else's prepaid postage labels"
       ],
       "realExamples": [
         "U.S. postal inspectors shut down LabelsBank.com and charged a Pakistani national, Faheem Akram, after the site allegedly sold more than 5.1 million counterfeit USPS postage labels to over 5,000 customers at a fixed $2 per label regardless of weight, size, or destination, causing more than $126 million in losses",
         "USPS filed a Federal Register notice in February 2023 after finding a surge in counterfeit postage in the mail stream, warning that consumers who buy fake postage from third-party vendors must seek recourse from that vendor, not USPS",
-        "The Postal Inspection Service seized $2.5 million in counterfeit stamps shipped from China during interdictions conducted with Customs and Border Protection in New York and Los Angeles"
+        "In one early 2023 case, postal inspectors seized $2.5 million in counterfeit stamps arriving from China through ports in Los Angeles and New York"
       ],
-      "source": "U.S. Postal Inspection Service, https://www.uspis.gov/news/scam-article/counterfeit-postage and https://www.uspis.gov/u-s-postal-inspectors-shut-down-website-selling-millions-of-counterfeit-postage-labels",
+      "source": "U.S. Postal Inspection Service, https://www.uspis.gov/news/scam-article/counterfeit-postage and https://www.uspis.gov/u-s-postal-inspectors-shut-down-website-selling-millions-of-counterfeit-postage-labels; USPS, https://about.usps.com/newsroom/national-releases/2023/0215-usps-warns-the-public-about-surge-in-use-of-counterfeit-postage.htm; Federal Register final rule, https://www.govinfo.gov/content/pkg/FR-2023-04-11/html/2023-07566.htm; TribLive, https://triblive.com/news/world/u-s-postal-inpectors-dont-fall-for-counterfeit-stamps",
       "spreadPlatforms": [
         "Websites",
         "Social Media",
@@ -5991,7 +5985,7 @@
         "Report suspected airdrop fraud to the FBI's Internet Crime Complaint Center at ic3.gov"
       ],
       "datePublished": "2026-11-26T04:56:28.505Z",
-      "howItWorks": "Scammers exploit the legitimate NFT airdrop feature built into non-custodial crypto wallets, which was originally created for marketing purposes, by sending unsolicited tokens disguised as free rewards, often targeting users of networks like Hedera Hashgraph. After an unsuspecting user receives the surprise token, a plaintext \"memo\" field attached to the transaction contains a link telling the user they can earn even more crypto by connecting their wallet to a decentralized application (dApp). That connection process asks the victim to enter login and security information, including their seed phrase, to \"complete the connection.\" Once entered, the criminals use that information to drain the victim's wallet. Criminals also advertise the same fraudulent airdrop links directly through phishing emails or on social media and third-party websites.",
+      "howItWorks": "Scammers exploit the legitimate NFT airdrop feature built into non-custodial crypto wallets, which was originally created for marketing purposes, by sending unsolicited tokens disguised as free rewards. The FBI described the scheme on the Hedera Hashgraph network. After an unsuspecting user receives the surprise token, a plaintext \"memo\" field attached to the transaction contains a link telling the user they can earn even more crypto by connecting their wallet to a decentralized application (dApp). That connection process asks the victim to enter login and security information, including their seed phrase, to \"complete the connection.\" Once entered, the criminals use that information to drain the victim's wallet. Criminals also advertise the same fraudulent airdrop links directly through phishing emails or on social media and third-party websites.",
       "redFlags": [
         "Receiving tokens, NFTs, or crypto rewards in your wallet that you never requested or signed up for",
         "A memo or message attached to an unsolicited token containing a link to \"claim\" more rewards",
@@ -6070,7 +6064,7 @@
         "Report suspicious IRS-related letters or websites to IRS Criminal Investigation and verify any notice through IRS.gov's official contact information"
       ],
       "datePublished": "2026-11-27T04:57:11.186Z",
-      "howItWorks": "Fraudsters mail physical letters, made to look like official IRS correspondence, directly to people known to hold cryptocurrency. The letter claims the recipient must register for a \"Digital Asset Compliance Portal\" before a stated deadline and includes a QR code to do so. Scanning the code takes the victim to a fraudulent website built to mimic IRS.gov. Once there, the fake site asks the victim to submit personal information, cryptocurrency wallet details, exchange account credentials, or other sensitive data, which the criminals then use to steal identities or drain digital asset accounts. The IRS confirmed the look-alike domain used in the scheme was registered only days before the fake letters were mailed out.",
+      "howItWorks": "Fraudsters mail physical letters, made to look like official IRS correspondence, directly to people known to hold cryptocurrency. The letter claims the recipient must register for a \"Digital Asset Compliance Portal\" before a stated deadline and includes a QR code to do so. Scanning the code takes the victim to a fraudulent website built to mimic IRS.gov. Once there, the fake site asks the victim to submit personal information, cryptocurrency wallet details, exchange account credentials, or other sensitive data, which the criminals then use to steal identities or drain digital asset accounts. Coinbase and the threat intelligence firm DarkTower, which traced the scheme, found the look-alike domain used in the scheme was registered only days before the fake letters were mailed out.",
       "redFlags": [
         "A letter claims you must 'enroll' in a 'Digital Asset Compliance Portal' before a deadline",
         "The letter instructs you to scan a QR code to access an official-sounding tax website",
@@ -6191,7 +6185,7 @@
       ],
       "realExamples": [
         "Venmo's own User Agreement explicitly names and describes the 'Accidental Payment' scam, warning users not to return unexpected payments directly to strangers.",
-        "The U.S. Secret Service's holiday season advisory lists 'accidental payment scams' as one of six scam categories, describing criminals sending money through a payment app, claiming it was transferred by mistake, and asking for it to be returned.",
+        "The U.S. Secret Service's holiday season advisory lists 'accidental payment scams' among the scams it warns about, describing criminals sending money through a payment app, claiming it was transferred by mistake, and asking for it to be returned.",
         "Security researchers describe cases where a scammer funds a payment with a stolen credit card or compromised account, the victim sends back the requested amount, and the original payment is later reversed once the real account owner reports the fraud, leaving the victim out hundreds or thousands of dollars."
       ],
       "source": "Newsweek, \"US Secret Service Issues Cyber Warning for Black Friday,\" https://www.newsweek.com/us-secret-service-issues-cyber-warning-for-black-friday-12772715; Bitdefender, \"Venmo accidental payment scam explained,\" https://www.bitdefender.com/en-us/blog/hotforsecurity/venmo-accidental-payment-scam",
@@ -6928,7 +6922,7 @@
         "Report suspected unauthorized enrollment or switching to CMS/Healthcare.gov"
       ],
       "datePublished": "2026-12-13T06:45:34.547Z",
-      "howItWorks": "Licensed or rogue brokers use their access to ACA marketplace applications — including by getting on three-way calls with consumers and the marketplace, or by submitting new applications pretending to be the consumer — to look up consumers' personal information and either enroll them in a plan they never requested or switch them from their existing marketplace plan to a different one, all without the person's knowledge. This is often done purely to generate a new sales commission or to claim government subsidy payments tied to the policy. Victims typically discover the fraud when they try to use their insurance and find a different doctor network, get a bill for a plan they never signed up for, or face a tax bill because they were improperly enrolled with subsidies they didn't qualify for. Despite rules that took effect in mid-2024 meant to stop unauthorized changes, investigators and consumers report it is still happening, including cases where a policy gets switched multiple times in a single year.",
+      "howItWorks": "Licensed or rogue brokers use their access to ACA marketplace applications — including by getting on three-way calls with consumers and the marketplace, or by submitting new applications pretending to be the consumer — to look up consumers' personal information and either enroll them in a plan they never requested or switch them from their existing marketplace plan to a different one, all without the person's knowledge. Each switch can earn the agent a sales commission. Victims typically discover the fraud when they try to use their insurance and find a different doctor network, get a bill for a plan they never signed up for, or face a tax bill because they were improperly enrolled with subsidies they didn't qualify for. Despite rules that took effect in mid-2024 meant to stop unauthorized changes, investigators and consumers report it is still happening, including cases where a policy gets switched multiple times in a single year.",
       "redFlags": [
         "You receive insurance cards, bills, or tax documents for a marketplace health plan you never signed up for or agreed to switch to",
         "Your ACA coverage or doctor network changes without you contacting an agent or the marketplace yourself",
