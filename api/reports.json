@@ -6508,22 +6508,21 @@
         "Be suspicious of any out-of-state or unreachable seller who pushes for a fast, below-market cash sale and refuses an in-person meeting or standard notarization",
         "If you own vacant land, a second home, or other unoccupied property, sign up for free property/deed fraud alerts offered by many county recorder's offices",
         "Contact the FBI, a title company, or local law enforcement immediately if a sale looks suspicious and before any money changes hands, since transactions can sometimes be halted if fraud is caught in time",
-        "Real estate agents and title companies should require robust identity verification and treat refusal to appear on video or insistence on a seller's own notary as a serious warning sign"
+        "Real estate agents and title companies should require robust identity verification and treat a seller who avoids it as a serious warning sign"
       ],
       "datePublished": "2026-12-06T23:03:07.010Z",
-      "howItWorks": "The FBI/IC3 describes this as an identity theft scheme in which criminals impersonate the owners of vacant property parcels and attempt to illegally sell the property without the owner's knowledge or consent. In Phase 1, criminals create fake drivers licenses and/or U.S. passports, Outlook email addresses, and VoIP phone numbers to impersonate landowners, obtaining the real owner's personal information through county or state public property websites, data brokers, stolen account information, phishing, or purchases from the dark web. In Phase 2, the criminals contact a local realtor and title company, pose as the property owner, and draft contracts to market and sell the parcel; in one case a fictitious deed was used to further convince realtors the sale was legitimate. Investigators say the scheme typically targets vacant land or unoccupied, lien-free property, often owned by someone who lives out of state and is unlikely to be checking on it regularly, since there is no one to \"ring the doorbell\" and ask questions. Fraudsters often offer the land below market value to push for a fast cash sale, use excuses like being abroad, hospitalized, or unable to appear on video, insist on using their own notary, and ask for proceeds to be split and wired to multiple bank accounts. Real owners usually only discover the fraud after the sale has already closed and the money is gone.",
+      "howItWorks": "The FBI/IC3 describes this as an identity theft scheme in which criminals impersonate the owners of vacant property parcels and attempt to illegally sell the property without the owner's knowledge or consent. In Phase 1, criminals create fake drivers licenses and/or U.S. passports, Outlook email addresses, and VoIP phone numbers to impersonate landowners, obtaining the real owner's personal information through county or state public property websites, data brokers, stolen account information, phishing, or purchases from the dark web. In Phase 2, the criminals contact a local realtor and title company, pose as the property owner, and draft contracts to market and sell the parcel; in one case a fictitious deed was used to further convince realtors the sale was legitimate. The FBI warns that these sellers may offer the land below market value to speed up the sale, give excuses such as illness, travel, or a personal emergency, and use a deed notarized in a foreign country. They may also ask for the payment to be split between banks.",
       "redFlags": [
-        "Seller claims to live out of state, abroad, or be hospitalized and refuses to appear in person or on video",
-        "Seller insists on using their own notary rather than one chosen by the title company or buyer",
-        "Property is vacant land, a vacation home, or unoccupied parcel with no mortgage or lien, priced below market to push a quick cash sale",
-        "Seller asks for proceeds to be split and wired to two or more different bank accounts",
+        "Seller gives excuses such as illness, travel, or a personal emergency for not meeting in person",
+        "The deed was notarized in a foreign country",
+        "Vacant land priced below market value to push a quick sale",
+        "Seller asks for the payment to be split between different bank accounts",
         "Communication happens only by phone, email, or text with no in-person contact and minimal paperwork to prove ownership"
       ],
       "realExamples": [
-        "The FBI's Newark Field Office reported that a vacant parcel of undeveloped property in Randolph, New Jersey was sold in December 2023 after a fraudster impersonated the owner, with the buyer's $140,000 payment split and wired to two different banks before the \"seller\" disappeared",
-        "FBI Newark Special Agent in Charge Jim Dennehy said reports of vacant land fraud had increased by 500 percent over the prior four years",
-        "The FBI/IC3 issued a June 2026 Public Service Announcement warning the public about criminals impersonating vacant property owners using fake IDs, Outlook email addresses, and VoIP phone numbers to market and sell parcels through local realtors and title companies",
-        "The American Land Title Association's 2026 survey found 59% of title firms encountered a seller impersonation attempt in the prior year, more than double the share reported in 2023, and FBI IC3 data showed real estate fraud complaints rose 32% from 2024 to 2025"
+        "In Randolph, New Jersey, a vacant parcel owned by a Texas couple was sold in December 2023 by someone impersonating the owner. The fake seller asked for the $140,000 price to be split between two banks; the first $70,000 was paid before the title company flagged the second payment.",
+        "ABC News reported in 2024 that the FBI had seen a 500 percent increase in vacant land fraud over four years.",
+        "The FBI/IC3 issued a June 2026 Public Service Announcement warning the public about criminals impersonating vacant property owners using fake IDs, Outlook email addresses, and VoIP phone numbers to market and sell parcels through local realtors and title companies"
       ],
       "source": "FBI Internet Crime Complaint Center (IC3) PSA, https://www.ic3.gov/PSA/2026/PSA260616; ABC News, https://abcnews.com/US/fbi-warns-scammers-impersonating-landowners-sell-properties-unsuspecting/story?id=113218044",
       "spreadPlatforms": [
@@ -6753,7 +6752,7 @@
       ],
       "realExamples": [
         "The DC Office of the Attorney General reported receiving multiple reports of third-party energy companies visiting homes, calling residents, mailing brochures, and attending public events like farmers' markets to pressure or trick DC residents into switching suppliers.",
-        "The OAG noted that salespeople are legally required to identify themselves and their companies, present photo ID, and let customers complete verification calls independently — requirements the OAG said were often skipped."
+        "The OAG noted that salespeople are legally required to identify themselves and their companies, present photo ID, and let customers complete verification calls independently — and said it had received reports of salespeople skipping required steps."
       ],
       "source": "Office of the Attorney General for the District of Columbia, https://oag.dc.gov/release/attorney-general-schwalb-issues-alert-warn-dc",
       "spreadPlatforms": [
@@ -6860,7 +6859,7 @@
         "Report suspected fraudulent or abusive demand letters to your state Attorney General's Consumer Protection Division"
       ],
       "datePublished": "2026-12-11T12:06:59.627Z",
-      "howItWorks": "Senders target businesses and nonprofit organizations with letters alleging that their website violates the California Invasion of Privacy Act (CIPA) because it uses common website technologies such as cookies, pixels, analytics tools, and search bars. The letters often include screenshots of the recipient's own website along with a draft lawsuit complaint, and claim these ordinary tracking tools amount to unlawful \"wiretapping\" of visitors, demanding immediate payment to avoid litigation. The Texas Attorney General's office noted one serial sender of these letters, Vivek Shah, has already been declared a vexatious litigant and barred from filing new CIPA-related claims, suggesting many of these demands exaggerate or misrepresent an actual legal violation to pressure quick settlements.",
+      "howItWorks": "Senders target businesses and nonprofit organizations with letters alleging that their website violates the California Invasion of Privacy Act (CIPA) because it uses common website technologies such as cookies, pixels, analytics tools, and search bars. The letters may include screenshots of the recipient's own website along with a draft lawsuit complaint, and claim these ordinary tracking tools amount to unlawful \"wiretapping\" of visitors, demanding immediate payment to avoid litigation. The Texas Attorney General's office warned that some of these letters may exaggerate or misrepresent a potential violation.",
       "redFlags": [
         "Unsolicited letter demanding immediate payment to avoid a lawsuit over routine website features like cookies or a search bar",
         "Letter includes screenshots of your own website and a pre-drafted legal complaint to create urgency",
@@ -6870,7 +6869,7 @@
       ],
       "realExamples": [
         "Texas businesses and nonprofits received demand letters alleging CIPA violations based on their use of cookies, pixels, analytics tools, and search bars, prompting a consumer alert from the Texas Attorney General",
-        "One serial CIPA plaintiff named in the alert, Vivek Shah, was declared a vexatious litigant and barred from filing new CIPA or related digital-privacy claims after sending numerous such demand letters"
+        "The alert said one serial CIPA plaintiff was declared a vexatious litigant and must get permission from the U.S. District Court for the Central District of California before filing new CIPA or related digital-privacy claims there."
       ],
       "source": "Texas Attorney General - https://www.texasattorneygeneral.gov/news/releases/consumer-alert-attorney-general-ken-paxton-warns-texans-scam-demand-letters-alleging-website-privacy",
       "spreadPlatforms": [
@@ -6899,7 +6898,7 @@
         "If you receive an unsolicited mobile-wallet verification code, immediately call your financial institution to lock the card and have unauthorized wallet tokens revoked, not just the physical card replaced"
       ],
       "datePublished": "2026-12-12T08:33:21.570Z",
-      "howItWorks": "Criminals, often China-based SMS/iMessage phishing operations, first obtain stolen card numbers and send victims a fake \"fraud alert\" or delivery/toll text via iMessage or RCS (which bypasses carrier spam filters) that leads to a fake bank site. There, the victim re-enters or confirms their card details. The scammers then feed that card data into a phishing kit that generates a fabricated card image and attempts to enroll it in Apple Pay, Google Pay, or another mobile wallet on a device the scammer physically controls. Because mobile wallet providers require verification, the victim's real bank automatically sends a one-time passcode to confirm the new wallet enrollment; the scam text or fake site prompts the victim to type that code in, believing it verifies their identity or stops the \"fraud,\" when it actually authorizes the criminal's phone to use the card. Crucially, the card still works normally in the victim's own wallet, so the theft can go unnoticed for days while the criminal's device is used for in-person \"tap to pay\" purchases and online spending sprees.",
+      "howItWorks": "Criminals, often China-based SMS/iMessage phishing operations, first obtain stolen card numbers and send victims a fake \"fraud alert\" or delivery/toll text via iMessage or RCS (which bypasses carrier spam filters) that leads to a fake bank site. There, the victim re-enters or confirms their card details. The scammers then feed that card data into a phishing kit that generates a fabricated card image and attempts to enroll it in Apple Pay, Google Pay, or another mobile wallet on a device the scammer physically controls. Because mobile wallet providers require verification, the victim's real bank automatically sends a one-time passcode to confirm the new wallet enrollment; the scam text or fake site prompts the victim to type that code in, believing it verifies their identity or stops the \"fraud,\" when it actually authorizes the criminal's phone to use the card. The criminal's device can then be used for in-person \"tap to pay\" purchases and online spending.",
       "redFlags": [
         "An unexpected text claiming to be your bank or credit union that asks you to \"verify\" by replying with or entering a one-time code",
         "A one-time passcode message mentions adding a card to a mobile wallet (Apple Pay/Google Pay) when you never initiated that action",
@@ -6908,9 +6907,8 @@
         "Your bank later claims the charges are \"card-present\" and therefore your fault, even though your physical card never left your possession"
       ],
       "realExamples": [
-        "Security researchers tracking China-based SMS phishing groups found stolen payment card data converted into Apple Pay and Google Pay wallets on criminal-controlled devices within about 10 days of phishing, after victims supplied the bank's one-time verification code.",
-        "A consumer protection write-up described a victim whose debit card remained in her physical wallet while fraudulent charges occurred, with her credit union initially denying the claim by saying she had \"authorized\" the transactions by typing in the code.",
-        "A 2026 consumer advisory explained that because the stolen card is enrolled on a separate device, the legitimate cardholder's own mobile wallet keeps working normally, masking the fraud until the account statement is reviewed."
+        "Krebs on Security reported in February 2025 that phishing kits sold by criminals based in mainland China turn stolen card details into an image of the victim's card, which is then added to a mobile wallet once the victim hands over the one-time code.",
+        "The same report said thieves now typically use these wallets for fraud within 7 to 10 days of setting them up, where earlier groups waited 60 to 90 days."
       ],
       "source": "Krebs on Security, https://krebsonsecurity.com/2025/02/how-phished-data-turns-into-apple-google-wallets/",
       "spreadPlatforms": [
