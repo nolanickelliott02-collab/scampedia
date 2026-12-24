@@ -345,8 +345,13 @@ function formatDate(iso) {
   return d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
 }
 
+const SITE_LAUNCH = '2026-05-27';
+
 function cardHtml(r) {
-  const date = formatDate(r.datePublished || r.firstReported);
+  // Launch entries carry a datePublished from before the site existed (a copied
+  // firstReported guess), so it isn't shown as a date here.
+  const added = r.datePublished || '';
+  const date = added >= SITE_LAUNCH ? formatDate(added) : null;
   return `
     <a class="scam-card" href="scams/${encodeURIComponent(r.slug)}.html">
       <div class="scam-card-meta">

@@ -169,16 +169,25 @@ function pageShell({ title, description, canonical, ogImage, jsonLd, bodyHtml, a
 `;
 }
 
+// Website-only date corrections; see data/entry-dates.json.
+const ENTRY_DATES = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'entry-dates.json'), 'utf8'));
+const HIDE_FIRST_REPORTED = new Set(ENTRY_DATES.hideFirstReported);
+
+function addedDate(report) {
+  return ENTRY_DATES.added[report.slug] || report.datePublished || report.firstReported;
+}
+
 function scamPageHtml(report, allReports) {
   const canonical = `${SITE_ORIGIN}/scams/${report.slug}.html`;
   const title = `${report.title} — How It Works & Red Flags | Scampedia`;
   const description = metaDescription(report.summary);
   const ogImage = `${SITE_ORIGIN}/assets/og/scampedia-share.png`;
-  const publishedDate = formatDate(report.datePublished || report.firstReported);
+  const publishedDate = formatDate(addedDate(report));
   // getUTCFullYear, not getFullYear — a date-only ISO string parses as UTC
   // midnight, so local getFullYear() rolls back a year for anyone west of
   // UTC when firstReported falls on/near Jan 1.
-  const firstReportedYear = report.firstReported ? new Date(report.firstReported).getUTCFullYear() : null;
+  const firstReportedYear = report.firstReported && !HIDE_FIRST_REPORTED.has(report.slug)
+    ? new Date(report.firstReported).getUTCFullYear() : null;
 
   const relatedTitles = withPaddedRelated(report, allReports);
   const relatedReports = relatedTitles.map(t => allReports.find(r => r.title === t)).filter(Boolean);
@@ -188,8 +197,8 @@ function scamPageHtml(report, allReports) {
     '@type': 'Article',
     headline: report.title,
     description,
-    datePublished: report.datePublished || report.firstReported,
-    dateModified: report.datePublished || report.firstReported,
+    datePublished: addedDate(report),
+    dateModified: addedDate(report),
     author: { '@type': 'Organization', name: 'Scampedia' },
     editor: { '@type': 'Person', name: 'Nick Elliott', url: `${SITE_ORIGIN}/about.html` },
     publisher: {
@@ -311,10 +320,10 @@ function scamPageHtml(report, allReports) {
           <span class="wiki-infobox-label">Category</span>
           <span class="wiki-infobox-value">${escapeHtml(report.category)}</span>
         </div>
-        <div class="wiki-infobox-row">
+        ${firstReportedYear ? `<div class="wiki-infobox-row">
           <span class="wiki-infobox-label">First Reported</span>
-          <span class="wiki-infobox-value">${firstReportedYear || '—'}</span>
-        </div>
+          <span class="wiki-infobox-value">${firstReportedYear}</span>
+        </div>` : ''}
         <div class="wiki-infobox-row">
           <span class="wiki-infobox-label">Editor</span>
           <span class="wiki-infobox-value"><a href="../about.html">Nick Elliott</a></span>
@@ -448,7 +457,7 @@ function buildSitemap(allReports) {
   const scamUrls = allReports.map(r => ({
     loc: `${SITE_ORIGIN}/scams/${r.slug}.html`,
     priority: '0.8',
-    lastmod: (r.datePublished || r.firstReported || '').slice(0, 10),
+    lastmod: (addedDate(r) || '').slice(0, 10),
   }));
 
   const urls = [...staticUrls, ...scamUrls].map(u => `  <url>
