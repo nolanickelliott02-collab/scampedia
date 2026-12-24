@@ -64,7 +64,7 @@
         <a class="ai-pill" href="../about.html#how-entries-are-made">🤖 AI-researched</a><span class="sep">·</span>
         
         <span>Editor: <a href="../about.html">Nick Elliott</a></span><span class="sep">·</span>
-        <span>Source: <a href="https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;PDF Phishing: The Hidden Mobile Threat&quot;</a></span>
+        <span>Source: <a href="https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;PDF Phishing: The Hidden Mobile Threat&quot;</a>, <a href="https://www.zimperium.com/blog/hidden-in-plain-sight-pdf-mishing-attack" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;Hidden in Plain Sight: PDF Mishing Attack&quot;</a></span>
       </div>
     </div>
 
@@ -83,13 +83,13 @@
         
         <div class="wiki-section" id="how-it-works">
           <h2 class="wiki-section-heading">How It Works</h2>
-          <p class="wiki-summary">Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a &quot;Click Update&quot; or &quot;Pay Now&quot; button, but researchers at Zimperium&#39;s zLabs found the clickable link is hidden inside the PDF&#39;s underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, engaging with the PDF also triggers a live follow-up phone call (vishing) where a scammer poses as support to extract payment card details in real time. Because PDFs feel official, are common in business communication, and aren&#39;t scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains within days to outrun blocklists.</p>
+          <p class="wiki-summary">Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a &quot;Click Update&quot; or &quot;Pay Now&quot; button, but researchers at Zimperium&#39;s zLabs found the clickable link is hidden inside the PDF&#39;s underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, the PDF also gives a fake support phone number, so the victim ends up talking to a scammer posing as support. Because PDFs feel official, are common in business communication, and aren&#39;t scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains to outrun blocklists.</p>
         </div>
 
         
         <div class="wiki-section" id="red-flags">
           <h2 class="wiki-section-heading">Red Flags</h2>
-          <ul class="wiki-redflags"><li>An unsolicited text arrives with a PDF file attached rather than just a plain link</li><li>The PDF urges you to tap a &#39;Click Update&#39; or &#39;Pay Now&#39; button to resolve an unpaid toll, delivery, or invoice</li><li>The sender&#39;s number is a random long number or VoIP line, not an official toll agency or company short code</li><li>A phone call follows the text asking you to &#39;verify&#39; or pay by reading out your card number</li><li>The link in the PDF only appears when you tap the button, never as plain visible text</li></ul>
+          <ul class="wiki-redflags"><li>An unsolicited text arrives with a PDF file attached rather than just a plain link</li><li>The PDF urges you to tap a &#39;Click Update&#39; or &#39;Pay Now&#39; button to resolve an unpaid toll, delivery, or invoice</li><li>The sender&#39;s number is a random long number or VoIP line, not an official toll agency or company short code</li><li>The PDF lists a &#39;support&#39; number to call about a charge you don&#39;t recognize</li><li>The link in the PDF only appears when you tap the button, never as plain visible text</li></ul>
         </div>
 
         <div class="wiki-check-box">
@@ -101,7 +101,7 @@
         
         <div class="wiki-section" id="real-examples">
           <h2 class="wiki-section-heading">Real Examples</h2>
-          <ul class="wiki-examples"><li>Zimperium zLabs found over 20 malicious PDF variants and 630 fake USPS phishing pages in a January 2025 campaign that hid phishing links inside PDF files using a previously unseen obfuscation method</li><li>In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts&#39; EZDriveMA toll system with texted PDF attachments, in which attackers generated more than 2,100 phishing domains within days to dodge blocklists</li><li>A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a phishing link with live phone-based social engineering to harvest payment card data</li></ul>
+          <ul class="wiki-examples"><li>Zimperium zLabs found over 20 malicious PDF variants and 630 fake USPS phishing pages in a January 2025 campaign that hid phishing links inside PDF files using a previously unseen obfuscation method</li><li>In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts&#39; EZDriveMA toll system with texted PDF attachments, in which attackers created about 2,145 new domains between February and April</li><li>A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a link with a fake support phone number</li></ul>
         </div>
 
         
@@ -112,7 +112,7 @@
 
         <div class="wiki-section" id="protect">
           <h2 class="wiki-section-heading">How to Protect Yourself</h2>
-          <ul class="wiki-tips"><li>Never open a PDF attachment texted from an unknown or unexpected number, even if it references a toll, delivery, or payment account</li><li>Go directly to the official EZDriveMA, USPS, or PayPal app or website instead of tapping any button or link inside a texted PDF</li><li>Hang up and call the company back on its verified number if a &#39;support&#39; call follows a suspicious text or PDF</li><li>Keep mobile security/threat-detection apps updated, since this technique is built to evade older link-scanning tools</li><li>Forward suspicious texts to 7726 (SPAM) and delete them without opening attachments</li></ul>
+          <ul class="wiki-tips"><li>Never open a PDF attachment texted from an unknown or unexpected number, even if it references a toll, delivery, or payment account</li><li>Go directly to the official EZDriveMA, USPS, or PayPal app or website instead of tapping any button or link inside a texted PDF</li><li>Don&#39;t call a &#39;support&#39; number printed in a texted PDF; use the number on the company&#39;s official website or app</li><li>Keep mobile security/threat-detection apps updated, since this technique is built to evade older link-scanning tools</li><li>Forward suspicious texts to 7726 (SPAM) and delete them without opening attachments</li></ul>
         </div>
 
         <div class="wiki-section" id="related">
@@ -121,7 +121,7 @@
         </div>
 
         <div class="wiki-citation">
-          <strong>Source:</strong> <a href="https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;PDF Phishing: The Hidden Mobile Threat&quot;</a> &nbsp;·&nbsp;
+          <strong>Source:</strong> <a href="https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;PDF Phishing: The Hidden Mobile Threat&quot;</a>, <a href="https://www.zimperium.com/blog/hidden-in-plain-sight-pdf-mishing-attack" rel="noopener noreferrer" target="_blank">Zimperium zLabs, &quot;Hidden in Plain Sight: PDF Mishing Attack&quot;</a> &nbsp;·&nbsp;
           <strong>First reported:</strong> 2025 &nbsp;·&nbsp;
           This entry is part of the same Scampedia database synced into the VerifyGuard app.
         </div>

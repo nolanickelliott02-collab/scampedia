@@ -5,7 +5,15 @@
     <link>https://scampedia.net/scampedia.html</link>
     <description>The living, AI-updated encyclopedia of scams — new entries as they're documented.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:10:48 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:53:59 GMT</lastBuildDate>
+    <item>
+      <title>&quot;Certificate of Status&quot; Business Formation Letter Scam</title>
+      <link>https://scampedia.net/scampedia.html#/wiki/certificate-of-status-business-formation-letter-scam</link>
+      <guid isPermaLink="false">scampedia-196</guid>
+      <pubDate>Thu, 24 Dec 2026 03:09:56 GMT</pubDate>
+      <category>Government Scam</category>
+      <description>Scammers mail newly registered small businesses official-looking letters demanding payment for a &quot;Certificate of Status,&quot; &quot;Certificate of Existence,&quot; or mandatory workplace poster — items that are actually free or far cheaper from the real Secretary of State.</description>
+    </item>
     <item>
       <title>AI Face-Swap Live Video Call Romance Scam</title>
       <link>https://scampedia.net/scampedia.html#/wiki/ai-face-swap-live-video-call-romance-scam</link>
@@ -19,7 +27,7 @@
       <link>https://scampedia.net/scampedia.html#/wiki/efin-phishing-scam-targeting-tax-professionals</link>
       <guid isPermaLink="false">scampedia-194</guid>
       <pubDate>Mon, 21 Dec 2026 01:58:55 GMT</pubDate>
-      <category>Phone Scam</category>
+      <category>Tech Scam</category>
       <description>Scammers pose as tax software providers and email tax preparers demanding their Electronic Filing Identification Number (EFIN) documentation, then use the stolen number to steal client data and file fraudulent tax returns for refunds.</description>
     </item>
     <item>
@@ -55,11 +63,11 @@
       <description>Fraudulent &quot;sober living homes&quot; and behavioral health outpatient treatment centers lure vulnerable Native American individuals with offers of food, cash, and other inducements, enroll them using their Medicaid benefits, and then bill Medicaid for services that are not actually provided or do not match the time claimed.</description>
     </item>
     <item>
-      <title>Fake Holiday Party E-Vite Phishing Scam</title>
+      <title>Fake Party E-Vite Phishing Scam</title>
       <link>https://scampedia.net/scampedia.html#/wiki/fake-holiday-party-e-vite-phishing-scam</link>
       <guid isPermaLink="false">scampedia-189</guid>
       <pubDate>Fri, 18 Dec 2026 20:53:49 GMT</pubDate>
-      <category>Phone Scam</category>
+      <category>Tech Scam</category>
       <description>Scammers send unexpected &quot;you&apos;re invited&quot; emails and texts mimicking Evite, Paperless Post, or Punchbowl to trick recipients into handing over their email password or login credentials, hijacking the account and relaunching the scam on the victim&apos;s own contacts.</description>
     </item>
     <item>
@@ -237,14 +245,6 @@
       <pubDate>Sat, 05 Dec 2026 22:54:50 GMT</pubDate>
       <category>Shopping Scam</category>
       <description>A viral social media invitation promises participants dozens of gifts in return for sending just one, but it&apos;s actually an illegal pyramid scheme that collects personal information and leaves most participants empty-handed.</description>
-    </item>
-    <item>
-      <title>&quot;Trusted Person&quot; Cash Pickup Scam</title>
-      <link>https://scampedia.net/scampedia.html#/wiki/trusted-person-cash-pickup-scam</link>
-      <guid isPermaLink="false">scampedia-166</guid>
-      <pubDate>Sat, 05 Dec 2026 04:19:08 GMT</pubDate>
-      <category>Phone Scam</category>
-      <description>Scammers create a fake emergency or fraud alert, then send an unwitting intermediary — like a rideshare driver or a fake &quot;government agent&quot; — to a victim&apos;s home to physically pick up cash, rather than asking for a wire transfer or gift cards.</description>
     </item>
   </channel>
 </rss>

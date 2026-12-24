@@ -7178,19 +7178,17 @@
         "Warn elderly relatives and neighbors specifically, since crews are reported to deliberately target rural homeowners with gravel driveways and older residents living alone"
       ],
       "datePublished": "2026-12-16T23:19:18.447Z",
-      "howItWorks": "A crew of workers, often in trucks with out-of-state plates, knocks on a homeowner's door or pulls into the driveway unsolicited, claiming their paving company just finished a job \"down the road\" or for a utility/wind-farm project and has surplus asphalt or gravel they can use at a steep discount if the homeowner agrees right away. Victims are quoted a small, vague price (sometimes \"per foot\" rather than per square foot) for a minor patch job, but the crew then paves the entire driveway or delivers a different, inferior material than promised, and once the job is finished, surrounds the homeowner and demands a dramatically higher final bill, pressuring them to pay immediately in cash or by splitting the charge across several credit cards. The material used is typically cheap, poorly mixed, or just a thin topcoat over existing gravel, so it fails within months, but by then the crew has already moved on to the next town or state.",
+      "howItWorks": "A crew of workers, often in trucks with out-of-state plates, knocks on a homeowner's door or pulls into the driveway unsolicited, claiming their paving company just finished a job \"down the road\" and has surplus asphalt or gravel they can use at a steep discount if the homeowner agrees right away. Victims are quoted a small, vague price (sometimes \"per foot\" rather than per square foot) for a minor patch job, but the crew then paves the entire driveway or delivers a different, inferior material than promised, and once the job is finished, demands a dramatically higher final bill, pressuring them to pay immediately. The material used is typically cheap, poorly mixed, or just a thin topcoat over existing gravel, so it fails within months, but by then the crew has already moved on to the next town or state.",
       "redFlags": [
         "Workers show up unannounced claiming to have \"leftover\" or \"extra\" asphalt from a nearby job",
         "High-pressure demand to sign or start work the same day, with no written contract",
         "Vague pricing (e.g., quoted \"per foot\" instead of per square foot) that balloons dramatically once work begins or is finished",
         "Out-of-state license plates, no local business address, no proof of license or insurance",
-        "Insistence on full payment in cash or across multiple credit cards immediately after the job is done"
+        "Insistence on full payment immediately after the job is done"
       ],
       "realExamples": [
-        "In Hopkinsville, Kentucky, a crew quoted an elderly couple roughly $1,500 for a small driveway patch but paved the entire driveway without permission and billed them $64,000 across three credit cards, as reported by the BBB serving Middle Tennessee and Southern Kentucky.",
-        "In Kit Carson and Baca counties, Colorado, a traveling crew offered gravel or road base supposedly left over from a wind-farm project, had residents sign contracts, then delivered and laid asphalt instead before demanding payment.",
-        "The Avoyelles Parish Police Jury in Louisiana warned residents in late 2025 about crews using the leftover-asphalt pitch, noting similar warnings had just been issued by Mississippi's Stone County Sheriff's Department and the Iowa Attorney General's office.",
-        "The Vernon Parish Sheriff's Office in Louisiana reported a case where a company quoted $980 to resurface an elderly couple's driveway, then demanded $2,500 after completing the work."
+        "In November 2026, Avoyelles Today reported that traveling asphalt crews had been seen in the Simmesport, Louisiana area the week before, and warned residents to watch for them.",
+        "The same report noted earlier warnings about these crews from the Iowa Attorney General in October 2025 and the Stone County, Mississippi Sheriff's Department in November 2025."
       ],
       "source": "Avoyelles Today, https://www.avoyellestoday.com/scam-alert-asphalt-scammers-last-seen-in-simmesport-keep-an-eye-out/",
       "spreadPlatforms": [
@@ -7215,25 +7213,25 @@
       "safetyTips": [
         "Never open a PDF attachment texted from an unknown or unexpected number, even if it references a toll, delivery, or payment account",
         "Go directly to the official EZDriveMA, USPS, or PayPal app or website instead of tapping any button or link inside a texted PDF",
-        "Hang up and call the company back on its verified number if a 'support' call follows a suspicious text or PDF",
+        "Don't call a 'support' number printed in a texted PDF; use the number on the company's official website or app",
         "Keep mobile security/threat-detection apps updated, since this technique is built to evade older link-scanning tools",
         "Forward suspicious texts to 7726 (SPAM) and delete them without opening attachments"
       ],
       "datePublished": "2026-12-17T20:56:08.725Z",
-      "howItWorks": "Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a \"Click Update\" or \"Pay Now\" button, but researchers at Zimperium's zLabs found the clickable link is hidden inside the PDF's underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, engaging with the PDF also triggers a live follow-up phone call (vishing) where a scammer poses as support to extract payment card details in real time. Because PDFs feel official, are common in business communication, and aren't scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains within days to outrun blocklists.",
+      "howItWorks": "Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a \"Click Update\" or \"Pay Now\" button, but researchers at Zimperium's zLabs found the clickable link is hidden inside the PDF's underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, the PDF also gives a fake support phone number, so the victim ends up talking to a scammer posing as support. Because PDFs feel official, are common in business communication, and aren't scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains to outrun blocklists.",
       "redFlags": [
         "An unsolicited text arrives with a PDF file attached rather than just a plain link",
         "The PDF urges you to tap a 'Click Update' or 'Pay Now' button to resolve an unpaid toll, delivery, or invoice",
         "The sender's number is a random long number or VoIP line, not an official toll agency or company short code",
-        "A phone call follows the text asking you to 'verify' or pay by reading out your card number",
+        "The PDF lists a 'support' number to call about a charge you don't recognize",
         "The link in the PDF only appears when you tap the button, never as plain visible text"
       ],
       "realExamples": [
         "Zimperium zLabs found over 20 malicious PDF variants and 630 fake USPS phishing pages in a January 2025 campaign that hid phishing links inside PDF files using a previously unseen obfuscation method",
-        "In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts' EZDriveMA toll system with texted PDF attachments, in which attackers generated more than 2,100 phishing domains within days to dodge blocklists",
-        "A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a phishing link with live phone-based social engineering to harvest payment card data"
+        "In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts' EZDriveMA toll system with texted PDF attachments, in which attackers created about 2,145 new domains between February and April",
+        "A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a link with a fake support phone number"
       ],
-      "source": "Zimperium zLabs, \"PDF Phishing: The Hidden Mobile Threat\" https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat",
+      "source": "Zimperium zLabs, \"PDF Phishing: The Hidden Mobile Threat\" https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat; Zimperium zLabs, \"Hidden in Plain Sight: PDF Mishing Attack\" https://www.zimperium.com/blog/hidden-in-plain-sight-pdf-mishing-attack",
       "spreadPlatforms": [
         "Text Messages",
         "MMS"
@@ -7284,9 +7282,9 @@
     {
       "id": "189",
       "slug": "fake-holiday-party-e-vite-phishing-scam",
-      "title": "Fake Holiday Party E-Vite Phishing Scam",
+      "title": "Fake Party E-Vite Phishing Scam",
       "summary": "Scammers send unexpected \"you're invited\" emails and texts mimicking Evite, Paperless Post, or Punchbowl to trick recipients into handing over their email password or login credentials, hijacking the account and relaunching the scam on the victim's own contacts.",
-      "category": "Phone Scam",
+      "category": "Tech Scam",
       "firstReported": "2026-05-26",
       "relatedScams": [
         "Phishing Email Scam",
@@ -7435,7 +7433,8 @@
         "Job boards",
         "Email"
       ],
-      "isAIDiscovered": true
+      "isAIDiscovered": true,
+      "isGovSourced": true
     },
     {
       "id": "193",
@@ -7465,7 +7464,7 @@
         "Being told you need to apply, fill out a form, or click a special link to claim the refund"
       ],
       "realExamples": [
-        "Scam messages may look similar to real notices, but the FTC says real payments are automatic and there are no fees to claim them; one customer received $25 through Venmo with a note identifying the payment as part of the FTC v. Amazon.com Prime subscription case and including a claim ID, illustrating the legitimate process that scammers try to imitate."
+        "The FTC warned that scam messages can look like the real refund notices. As a comparison, a KCTV5 reporter's real refund was $25 through Venmo, with a note naming the FTC v. Amazon.com Prime subscription case and a claim ID, and no fee to claim it."
       ],
       "source": "KCTV5, https://www.kctv5.com/2026/10/08/amazon-prime-settlement-refunds-are-going-out-heres-how-spot-scam/",
       "spreadPlatforms": [
@@ -7480,7 +7479,7 @@
       "slug": "efin-phishing-scam-targeting-tax-professionals",
       "title": "EFIN Phishing Scam Targeting Tax Professionals",
       "summary": "Scammers pose as tax software providers and email tax preparers demanding their Electronic Filing Identification Number (EFIN) documentation, then use the stolen number to steal client data and file fraudulent tax returns for refunds.",
-      "category": "Phone Scam",
+      "category": "Tech Scam",
       "firstReported": "2025-08-14",
       "relatedScams": [
         "Ghost Tax Preparer Scam",
@@ -7524,22 +7523,25 @@
         "Pig Butchering Scam"
       ],
       "safetyTips": [
-        "Do not treat a single short video call as proof someone is who they claim, especially if they cut it short or blame a bad connection",
+        "Do not treat a single short video call as proof someone is who they claim",
         "Ask unscripted questions during a video call and watch for lag, glitching, or lighting and audio that do not quite match",
         "Never send money, gift cards, or cryptocurrency to someone you have only met online, even after a video call",
         "Talk to a trusted friend or family member about a new online relationship before sending any money",
         "Report a suspected romance scam to the FTC at ReportFraud.ftc.gov"
       ],
       "datePublished": "2026-12-21T13:10:27.990Z",
-      "howItWorks": "A scammer builds a relationship over weeks through a dating app, social media, or messaging app, following the same long-game pattern used in romance and \"pig butchering\" scams. When the victim grows suspicious and asks for a live video call to confirm the person is real, an operator inside an overseas scam compound uses AI software that face-swaps a fabricated or stolen persona onto their own face and clones a matching voice in real time during the call, then ends it quickly, citing a bad connection or similar excuse. Google reported in December 2026 that scam compounds in Southeast Asia and fraud networks in West Africa are sharing access to this kind of AI software specifically to get past video-call identity checks, after which the relationship continues toward requests for money or crypto \"investments.\"",
+      "howItWorks": "A scammer builds a relationship over weeks through a dating app, social media, or messaging app, following the same long-game pattern used in romance and \"pig butchering\" scams. Google reported in December 2026 that scam compounds in Southeast Asia and fraud networks in West Africa now use AI to do this at scale, pasting a victim's age, job, family, and estimated savings into AI prompts to write personalized replies. When the victim grows suspicious and asks for a live video call as proof, the scammer uses real-time face-swapping and voice-cloning software to briefly join the call as the stolen persona. The relationship then continues toward requests for money or crypto \"investments.\"",
       "redFlags": [
-        "A video-call partner who cuts the call unusually short or blames a bad connection, bad lighting, or a broken camera",
+        "A video-call partner who keeps the call unusually short or avoids calling again",
         "Facial movement, lighting, or audio that looks or sounds slightly off, delayed, or out of sync during a video call",
         "An online romantic partner who has never met you in person and avoids any verification beyond one brief video call",
         "Pressure to send money, gift cards, or put money into a crypto \"investment\" soon after the relationship is confirmed by video"
       ],
-      "realExamples": [],
-      "source": "Google, December 2026 fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+      "realExamples": [
+        "In October 2024, Hong Kong police said they arrested 27 people accused of running romance scams that took about $46 million from men in Hong Kong, mainland China, Taiwan, India, and Singapore. Police said the group used deepfake face-swapping when victims asked for video calls.",
+        "In its December 10, 2026 fraud advisory, Google said scammers now use real-time face-swapping and voice-cloning software to briefly step onto video calls when a target asks for proof, and warned that a short live video call no longer proves who someone is."
+      ],
+      "source": "Google, December 2026 fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/; The Record, \"Hong Kong police bust fraud ring that used face-swapping tech for romance scams,\" https://therecord.media/hong-kong-police-bust-romance-scammers-face-swapping-deepfakes",
       "spreadPlatforms": [
         "Dating Apps",
         "Social Media",
@@ -7562,24 +7564,23 @@
       ],
       "safetyTips": [
         "Never pay a fee from an unsolicited letter without verifying it directly on your state Secretary of State's official website",
-        "Remember that certificates of status/existence can be obtained directly from your Secretary of State for a small fee (often $10-$20), and required workplace posters are free from state and federal labor agencies",
+        "Remember that certificates of status/existence can be obtained directly from your Secretary of State for a small fee, and required workplace posters are free from state and federal labor agencies",
         "Search the exact company name plus \"scam\" or check your Secretary of State's website, which often posts warnings and sample copies of these deceptive letters",
         "Report suspicious solicitations to your state Attorney General's consumer protection division"
       ],
       "datePublished": "2026-12-24T03:09:56.427Z",
-      "howItWorks": "Shortly after a business owner registers a new LLC or corporation, a company such as \"WA Certificate Service\" or \"Labor Poster Compliance\" sends a letter and envelope designed to imitate official government mail. The letter creates a false sense of urgency, claiming the business owner must purchase a \"Certificate of Status\" to complete business registration, or must buy a \"labor law poster\" to comply with workplace requirements — even when the business has no employees and no such requirement applies. Business owners who pay (commonly $72.50-$82.50) later discover the real Secretary of State certificate costs a fraction of that amount, and that workplace posters are available for free from state and federal labor agencies. Some of the same operators have continued the scheme for over a decade under rebranded company names despite prior legal settlements.",
+      "howItWorks": "Shortly after a business owner registers a new LLC or corporation, a company such as \"CA Certificate Service\" or \"Labor Poster Compliance\" sends a letter and envelope designed to imitate official government mail. The letter creates a false sense of urgency, claiming the business owner must purchase a \"Certificate of Status\" to complete business registration, or must buy a \"labor law poster\" to comply with workplace requirements — even when the business has no employees and no such requirement applies. Business owners who pay later discover the real Secretary of State certificate costs a fraction of that amount, and that workplace posters are available for free from state and federal labor agencies. Some of the same operators have continued the scheme for over a decade under rebranded company names despite prior legal settlements.",
       "redFlags": [
         "Letter or envelope mimics the look of official state government mail but comes from a private company",
         "Urgent language implying a certificate or poster is required to 'complete' business registration",
         "Requested fee is many times higher than the real government fee (or the item is actually free)",
-        "Company name sounds like a government office (e.g., \"WA Certificate Service,\" \"Labor Poster Compliance\") but is not affiliated with any agency",
+        "Company name sounds like a government office (e.g., \"CA Certificate Service,\" \"Labor Poster Compliance\") but is not affiliated with any agency",
         "Solicitation arrives within days of newly registering a business, suggesting the sender pulled data from public business registration filings"
       ],
       "realExamples": [
-        "Washington State Attorney General Bob Ferguson sued CA Certificate Service/WA Certificate Service and Labor Poster Compliance after more than 14,743 Washington business owners paid $82.50 each, totaling about $1.2 million, for certificates that cost $20 from the real Secretary of State.",
-        "The Washington AG filed a third enforcement action against Labor Law Poster Service (formerly Mandatory Poster Agency), a Michigan company run by three brothers, alleging over 300,000 Consumer Protection Act violations in seven years, including renewal billing to businesses previously duped into buying posters.",
-        "Washington ultimately won a judgment forcing Labor Law Poster Service to pay over $8.2 million in penalties and restitution after the company mass-mailed deceptive poster solicitations to Washington businesses for over a decade.",
-        "Kentucky's Secretary of State and Wisconsin's Department of Financial Institutions issued separate warnings about nearly identical 'Certificate of Status' solicitation letters demanding $77.25 and $72.50 respectively."
+        "Washington State's Attorney General filed a third enforcement action against Labor Law Poster Service (formerly Mandatory Poster Agency) and the Michigan brothers behind it, alleging more than 300,000 Consumer Protection Act violations over at least seven years. The posters were sold for $79.50.",
+        "In November 2022, Washington won a judgment of more than $24.8 million against CA Certificate Service and Labor Poster Compliance.",
+        "In 2013, Wisconsin reached a consent judgment over more than 72,000 deceptive mailers, with $340,000 in restitution and civil forfeitures."
       ],
       "source": "Washington State Attorney General's Office, https://www.atg.wa.gov/news/news-releases/ag-ferguson-sues-repeat-offender-labor-law-poster-service-defrauding-thousands",
       "spreadPlatforms": [
