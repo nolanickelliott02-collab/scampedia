@@ -898,3 +898,143 @@ a.ai-pill { text-decoration: none; }
 }
 .sidebar-report-consent { font-size: 12px; line-height: 1.45; color: var(--text-3); margin: 2px 0 6px; }
 .sidebar-report-consent a { color: var(--accent-bright); text-decoration: underline; }
+
+/* Scampedia reading theme. Shared by the static pages and the database. */
+:root {
+  color-scheme: light;
+  --bg:#f6f9fc; --surface:#fff; --elevated:#eaf1fa; --overlay:#dceafb;
+  --accent:#114eb5; --accent-bright:#124fae; --success:#05624f;
+  --warning:#874b02; --danger:#a62a35; --neutral:#52647b;
+  --text-1:#10284a; --text-2:#354b64; --text-3:#4c6076;
+  --divider:#d7e1ed; --border:#cbd9e8;
+  --radius-lg:10px; --radius-xl:14px;
+  --editorial:'Source Serif 4', Georgia, serif;
+  --wash:#e3efff;
+}
+@media screen and (prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --bg:#0e192b; --surface:#14243a; --elevated:#1d304c; --overlay:#233e60;
+    --accent:#91c1ff; --accent-bright:#9bc9ff; --success:#66e2c2;
+    --warning:#ffd178; --danger:#ff9d9d; --neutral:#bacade;
+    --text-1:#f5f8ff; --text-2:#d4e0f1; --text-3:#b5c6dc;
+    --divider:#364966; --border:#415573; --wash:#182f52;
+  }
+}
+.nav,.footer {
+  background:#0e2343; --text-1:#fff; --text-2:#e4eeff; --text-3:#c9daef;
+  --accent-bright:#9bceff; color:white;
+}
+.nav-inner { height:74px; gap:18px }
+.nav-logo-img { width:clamp(180px,22vw,264px); height:auto }
+.nav-links { gap:clamp(14px,2vw,26px); white-space:nowrap }
+.nav-links a:not(.btn):hover,.footer a:hover { text-decoration:underline; text-underline-offset:4px }
+.btn { justify-content:center; border-radius:9px }
+.btn-primary { background:#155bd4; box-shadow:0 3px 7px #052f681a }
+.btn-primary:hover { background:#1047aa; opacity:1 }
+.btn-secondary { background:var(--surface); border-color:var(--border) }
+.footer-links { flex-wrap:wrap; gap:14px 24px }
+.footer-brand { max-width:100%; overflow-wrap:anywhere }
+.footer-logo-img { height:auto }
+html { scroll-padding-top:86px }
+.hero { padding:clamp(40px,5vw,76px) 0; background:linear-gradient(115deg,var(--surface),var(--wash)) }
+.hero-inner--single {
+  max-width:1100px; text-align:left; gap:20px 3%;
+  grid-template-columns:56% 41%;
+}
+.hero-inner--single::after {
+  content:""; grid-column:2; grid-row:1/5; width:100%; aspect-ratio:1.1;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20440%20400%22%20fill%3D%22none%22%3E%0A%3Ccircle%20cx%3D%22219%22%20cy%3D%22202%22%20r%3D%22176%22%20fill%3D%22%23cadeff%22/%3E%0A%3Ccircle%20cx%3D%22219%22%20cy%3D%22202%22%20r%3D%22191%22%20stroke%3D%22%2382a7e6%22%20stroke-dasharray%3D%222%207%22/%3E%0A%3Cellipse%20cx%3D%22222%22%20cy%3D%22335%22%20rx%3D%22192%22%20ry%3D%2213%22%20fill%3D%22%23749cdb%22%20opacity%3D%22.3%22/%3E%0A%3Cg%20stroke%3D%22%23102f61%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%223%22%3E%0A%3Cpath%20d%3D%22M17%20126Q133%2086%20213%20143Q288%2087%20406%20126L421%20312Q320%20287%20227%20330H201Q102%20288%207%20312Z%22%20fill%3D%22%231c61d8%22/%3E%0A%3Cg%20transform%3D%22%22%3E%3Cpath%20d%3D%22M32%20112Q133%2080%20213%20135V320Q122%20277%2019%20298Z%22%20fill%3D%22%23a4bef2%22/%3E%3Cpath%20d%3D%22M42%2096Q137%2070%20213%20130V315Q120%20260%2027%20286Z%22%20fill%3D%22white%22/%3E%3Cpath%20d%3D%22M200%20124L213%20130V315L200%20307Z%22%20stroke%3D%22none%22%20fill%3D%22%23d7e6fc%22/%3E%3Cpath%20d%3D%22M60%20129q66%20-14%20120%2017%22%20stroke%3D%22%232a64bf%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59%20143q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M58%20157q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57%20171q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M56%20185q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M55%20199q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M54%20213q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M53%20227q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M52%20241q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M51%20255q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28426%200%29%20scale%28-1%201%29%22%3E%3Cpath%20d%3D%22M32%20112Q133%2080%20213%20135V320Q122%20277%2019%20298Z%22%20fill%3D%22%23a4bef2%22/%3E%3Cpath%20d%3D%22M42%2096Q137%2070%20213%20130V315Q120%20260%2027%20286Z%22%20fill%3D%22white%22/%3E%3Cpath%20d%3D%22M200%20124L213%20130V315L200%20307Z%22%20stroke%3D%22none%22%20fill%3D%22%23d7e6fc%22/%3E%3Cpath%20d%3D%22M60%20129q66%20-14%20120%2017%22%20stroke%3D%22%232a64bf%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59%20143q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M58%20157q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57%20171q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M56%20185q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M55%20199q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M54%20213q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M53%20227q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M52%20241q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M51%20255q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cpath%20d%3D%22M93%20276V344L112%20326L130%20349V280Q112%20275%2093%20276%22%20fill%3D%22%23147770%22/%3E%0A%3Cg%20transform%3D%22rotate%28-41%20276%20150%29%22%3E%0A%3Crect%20x%3D%22266%22%20y%3D%22236%22%20width%3D%2220%22%20height%3D%2250%22%20fill%3D%22%23ccdefe%22/%3E%0A%3Crect%20x%3D%22256%22%20y%3D%22263%22%20width%3D%2240%22%20height%3D%22126%22%20rx%3D%2215%22%20fill%3D%22%23104ba9%22/%3E%0A%3Cpath%20d%3D%22M257%20281H295M257%20365H295%22%20stroke%3D%22%2372a7ff%22/%3E%0A%3Ccircle%20cx%3D%22276%22%20cy%3D%22150%22%20r%3D%2296%22%20fill%3D%22%231d5fc9%22/%3E%0A%3Ccircle%20cx%3D%22276%22%20cy%3D%22150%22%20r%3D%2283%22%20fill%3D%22%23f8fbff%22/%3E%0A%3C/g%3E%0A%3Cpath%20d%3D%22M276%2095Q300%20112%20321%20111V145Q321%20186%20276%20207Q231%20186%20231%20145V111Q252%20112%20276%2095Z%22%20fill%3D%22%23127967%22/%3E%0A%3Cpath%20d%3D%22M254%20148L270%20164L300%20132%22%20stroke%3D%22white%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%3Cpath%20d%3D%22M106%2028V62M89%2045H123M397%2042V68M384%2055H410M29%2056V76M19%2066H39%22%20stroke%3D%22%233673d3%22/%3E%0A%3C/g%3E%3C/svg%3E");
+}
+.hero-badge,.section-badge {
+  justify-self:start; padding:0; margin:0; background:none;
+  font-size:13px; letter-spacing:.09em; text-transform:uppercase; font-weight:700;
+}
+.hero-badge::before { content:""; display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:9px; background:var(--success) }
+.hero-title,.section-header h2,.download-inner h2,.scam-card :is(h2,h3),.wiki-section-heading {
+  font-family:var(--editorial); letter-spacing:-.025em; font-weight:700;
+}
+.hero-title { margin:0; font-size:clamp(38px,5.3vw,66px); line-height:1.04 }
+.gradient-text { background:none; -webkit-text-fill-color:currentColor; color:var(--accent) }
+.hero-inner--single .hero-sub { margin:0; max-width:60ch; font-size:17px; line-height:1.65 }
+.hero-inner--single .hero-cta { justify-content:flex-start; gap:12px; margin-top:6px }
+.hero-cta .btn { padding:15px 19px }
+.stats { padding:16px 0 }
+.stat { display:flex; gap:12px; align-items:center }
+.stat-number { font:700 30px var(--editorial) }
+.stat-label { margin:0; text-align:left; font-size:16px }
+.section { padding:60px 0 }
+.section-header { margin-bottom:32px }
+.section-header h2 { line-height:1.14 }
+.step-card,.feature-card,.scam-card { box-shadow:0 4px 12px #10284a08; padding:22px; overflow-wrap:anywhere }
+.step-card p,.feature-card p,.scam-card p { font-size:16px }
+.step-card,.feature-card { text-align:left }
+.step-icon,.feature-icon { font-size:24px }
+.scam-card-meta { flex-wrap:wrap; font-size:13px; gap:6px 9px }
+.scam-card-meta .scam-cat { margin:0 }
+.scam-card :is(h2,h3) { font-size:22px; line-height:1.23 }
+.scam-card:hover { box-shadow:0 6px 20px #10284a12 }
+.ai-pill,.gov-pill,.wiki-byline :is(.ai-pill,.gov-pill) { font-size:12px }
+.sidebar-search { border:2px solid var(--accent); box-shadow:0 3px 12px #154eaf10 }
+.sidebar-search input { font-size:16px; min-width:0; padding:14px 0 }
+.sidebar-link { justify-content:flex-start; gap:12px }
+.wiki-main,.wiki-body>*,.wiki-shell>*,.wiki-article-header { min-width:0; overflow-wrap:anywhere }
+.wiki-browse-header p,.wiki-byline,.wiki-toc a,.wiki-tips li,.wiki-redflags li,.wiki-examples li { font-size:16px }
+.wiki-byline { font-size:14px }
+.wiki-byline a:not(.ai-pill),.wiki-breadcrumb a { color:var(--accent); text-decoration:underline; text-underline-offset:3px }
+.wiki-article-header h1 { font-size:clamp(32px,4.3vw,52px); letter-spacing:-.025em }
+.wiki-section-heading { font-size:25px }
+.wiki-summary { font-size:18px; line-height:1.7 }
+.wiki-toc { width:100%; border-left:4px solid var(--accent) }
+.wiki-toc ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:8px 32px }
+.wiki-infobox-title { color:var(--text-1) }
+.wiki-infobox-value { font-size:15px }
+.wiki-infobox-label,.sidebar-heading { font-size:13px }
+.az-item { gap:12px }
+@media(max-width:1000px) {
+  .nav-inner { height:auto; min-height:66px; padding-block:12px; flex-wrap:wrap; gap:12px }
+  .nav-links { gap:12px; flex-wrap:wrap; font-size:14px }
+  .hero-inner--single { grid-template-columns:1fr }
+  .hero-inner--single::after { display:none }
+  .hero-inner--single .hero-sub { max-width:72ch }
+  .hero-title { font-size:clamp(34px,7vw,56px) }
+  .scam-cards { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:900px) {
+  .nav { position:static }
+  html { scroll-padding-top:12px }
+  .wiki-shell { padding-block:28px 54px; gap:24px }
+  .wiki-sidebar { gap:15px }
+  #sidebar-cats,.wiki-sidebar nav[aria-label="Browse"] { display:flex; gap:6px; overflow-x:auto; padding:5px }
+  .wiki-sidebar nav[aria-label="Browse"] .sidebar-heading { position:absolute; clip-path:inset(50%) }
+  .sidebar-link,.sidebar-cat-link { flex:none; white-space:nowrap; background:var(--surface); border:1px solid var(--border); gap:8px }
+  .sidebar-stats,.sidebar-report { padding-top:10px }
+  .wiki-infobox { display:grid; grid-template-columns:1fr 1fr; position:static }
+  .wiki-infobox-title { grid-column:1/-1 }
+  .wiki-infobox-row { padding:10px }
+  .wiki-body { gap:22px }
+}
+@media(max-width:600px) {
+  .container { padding-inline:16px }
+  .nav-inner { gap:6px }
+  .nav-logo-img { width:clamp(128px,42vw,210px) }
+  .nav-links .btn { padding:10px 11px; font-size:13px }
+  .hero { padding:34px 0 }
+  .hero-inner--single { gap:16px }
+  .hero-badge { font-size:12px; letter-spacing:.05em }
+  .hero-cta .btn { width:100%; padding:13px }
+  .section { padding:38px 0 }
+  .scam-cards,.scam-grid,.wiki-toc ol { grid-template-columns:minmax(0,1fr) }
+  .stat-label { font-size:14px }
+  .footer-brand { justify-content:center }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  .btn,.scam-card,.feature-card { transition:none; transform:none!important }
+}
+.course-page main,.course-page .footer { overflow-wrap:anywhere }
+@media(max-width:600px) {
+  body.course-page .nav-inner { gap:12px; padding:14px 16px }
+  body.course-page .nav-links { gap:10px 14px; white-space:normal }
+  body.course-page .nav-links .btn { padding:7px 12px }
+}
