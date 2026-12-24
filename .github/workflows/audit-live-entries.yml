@@ -1,0 +1,51 @@
+name: Audit live entries
+
+# Checks live entries against the pages they cite. Read-only: it can't change
+# the site. Uses ANTHROPIC_API_KEY, so it never runs on a schedule. The push
+# trigger lets it run from its own branch, only when audit-run.txt changes.
+on:
+  workflow_dispatch:
+    inputs:
+      slugs:
+        description: Entries to check, comma-separated (blank for all)
+        default: ''
+      limit:
+        description: At most this many, newest first (blank for all)
+        default: ''
+  push:
+    branches: [audit/live-entry-sources]
+    paths: ['.github/audit-run.txt']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: audit-live-entries
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Check entries
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IN_SLUGS: ${{ inputs.slugs }}
+          IN_LIMIT: ${{ inputs.limit }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            IN_SLUGS=$(sed -n 's/^slugs=//p' .github/audit-run.txt)
+            IN_LIMIT=$(sed -n 's/^limit=//p' .github/audit-run.txt)
+          fi
+          AUDIT_SLUGS="$IN_SLUGS" AUDIT_LIMIT="$IN_LIMIT" node scripts/audit-live-entries.js
+          head -c 900000 audit-out/audit.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-entry-audit
+          path: audit-out/
