@@ -85,3 +85,20 @@ test('fails and names only the unsupported claims', async () => {
   assert.match(out.issues[0], /\.vin/);
   assert.doesNotMatch(out.issues[0], /tap report/);
 });
+
+// 2026-12-24: a cut-off answer used to read as "no unsupported claims" and pass.
+test('a cut-off or malformed fact-check never passes', async () => {
+  const answer = (stop_reason, input) => ({ messages: { async create() { return { stop_reason, content: [{ type: 'tool_use', name: 'submit_fact_check', input }] }; } } });
+  const good = [{ claim: 'c', supported: true, reason: 'matches' }];
+  for (const client of [answer('max_tokens', {}), answer('max_tokens', { checkedClaims: good }), answer('tool_use', {}), answer('tool_use', { checkedClaims: 'x' })]) {
+    const out = await factCheckClaims(client, ENTRY, 'source text');
+    assert.equal(out.ok, false);
+    assert.equal(out.incomplete, true);
+  }
+  assert.equal((await factCheckClaims(answer('tool_use', { checkedClaims: good }), ENTRY, 'source text')).ok, true);
+});
+
+test('a claim with no clear verdict counts as unsupported', async () => {
+  const out = await factCheckClaims(fakeChecker([{ claim: 'no verdict', reason: '?' }]), ENTRY, 'source text');
+  assert.equal(out.ok, false);
+});

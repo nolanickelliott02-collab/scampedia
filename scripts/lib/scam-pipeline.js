@@ -429,7 +429,7 @@ async function checkContentRelevance(report, archived = {}) {
     const fetched = [best, ...attempts.filter(a => a !== best && a.pageText)];
     const sourceText = fetched.length === 1
       ? best.pageText
-      : fetched.map(a => `[source: ${a.url}]\n${a.pageText.slice(0, 12000)}`).join('\n\n');
+      : fetched.map(a => `[source: ${a.url}]\n${a.pageText.slice(0, 30000)}`).join('\n\n');
     return { ok: true, issues: [], sourceText };
   }
 
@@ -453,12 +453,16 @@ async function checkContentRelevance(report, archived = {}) {
 // claims against the exact text already verified as relevant, not giving
 // the model a chance to rationalize a claim by finding some other page
 // that happens to agree with it.
+// Enough for two or three long cited pages, so a claim isn't judged against half an article.
+const FACT_CHECK_SOURCE_CHARS = 60_000;
+
 async function factCheckClaims(client, newReport, sourceText) {
   const claims = [
     `Title: ${newReport.title}`,
     `Summary: ${newReport.summary}`,
     `How it works: ${newReport.howItWorks}`,
     `Red flags: ${newReport.redFlags.join(' | ')}`,
+    `Safety tips: ${(newReport.safetyTips || []).join(' | ')}`,
     `Real examples: ${newReport.realExamples.join(' | ')}`,
     `First reported: ${newReport.firstReported}`,
   ].join('\n');
@@ -474,6 +478,12 @@ contradicts. A "real example" describing a pattern that generalizes beyond the s
 wording is fine; a fabricated specific (a made-up dollar figure, a named victim not in the
 source, a statistic not present in the source) is not fine.
 
+Go through every name, date, number, dollar amount, quote, place, legal outcome and named case one at
+a time, and list each one in checkedClaims. Also mark as unsupported any wording stronger than the
+source: "often" when it reports one case, a full ban when it is partial, money "lost" when a payment
+was stopped. A claim that sounds true but isn't in the text below is unsupported. General safety
+advice needs no source, but a phone number, address or named agency in it does.
+
 "First reported" is shown to readers as a year only. Accept it if its year matches a date the
 source text itself states (e.g. the alert's own publication date, or the earliest dated incident
 it describes); flag it only if the source states no date at all for that year or contradicts it.
@@ -482,11 +492,12 @@ it describes); flag it only if the source states no date at all for that year or
 ${claims}
 
 --- SOURCE TEXT (truncated) ---
-${sourceText.slice(0, 24000)}`;
+${sourceText.slice(0, FACT_CHECK_SOURCE_CHARS)}`;
 
   const response = await client.messages.create({
     model: MODEL,
-    max_tokens: 1024,
+    // Room to list every claim: at 1024 a long entry's answer could be cut off.
+    max_tokens: 8000,
     system: 'You are a strict fact-checker. Call submit_fact_check exactly once.',
     tools: [{
       name: 'submit_fact_check',
@@ -519,14 +530,18 @@ ${sourceText.slice(0, 24000)}`;
   });
 
   const call = response.content.find(b => b.type === 'tool_use' && b.name === 'submit_fact_check');
-  if (!call) return { ok: false, issues: ['fact-check pass did not return a verdict'] };
+  // A cut-off or malformed answer must never count as a pass. Until 2026-12-24 a missing list was
+  // read as "no unsupported claims", so a truncated check published the entry.
+  if (!call || response.stop_reason === 'max_tokens' || !Array.isArray(call.input?.checkedClaims)) {
+    return { ok: false, incomplete: true, issues: [`fact-check pass did not return a complete verdict (${response.stop_reason || 'no stop reason'})`] };
+  }
   // Decided per claim in code, not by one overall yes/no from the model.
   // Found 2026-10-02: the old schema's single `verified: false` sometimes
   // came back alongside a list where every item said "matches source" /
   // "fine" — a good, fully-supported entry rejected by the model's own
   // inconsistency. Now an entry fails only if some claim is marked
   // unsupported.
-  const unsupported = (call.input.checkedClaims || []).filter(c => c.supported === false);
+  const unsupported = call.input.checkedClaims.filter(c => c.supported !== true);
   if (unsupported.length > 0) {
     return { ok: false, issues: [`Fact-check found unsupported claims: ${unsupported.map(c => `${c.claim} (${c.reason})`).join('; ')}`] };
   }
@@ -770,7 +785,7 @@ ${JSON.stringify({
   }, null, 2)}
 
 --- SOURCE TEXT (truncated) ---
-${sourceText.slice(0, 24000)}`;
+${sourceText.slice(0, FACT_CHECK_SOURCE_CHARS)}`;
 
   const response = await client.messages.create({
     model: MODEL,
@@ -1148,7 +1163,9 @@ async function runPipeline({ buildSystemPrompt, alreadyRanToday, extraGates = []
 
     console.log('Fact-checking claims against the cited source...');
     let factCheck = await factCheckClaims(client, newReport, relevanceCheck.sourceText);
-    if (!factCheck.ok) {
+    if (factCheck.incomplete) factCheck = await factCheckClaims(client, newReport, relevanceCheck.sourceText);
+    // Nothing to repair if the check itself didn't finish: that's a rejection.
+    if (!factCheck.ok && !factCheck.incomplete) {
       console.log('Fact-check flagged claims, attempting one cut-only repair pass:', factCheck.issues);
       const revised = await reviseToSupportedClaims(client, newReport, factCheck.issues.join('; '), relevanceCheck.sourceText);
       const revisedIssues = revised ? findQualityIssues(revised) : ['repair pass returned no usable revision'];
