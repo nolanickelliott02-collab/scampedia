@@ -741,7 +741,7 @@
       "title": "Virtual Kidnapping Scam",
       "summary": "A caller or texter claims to be holding a family member hostage and demands an immediate ransom, sometimes with screams in the background or altered \"proof of life\" photos, even though the person is actually safe.",
       "category": "AI Scam",
-      "firstReported": "2019-09-16",
+      "firstReported": "2018-10-22",
       "relatedScams": [
         "AI Voice Clone Scam",
         "Grandparent Emergency Scam"
@@ -764,7 +764,7 @@
         "FBI San Antonio reported a spike in the Rio Grande Valley: more than 20 virtual kidnapping complaints in one June, up from an average of eight a month.",
         "FBI Phoenix warned of Arizona victims getting calls from criminals claiming to have kidnapped a loved one, sometimes with a woman crying or screaming in the background."
       ],
-      "source": "FBI Internet Crime Complaint Center (IC3), \"Criminals Using Altered Proof-of-Life Media to Extort Victims in Virtual Kidnapping for Ransom Scams,\" https://www.ic3.gov/PSA/2025/PSA251205; FBI San Antonio, Sept. 16, 2019 https://www.fbi.gov/contact-us/field-offices/sanantonio/news/press-releases/fbi-warns-public-of-spike-in-virtual-kidnapping-extortion-calls-in-the-rio-grande-valley; FBI San Antonio https://www.fbi.gov/contact-us/field-offices/sanantonio/news/press-releases/recent-spike-of-virtual-kidnapping-extortion-calls-in-the-rio-grande-valley; FBI Phoenix https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/fbi-warns-public-of-virtual-kidnapping-extortion-calls; University of Utah https://attheu.utah.edu/announcements/virtual-kidnapping-scams-on-the-rise/",
+      "source": "FBI Internet Crime Complaint Center (IC3), \"Criminals Using Altered Proof-of-Life Media to Extort Victims in Virtual Kidnapping for Ransom Scams,\" https://www.ic3.gov/PSA/2025/PSA251205; FBI San Antonio https://www.fbi.gov/contact-us/field-offices/sanantonio/news/press-releases/recent-spike-of-virtual-kidnapping-extortion-calls-in-the-rio-grande-valley; FBI Phoenix https://www.fbi.gov/contact-us/field-offices/phoenix/news/press-releases/fbi-warns-public-of-virtual-kidnapping-extortion-calls; University of Utah https://attheu.utah.edu/announcements/virtual-kidnapping-scams-on-the-rise/",
       "spreadPlatforms": [
         "Phone Calls"
       ],
@@ -1527,7 +1527,7 @@
         "Report suspicious messages to the BBB Scam Tracker, the FTC at reportfraud.ftc.gov, and your phone carrier"
       ],
       "datePublished": "2026-07-27T12:01:23.984Z",
-      "howItWorks": "Victims receive a call, voicemail, or text — often from someone identifying himself as \"Dan\" — claiming government records show a specific dollar amount (commonly cited around $5,286) is waiting for them in a relief check tied to \"past relief programs or federal assistance payments.\" The message urges the victim to visit a website such as myreliefcheck.com or myreliefclaim.com to search their name and \"collect it before it's returned.\" The site is not affiliated with any real government agency; instead, it prompts victims to enter personal identifying information and banking details to \"claim\" the payment. Handing over this data exposes victims to identity theft, drained bank accounts, and continued follow-up contact from scammers via additional calls, texts, or emails attempting to extract more money or information.",
+      "howItWorks": "Victims receive a call, voicemail, or text — often from someone identifying himself as \"Dan\" — claiming government records show a specific dollar amount (commonly cited around $5,286) is waiting for them in a relief check tied to \"past relief programs or federal assistance payments.\" The message urges the victim to visit a website such as myreliefcheck.com or myreliefclaim.com to search their name and \"collect it before it's returned.\" The site is not affiliated with any real government agency; instead, it asks for details such as zip code, phone number, email, and home address, then pushes offers that lead to other sites. Handing over this data exposes victims to identity theft and continued follow-up contact from scammers via additional calls, texts, or emails attempting to extract more money or information.",
       "redFlags": [
         "Unsolicited call, voicemail, or text claiming you have an unclaimed government relief check waiting",
         "You're told to visit a third-party website (not a .gov domain) and \"search your name\" to claim money",
@@ -1611,7 +1611,7 @@
         "Train HR and hiring managers to recognize red flags of AI-generated resumes, synthetic photos, and coached video interviews, and report suspected cases to the FBI/IC3"
       ],
       "datePublished": "2026-07-29T11:08:41.708Z",
-      "howItWorks": "A fraudster builds a fake professional identity using a stolen or synthetic Social Security number, an AI-generated or \"face-swapped\" profile photo, and an AI-polished resume, then applies for legitimate remote tech or IT jobs. During video interviews, the applicant uses real-time deepfake face-swap and voice-cloning software (sometimes with a live \"coach\" typing answers) to appear as a different, more qualified or more \"American-sounding\" person than they really are. Once hired, the fake employee (in many documented cases tied to North Korean IT worker schemes) receives a company laptop logs in via VPN, and either collects a legitimate salary that gets sent back to the North Korean government, or uses insider access to exfiltrate sensitive data, install malware, or extort the employer after termination. Research firm Gartner predicts that by 2028, 1 in 4 job applicants worldwide will be fake.",
+      "howItWorks": "A fraudster builds a fake professional identity using a stolen or synthetic Social Security number, an AI-generated or \"face-swapped\" profile photo, and an AI-polished resume, then applies for legitimate remote tech or IT jobs. During video interviews, the applicant uses real-time deepfake face-swap and voice-cloning software to appear as a different, more qualified or more \"American-sounding\" person than they really are. Once hired, the fake employee (in many documented cases tied to North Korean IT worker schemes) receives a company laptop logs in via VPN, and either collects a legitimate salary that gets sent back to the North Korean government, or uses insider access to exfiltrate sensitive data, install malware, or extort the employer after termination. Research firm Gartner predicts that by 2028, 1 in 4 job applicants worldwide will be fake.",
       "redFlags": [
         "Candidate's lip movements, blinking, or facial edges look slightly out of sync or glitchy during video calls, especially at profile angles or with rapid head movement",
         "Applicant refuses to turn on camera for parts of the interview or gives excuses for poor video/audio quality",
@@ -1698,7 +1698,7 @@
         "If you suspect you used a spoofed site, monitor your accounts, place a fraud alert with credit bureaus, and file a genuine report directly on ic3.gov"
       ],
       "datePublished": "2026-07-31T11:11:14.611Z",
-      "howItWorks": "Scam victims searching online for how to report fraud, or who click a \"sponsored\" search ad, social media post, or link shared in a scam-recovery group, land on a fake site built to look like the real IC3.gov complaint portal, often using a domain with slight misspellings or a different top-level domain. The cloned page mimics the FBI seal, banner text, and even the genuine site's own warning about impersonators, then presents a \"complaint form\" that harvests names, addresses, emails, phone numbers, and banking details. The FBI says IC3 will never ask for payment to recover lost funds.",
+      "howItWorks": "Scam victims searching online for how to report fraud, or who click a \"sponsored\" search ad, social media post, or link shared in a scam-recovery group, land on a fake site built to look like the real IC3.gov complaint portal, often using a domain with slight misspellings or a different top-level domain. The cloned page mimics the FBI seal, banner text, then presents a \"complaint form\" that harvests names, addresses, emails, phone numbers, and banking details. The FBI says IC3 will never ask for payment to recover lost funds.",
       "redFlags": [
         "Arriving at 'ic3' or 'FBI' report sites through a search ad, social media post, or a link someone else sent rather than typing the address yourself",
         "URL that is close to but not exactly www.ic3.gov (extra words, hyphens, or a non-.gov ending)",
@@ -1832,7 +1832,7 @@
       ],
       "realExamples": [
         "McAfee's mobile research team identified a global surge of 'SpyLoan' apps on Android in late 2024, flagging 15 apps that had amassed over 8 million cumulative downloads and used social engineering to extract sensitive data for extortion and harassment.",
-        "Check Point researchers identified a malicious loan app in February 2025, 'RapiPlata,' that had been downloaded an estimated 150,000 times from the Google Play Store and Apple App Store before removal. It exploited extensive device permissions to target users, notably in Colombia."
+        "Check Point identified a malicious loan app called 'RapiPlata' in February 2025. It was downloaded an estimated 150,000 times in total from the Google Play Store and Apple App Store. It exploited extensive device permissions to target users, notably in Colombia."
       ],
       "source": "Check Point Research Blog, \"Malicious Loan App Removed from iOS and Google Play App Store Posed Severe Risks to Users,\" Sept. 9, 2025, https://blog.checkpoint.com/research/malicious-loan-app-removed-from-ios-and-google-play-app-store-posed-severe-risks-to-users/; McAfee Labs, Nov. 25, 2024 https://www.mcafee.com/blogs/other-blogs/mcafee-labs/spyloan-a-global-threat-exploiting-social-engineering/",
       "spreadPlatforms": [
@@ -1962,7 +1962,7 @@
         "BBB warned that a fake online retailer impersonating Missouri's Cook Equipment & Trucking cost consumers nationwide more than $223,000, including a $45,000 loss on a skid steer loader in Oak Hills, California",
         "In May 2026, BBB warned that a fake website called 'Rock Line Equipment' was using the identities of two legitimate Kansas businesses, and linked it to $51,000 in consumer losses",
         "A nationwide BBB study found over 200 Scam Tracker reports since 2022 plus 140 additional complaints involving fake vehicle and heavy equipment dealer websites, including one Lithuania-based server hosting nearly 30 fraudulent sites impersonating businesses across multiple states",
-        "In March 2026, BBB warned that a fake Kansas vehicle auction site had taken $76,000 from a buyer."
+        "In March 2026, BBB warned that a fake Kansas vehicle auction site had taken about $76,000."
       ],
       "source": "Better Business Bureau, \"BBB Study: Impostor scammers target consumers, businesses and BBB,\" https://www.bbb.org/article/news-releases/31436-bbb-study-watch-out-for-vehicle-and-equipment-impostor-scams; and \"BBB Scam Alert: BBB warns of online equipment scam, impersonating Missouri dealer,\" https://www.bbb.org/article/scams/32122-bbb-warns-of-online-equipment-scam-impersonating-missouri-dealer; BBB newsroom https://www.bbb.org/bbb/midwest-plains/bbb-newsroom; WOWT, May 19, 2026 https://www.wowt.com/2026/05/19/online-equipment-scam-leaves-buyers-out-thousands-bbb-says/",
       "spreadPlatforms": [
@@ -3330,7 +3330,7 @@
         "Promise of a meeting with other high-ranking officials or a fake leadership appointment"
       ],
       "realExamples": [
-        "FBI IC3 PSA I-051525-PSA (May 15, 2025) warned that since April 2025 malicious actors had impersonated senior U.S. officials using smishing and AI-generated vishing to target current and former government officials and their contacts",
+        "FBI IC3 PSA I-051525-PSA (May 15, 2025) warned that since April 2025 malicious actors had impersonated senior U.S. officials using smishing and AI-generated vishing to target other people, including their contacts",
         "FBI IC3 PSA I-121925-PSA (December 19, 2025) updated the alert, noting activity dating back to 2023 involving impersonation of senior state government, White House, Cabinet-level officials, and members of Congress"
       ],
       "source": "FBI Internet Crime Complaint Center (IC3), https://www.ic3.gov/PSA/2025/PSA251219",
@@ -3443,7 +3443,7 @@
         "If you receive unexpected enrollment, transcript, or financial aid disbursement notices, contact the school's financial aid office directly using a verified phone number rather than any link in the notice"
       ],
       "datePublished": "2026-10-13T21:38:41.079Z",
-      "howItWorks": "Fraud rings start by harvesting stolen personal data such as names, Social Security numbers, and birthdates, often obtained through phishing attacks, healthcare breaches, or criminal marketplaces, and use it to build synthetic identities that can bypass basic verification steps in FAFSA applications and school enrollment portals. Once accepted, these identities are assigned real student accounts and financial aid packages, and automation/bots take over to submit FAFSA applications at scale, register for asynchronous or remote courses, generate human-sounding email replies, and create login activity that mimics real student behavior, since these schemes typically target online classes that require minimal in-person verification. The fake \"student\" enrolls in courses and files for federal or state financial aid; once the money is disbursed, the scammers vanish, leaving behind chaos for real students and the identity theft victims whose names were used. Victims often only discover the fraud when they try to apply for their own aid and find an account already exists in their name, or when they're contacted by loan servicers about debt they never took on.",
+      "howItWorks": "Fraud rings start by harvesting stolen personal data such as names, Social Security numbers, and birthdates and use it to build synthetic identities that can bypass basic verification steps in FAFSA applications and school enrollment portals. Once accepted, these identities are assigned real student accounts and financial aid packages, and automation/bots take over to submit FAFSA applications at scale, register for asynchronous or remote courses, and create login activity that mimics real student behavior, since these schemes typically target online classes that require minimal in-person verification. The fake \"student\" enrolls in courses and files for federal or state financial aid; once the money is disbursed, the scammers vanish, leaving behind chaos for real students and the identity theft victims whose names were used. People whose identities are used are often unaware that someone is receiving aid in their name.",
       "redFlags": [
         "A FAFSA or StudentAid.gov account already exists under your name when you've never applied",
         "Enrollment confirmations, transcript requests, or financial aid disbursement notices for a college you never attended",
@@ -3652,8 +3652,8 @@
         "Official-sounding seals or letterhead that don't match the real agency's actual letterhead or domain"
       ],
       "realExamples": [
-        "Pennsylvania's Department of State warned about mailings titled 'Pennsylvania Annual Report' from 'New Business Filing LLC,' whose website charges $175 to file, and about a separate company, National Filing Corp, that charges $136.",
-        "North Carolina's Attorney General warned of letters offering to file annual reports and \"renew\" a business for fees of up to $500."
+        "Pennsylvania's Department of State warned about mailings titled 'Pennsylvania Annual Report' from 'New Business Filing LLC,' whose website charges $175 to file, and about a separate company, National Filing Corp, that charges $136 for LLCs and $171 for corporations.",
+        "North Carolina's Attorney General warned of letters offering to file annual reports and renew a business for fees of up to $500."
       ],
       "source": "Pennsylvania Department of State, https://www.pa.gov/agencies/dos/alerts-and-notices/business-and-charities-scams; North Carolina Department of Justice https://ncdoj.gov/?p=361471; NC Department of Justice, Sept. 28, 2018 https://dojdelivers.ncdoj.gov/?p=364801",
       "spreadPlatforms": [
@@ -4698,7 +4698,7 @@
       "id": "124",
       "slug": "calendar-invite-phishing-scam",
       "title": "Calendar Invite Phishing Scam",
-      "summary": "Scammers send fake meeting or \"renewal\" events directly to victims' Google Calendar, Outlook, or iPhone calendars, exploiting auto-add settings to bypass spam filters and push phishing links or fake billing phone numbers straight onto people's schedules.",
+      "summary": "Scammers send fake meeting or \"renewal\" events directly to victims' Google Calendar, Outlook, or iPhone calendars, using auto-add settings to push phishing links or fake billing phone numbers straight onto people's schedules.",
       "category": "Phone Scam",
       "firstReported": "2025-11-21",
       "relatedScams": [
@@ -4755,7 +4755,7 @@
         "Treat any request for payment via Cash App, Venmo, wire transfer, or gift cards as a major red flag, especially before you've seen proof of the pet"
       ],
       "datePublished": "2026-11-02T23:44:13.814Z",
-      "howItWorks": "After a pet owner posts a lost-pet notice with photos and contact info on Facebook or lost-pet websites, scammers search those posts to find targets. One version has a \"finder\" text or call the owner claiming to have the pet, then stalling on sending proof (a current photo or video) while pressuring the owner to send money or gift cards before they'll return the animal; some even claim the pet was hit by a car and needs emergency surgery money immediately. A second version involves fake \"pet search services\" that message the owner offering drone searches, scent-tracking dogs, or organized search parties, quoting an upfront fee ($200 in one report), promising a refund if the search fails — then simply disappearing with the money or demanding ever more fees for \"extended searches.\"",
+      "howItWorks": "After a pet owner posts a lost-pet notice with photos and contact info on Facebook or lost-pet websites, scammers search those posts to find targets. One version has a \"finder\" text or call the owner claiming to have the pet, then stalling on sending proof (a current photo or video) while pressuring the owner to send money or gift cards before they'll return the animal; some even claim the pet was hit by a car and needs emergency surgery money immediately. A second version involves fake \"pet search services\" that message the owner offering drone searches, scent-tracking dogs, or organized search parties, quoting an upfront fee ($200 in one report), promising a refund if the search fails — then simply disappearing with the money.",
       "redFlags": [
         "Someone claims to have found your pet but refuses or stalls on sending a current photo or live video of the animal",
         "Upfront payment is demanded before the pet is returned or before any search even begins",
@@ -5088,7 +5088,7 @@
         "Request arrives with suspiciously well-timed, accurate details like your exact case number and property address"
       ],
       "realExamples": [
-        "FBI Public Service Announcement I-030926-PSA describes individuals and businesses with active land-use permit applications nationwide receiving emails citing their real permit information and being directed to pay zoning application fees via wire transfer",
+        "A March 2026 FBI public service announcement describes individuals and businesses with active land-use permit applications nationwide receiving emails citing their real permit information and being directed to pay zoning application fees by wire transfer, peer-to-peer payment, or cryptocurrency",
         "The FBI said the criminals use email addresses with usernames similar to real planning and zoning departments but originating from non-governmental domains"
       ],
       "source": "Internet Crime Complaint Center (IC3) / FBI, https://www.ic3.gov/PSA/2026/PSA260309",
@@ -5157,7 +5157,7 @@
       "datePublished": "2026-11-10T00:36:37.274Z",
       "howItWorks": "Capitalizing on nationwide shortages and sky-high prices for GLP-1 drugs like Ozempic and Wegovy, fraudulent sellers advertise cheap, no-prescription-needed semaglutide through online pharmacies, social media, and even medical spas or weight-loss clinics. Buyers receive products that are misbranded, diluted, contaminated, or contain no semaglutide at all — sometimes with dangerous unapproved ingredients substituted in by illegal compounders. Victims pay real money for injections that can be ineffective, counterfeit, or medically dangerous, and have no way to verify what they actually injected until they suffer side effects or a hospitalization.",
       "redFlags": [
-        "Prices far below the real cost — as one investigator noted, \"if you're buying a drug legitimately priced at thousands of dollars for just $65, you should be asking questions\"",
+        "Prices far below the real cost — as a former FDA investigations director put it, \"if you're buying a drug legitimately priced at thousands of dollars for just $65, you should be asking questions\"",
         "Sellers offering semaglutide, Ozempic, Wegovy, or Mounjaro without any prescription",
         "Promotion through social media ads/influencer videos with dramatic before-and-after testimonials rather than a licensed pharmacy or doctor",
         "Products sold by medical spas, weight-loss clinics, or online pharmacies that aren't recognizable, licensed, or verifiable",
@@ -5168,7 +5168,7 @@
         "Authorities arrested a Long Island woman suspected of selling misbranded Ozempic online",
         "On December 5, 2025, the FDA said it had seized dozens of units of counterfeit Ozempic (semaglutide) injection 1mg distributed illegally outside Novo Nordisk's authorized supply chain",
         "The FBI warned that a medical spa and weight-loss clinic in the South sold its own compounded weight-loss medication later found to contain an animal-grade ingredient instead of real semaglutide",
-        "CBS News reported that a person was hospitalized after using a counterfeit pen that contained insulin."
+        "Drugmaker Novo Nordisk reported that a person was hospitalized after using a counterfeit pen that contained insulin."
       ],
       "source": "CBS News, https://www.cbsnews.com/news/fake-weight-loss-drugs-ozempic-wegovy-online/; ABC News (FBI PSA), https://abcnews.com/GMA/Wellness/fbi-issues-safety-warning-counterfeit-versions-weight-loss/story?id=119792958; FDA https://www.fda.gov/drugs/drug-safety-and-availability/fda-warns-consumers-not-use-counterfeit-ozempic-semaglutide-found-us-drug-supply-chain",
       "spreadPlatforms": [
@@ -5358,7 +5358,7 @@
         "Be extra cautious in bank parking lots, where scammers specifically wait for members leaving branches of banks like Navy Federal or USAA"
       ],
       "datePublished": "2026-11-13T22:18:00.685Z",
-      "howItWorks": "A stranger approaches a victim in or near a parking lot by a military-affiliated bank branch, often claiming to be in a tough spot and unable to access their own bank account. They ask to borrow the victim's phone to send themselves a small amount of money through the bank's mobile app, framing it as a simple favor. While holding the phone, the scammer actually takes money from the victim's other linked accounts, submits unauthorized loan applications, files fraudulent disputes, or makes additional transfers and withdrawals the victim never sees happening. Because the transactions appear to have been initiated from the victim's own device and app session, the bank may treat them as authorized, making it harder for victims to get the fraudulent charges reversed.",
+      "howItWorks": "A stranger approaches a victim in or near a parking lot by a military-affiliated bank branch, often claiming to be in a tough spot and unable to access their own bank account. They ask to borrow the victim's phone to send themselves a small amount of money through the bank's mobile app, framing it as a simple favor. While holding the phone, the scammer actually takes money from the victim's other linked accounts, submits unauthorized loan applications, or makes additional transfers and withdrawals the victim never sees happening. Because the transactions appear to have been initiated from the victim's own device and app session, the bank may treat them as authorized, making it harder for victims to get the fraudulent charges reversed.",
       "redFlags": [
         "A stranger near a bank branch parking lot asks to borrow your phone or use your banking app for an urgent personal favor",
         "The request involves a sympathetic emergency story",
@@ -5884,7 +5884,7 @@
       ],
       "realExamples": [
         "A documented false social media profile impersonated sitting SEC Commissioner Hester Peirce to lend credibility to a scam post",
-        "Investors received unsolicited text messages falsely claiming to be from the SEC, in one case promoting an investment group despite the SEC stating it never recommends such groups",
+        "Investors received unsolicited text messages falsely claiming to be from the SEC. The SEC says it does not recommend investment groups, officially or unofficially",
         "An earlier SEC investor alert described calls and voicemails that appeared to come from an SEC phone number and raised false concerns about suspicious activity in the person's checking or cryptocurrency account."
       ],
       "source": "U.S. Securities and Exchange Commission, Investor.gov — \"SEC Impersonators May Lure Investors Into Scams Through Social Media or Text Messages -- Investor Alert\" https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/sec-impersonators-may-lure-investors-scams-through-social-media-or-text-messages-investor-alert; SEC Investor Alert, \"Beware of Communications Falsely Appearing to Come from the SEC\" https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/beware-communications-falsely-appearing-come-sec-investor-alert; Investor.gov, \"Impersonation Schemes\" https://www.investor.gov/protect-your-investments/fraud/types-fraud/impersonation-schemes; SEC Investor Alert https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/beware-0",
@@ -6304,7 +6304,7 @@
         "Report suspected incidents to the FBI's Internet Crime Complaint Center (IC3.gov)"
       ],
       "datePublished": "2026-12-02T14:17:27.239Z",
-      "howItWorks": "According to an FBI Internet Crime Complaint Center (IC3) public service announcement, scammers comb publicly available information from investment websites and startup conferences to build lists of founders to target, then send unsolicited emails posing as European venture capitalists offering to invest. Over several months the fraudsters build apparent legitimacy by negotiating terms and exchanging NDAs, letters of intent, or convertible notes, then propose an in-person meeting, often in Amsterdam or Barcelona, to finalize the deal. At that point the \"investors\" tell the founder they must prove they hold cryptocurrency collateral worth at least 10% of the proposed investment, instructing them to hand over private keys, send funds to a wallet controlled by the criminals, or connect their wallet to a malicious site; once this happens, the wallet is emptied and the scammers disappear.",
+      "howItWorks": "According to an FBI Internet Crime Complaint Center (IC3) public service announcement, scammers comb publicly available information from investment websites and startup conferences to build lists of founders to target, then send unsolicited emails posing as European venture capitalists offering to invest. Over several months the fraudsters build apparent legitimacy by negotiating terms and exchanging NDAs, contracts, or letters of intent, then propose an in-person meeting, often in Amsterdam or Barcelona, to finalize the deal. At that point the \"investors\" tell the founder they must prove they hold cryptocurrency collateral worth at least 10% of the proposed investment, instructing them to hand over private keys, send funds to a wallet controlled by the criminals, or connect their wallet to a malicious site; once this happens, the wallet is emptied and the scammers disappear.",
       "redFlags": [
         "Unsolicited investment outreach from supposedly prestigious European venture capital contacts",
         "A request to prove \"crypto collateral\" worth a percentage of the investment before funding closes",
