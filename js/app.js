@@ -84,7 +84,6 @@ async function initScampedia() {
   bindSidebarSearch();
   bindRandomLink();
   bindReportForm();
-  bindSidebarToggle();
 
   window.addEventListener('hashchange', route);
   route();
@@ -143,25 +142,6 @@ function bindReportForm() {
       submitBtn.disabled = false;
       submitBtn.textContent = originalLabel;
     }
-  });
-}
-
-// Phones: the Browse/Categories lists sit behind one button so scams come first.
-function setSidebarOpen(open) {
-  const btn = document.getElementById('sidebar-toggle');
-  const panel = document.getElementById('sidebar-browse');
-  if (!btn || !panel) return;
-  panel.classList.toggle('open', open);
-  btn.setAttribute('aria-expanded', String(open));
-}
-
-function bindSidebarToggle() {
-  const btn = document.getElementById('sidebar-toggle');
-  if (!btn) return;
-  btn.addEventListener('click', () => setSidebarOpen(btn.getAttribute('aria-expanded') !== 'true'));
-  // Also covers tapping the category that's already showing, which fires no hashchange.
-  document.getElementById('sidebar-browse')?.addEventListener('click', e => {
-    if (e.target.closest('a')) setSidebarOpen(false);
   });
 }
 

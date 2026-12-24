@@ -14,7 +14,7 @@
   --danger:     #F87171;
   --neutral:    #94A3B8;
   --text-1:     #F0F4FF;
-  --text-2:     #B3BCCB;
+  --text-2:     #8892A4;
   /* Was #4A5568 (2.63:1 against --bg — fails WCAG AA's 4.5:1 for normal
      text). Confirmed via a real Lighthouse run against the live site
      (color-contrast audit, hit on footer copy, sidebar labels, card
@@ -22,7 +22,7 @@
      with real headroom — while staying visibly more muted than --text-2
      (~6.9:1), so the tertiary/secondary distinction this token exists
      for is preserved, not flattened. */
-  --text-3:     #929DB0;
+  --text-3:     #7A8699;
   --divider:    #1E2030;
   --border:     #252840;
   --radius-sm:  8px;
@@ -50,7 +50,6 @@ body {
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: var(--text-body);
   line-height: 1.6;
-  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -285,7 +284,7 @@ img { max-width: 100%; }
 }
 .step-icon { font-size: 36px; margin-bottom: 14px; }
 .step-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-.step-card p  { color: var(--text-2); font-size: 16px; }
+.step-card p  { color: var(--text-2); font-size: 15px; }
 
 /* ===========================
    FEATURES
@@ -307,7 +306,7 @@ img { max-width: 100%; }
 .feature-card.accent { border-color: rgba(45,126,255,.4); background: rgba(45,126,255,.08); }
 .feature-icon { font-size: 32px; margin-bottom: 14px; }
 .feature-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
-.feature-card p  { color: var(--text-2); font-size: 16px; line-height: 1.7; }
+.feature-card p  { color: var(--text-2); font-size: 14px; line-height: 1.7; }
 
 /* ===========================
    SCAM CARDS (home preview)
@@ -342,8 +341,8 @@ img { max-width: 100%; }
    js/app.js's cardHtml — fixed a real h1→h3 heading-order skip there,
    caught by a live Lighthouse accessibility audit). Same visual size
    either way. */
-.scam-card h2, .scam-card h3 { font-size: 18px; line-height: 1.4; font-weight: 700; margin-bottom: 8px; }
-.scam-card p  { color: var(--text-2); font-size: 16px; line-height: 1.6; }
+.scam-card h2, .scam-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
+.scam-card p  { color: var(--text-2); font-size: 14px; line-height: 1.6; }
 .scam-count {
   margin-top: 14px;
   font-size: 12px;
@@ -392,7 +391,7 @@ a.ai-pill { text-decoration: none; }
   outline: none;
   color: var(--text-1);
   font-family: inherit;
-  font-size: 16px;
+  font-size: 14px;
   width: 100%;
   padding: 11px 0;
 }
@@ -413,12 +412,11 @@ a.ai-pill { text-decoration: none; }
   gap: 8px;
   padding: 8px 10px;
   border-radius: var(--radius-sm);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 500;
   color: var(--text-2);
   transition: background .15s, color .15s;
 }
-.sidebar-link { justify-content: flex-start; }
 .sidebar-link:hover, .sidebar-cat-link:hover { background: var(--surface); color: var(--text-1); }
 .sidebar-link.active, .sidebar-cat-link.active {
   background: rgba(45,126,255,.12);
@@ -491,10 +489,9 @@ a.ai-pill { text-decoration: none; }
 .scam-card-meta {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 6px 8px;
+  gap: 8px;
   margin-bottom: 10px;
-  font-size: 13px;
+  font-size: 11.5px;
   color: var(--text-3);
   font-weight: 600;
 }
@@ -505,7 +502,7 @@ a.ai-pill { text-decoration: none; }
   gap: 4px;
   border-radius: 99px;
   padding: 2px 9px;
-  font-size: 12px;
+  font-size: 10.5px;
   font-weight: 700;
   letter-spacing: .02em;
 }
@@ -607,11 +604,11 @@ a.ai-pill { text-decoration: none; }
   align-items: center;
   gap: 10px;
   margin-top: 14px;
-  font-size: 15px;
+  font-size: 13px;
   color: var(--text-3);
 }
 .wiki-byline .sep { color: var(--text-3); }
-.wiki-byline .ai-pill, .wiki-byline .gov-pill { font-size: 12.5px; }
+.wiki-byline .ai-pill, .wiki-byline .gov-pill { font-size: 11px; }
 
 .wiki-body { display: grid; grid-template-columns: 1fr 260px; gap: 40px; align-items: start; }
 
@@ -639,7 +636,7 @@ a.ai-pill { text-decoration: none; }
   border: 1px solid rgba(248,113,113,.25);
   border-radius: var(--radius-md);
   padding: 14px 16px;
-  font-size: 17px;
+  font-size: 14px;
   color: var(--text-1);
   line-height: 1.6;
 }
@@ -652,8 +649,9 @@ a.ai-pill { text-decoration: none; }
   border-left: 3px solid var(--accent);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
   padding: 12px 16px;
-  font-size: 17px;
+  font-size: 14px;
   color: var(--text-2);
+  font-style: italic;
   line-height: 1.6;
 }
 
@@ -664,7 +662,7 @@ a.ai-pill { text-decoration: none; }
   color: var(--text-2);
   border-radius: 99px;
   padding: 6px 14px;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
 }
 
@@ -672,7 +670,7 @@ a.ai-pill { text-decoration: none; }
   margin-top: 40px;
   padding-top: 20px;
   border-top: 1px solid var(--divider);
-  font-size: 15px;
+  font-size: 12.5px;
   color: var(--text-3);
   line-height: 1.7;
 }
@@ -689,8 +687,7 @@ a.ai-pill { text-decoration: none; }
   text-align: center;
 }
 .wiki-cta-title { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
-.wiki-cta .btn { padding: 12px 22px; }
-.wiki-cta p { color: var(--text-2); font-size: 16px; line-height: 1.6; margin-bottom: 16px; }
+.wiki-cta p { color: var(--text-2); font-size: 14.5px; line-height: 1.6; margin-bottom: 16px; }
 
 .wiki-check-box {
   margin: 24px 0;
@@ -701,7 +698,7 @@ a.ai-pill { text-decoration: none; }
   border-radius: var(--radius-lg);
 }
 .wiki-check-title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
-.wiki-check-box p { color: var(--text-2); font-size: 16px; line-height: 1.6; margin-bottom: 12px; }
+.wiki-check-box p { color: var(--text-2); font-size: 14.5px; line-height: 1.6; margin-bottom: 12px; }
 
 .wiki-infobox {
   background: var(--surface);
@@ -725,10 +722,10 @@ a.ai-pill { text-decoration: none; }
   gap: 3px;
   padding: 12px 16px;
   border-bottom: 1px solid var(--divider);
-  font-size: 15px;
+  font-size: 13px;
 }
 .wiki-infobox-row:last-child { border-bottom: none; }
-.wiki-infobox-label { color: var(--text-3); font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
+.wiki-infobox-label { color: var(--text-3); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
 .wiki-infobox-value { color: var(--text-1); font-weight: 600; }
 
 .wiki-section { margin-bottom: 32px; }
@@ -739,7 +736,7 @@ a.ai-pill { text-decoration: none; }
   padding-bottom: 8px;
   border-bottom: 1px solid var(--divider);
 }
-.wiki-summary { color: var(--text-2); font-size: 18px; line-height: 1.8; }
+.wiki-summary { color: var(--text-2); font-size: 16px; line-height: 1.8; }
 
 .wiki-tips { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .wiki-tips li {
@@ -750,7 +747,7 @@ a.ai-pill { text-decoration: none; }
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 14px 16px;
-  font-size: 17px;
+  font-size: 14px;
   color: var(--text-1);
   line-height: 1.6;
 }
@@ -766,7 +763,7 @@ a.ai-pill { text-decoration: none; }
   color: var(--accent-bright);
   border-radius: 99px;
   padding: 8px 16px;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
   transition: all .15s;
 }
@@ -854,8 +851,8 @@ a.ai-pill { text-decoration: none; }
 }
 .footer-brand { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .footer-logo-img { height: 18px; width: auto; display: block; }
-.footer-copy  { color: var(--text-3); font-size: 14px; }
-.footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; color: var(--text-2); font-size: 15px; }
+.footer-copy  { color: var(--text-3); font-size: 13px; }
+.footer-links { display: flex; gap: 24px; color: var(--text-2); font-size: 14px; }
 .footer-links a:hover { color: var(--text-1); }
 
 /* ===========================
@@ -873,6 +870,7 @@ a.ai-pill { text-decoration: none; }
   .wiki-shell          { grid-template-columns: 1fr; }
   .wiki-sidebar        { position: static; }
   .wiki-body           { grid-template-columns: 1fr; }
+  .wiki-infobox        { order: -1; }
 }
 @media (max-width: 600px) {
   .features-grid { grid-template-columns: 1fr; }
@@ -900,65 +898,179 @@ a.ai-pill { text-decoration: none; }
 .sidebar-report-consent { font-size: 12px; line-height: 1.45; color: var(--text-3); margin: 2px 0 6px; }
 .sidebar-report-consent a { color: var(--accent-bright); text-decoration: underline; }
 
-/* ---- Home page search and help button (2026-12-24) ---- */
-.hero-inner--single { display: block; }
-.hero-search { display: flex; gap: 10px; max-width: 560px; margin: 0 auto 20px; }
-.hero-search input {
-  flex: 1; min-width: 0;
-  background: var(--surface); color: var(--text-1);
-  border: 1px solid var(--text-3); border-radius: var(--radius-lg);
-  padding: 14px 18px; font: inherit; font-size: 18px;
+/* Scampedia reading theme. Shared by the static pages and the database. */
+:root {
+  color-scheme: light;
+  --bg:#f6f9fc; --surface:#fff; --elevated:#eaf1fa; --overlay:#dceafb;
+  --accent:#114eb5; --accent-bright:#124fae; --success:#05624f;
+  --warning:#874b02; --danger:#a62a35; --neutral:#52647b;
+  --text-1:#10284a; --text-2:#354b64; --text-3:#4c6076;
+  --divider:#d7e1ed; --border:#cbd9e8;
+  --radius-lg:10px; --radius-xl:14px;
+  --editorial:'Source Serif 4', Georgia, serif;
+  --wash:#e3efff;
 }
-.hero-search input::placeholder { color: var(--text-3); }
-.hero-search .btn { padding: 14px 24px; font-size: 17px; }
-.btn-help { background: rgba(248,113,113,.12); color: #FCA5A5; border: 1px solid rgba(248,113,113,.5); }
-.hero-note { margin: 32px auto 0; max-width: 560px; font-size: 15px; color: var(--text-3); }
-.hero-note a { color: var(--accent-bright); text-decoration: underline; }
-
-.sidebar-toggle { display: none; }
-.sidebar-browse { display: flex; flex-direction: column; gap: 28px; }
-
-/* ---- Phones and small tablets (2026-12-24) ----
-   Row 1: logo and app button. Row 2: the site's own pages, always visible
-   (no hamburger to find). The zero-height ::after forces the row break. */
-@media (max-width: 900px) {
-  .nav { position: static; }
-  .nav-inner { height: auto; flex-wrap: wrap; justify-content: flex-start; gap: 0 22px; padding-top: 12px; padding-bottom: 6px; }
-  .nav-logo { min-width: 0; margin-right: auto; }
-  .nav-logo-img { width: min(230px, calc(100vw - 218px)); height: auto; }
-  .nav-links { display: contents; }
-  .nav-links .btn { order: 1; white-space: nowrap; font-size: 14px; padding: 9px 14px; }
-  .nav-inner::after { content: ''; order: 2; flex-basis: 100%; height: 0; }
-  .nav-links a:not(.btn) { order: 3; padding: 10px 0; font-size: 16px; font-weight: 600; color: var(--text-2); }
-  .nav-links a.active { color: var(--text-1); }
-  /* Both VerifyGuard site links are one tap away in the footer or the app button. */
-  .nav-links a[href^="https://officialverifyguard.com"]:not(.btn) { display: none; }
-
-  .hero { padding: 48px 0; }
-  .section { padding: 64px 0; }
-  .section-header { margin-bottom: 36px; }
-
-  /* Database: search, category button, scams, then stats and the report form. */
-  .wiki-shell { display: flex; flex-direction: column; align-items: stretch; gap: 18px; padding-top: 28px; padding-bottom: 64px; }
-  .wiki-sidebar { display: contents; }
-  .wiki-main { order: 1; min-width: 0; margin-top: 10px; }
-  .sidebar-stats, .sidebar-report { order: 2; }
-  .sidebar-toggle {
-    display: flex; justify-content: space-between; align-items: center;
-    width: 100%; padding: 13px 16px;
-    background: var(--surface); color: var(--text-1);
-    border: 1px solid var(--border); border-radius: var(--radius-md);
-    font: inherit; font-weight: 600; cursor: pointer;
+@media screen and (prefers-color-scheme:dark) {
+  :root {
+    color-scheme:dark;
+    --bg:#0e192b; --surface:#14243a; --elevated:#1d304c; --overlay:#233e60;
+    --accent:#91c1ff; --accent-bright:#9bc9ff; --success:#66e2c2;
+    --warning:#ffd178; --danger:#ff9d9d; --neutral:#bacade;
+    --text-1:#f5f8ff; --text-2:#d4e0f1; --text-3:#b5c6dc;
+    --divider:#364966; --border:#415573; --wash:#182f52;
   }
-  .sidebar-toggle::after { content: '▾'; }
-  .sidebar-toggle[aria-expanded="true"]::after { content: '▴'; }
-  .sidebar-browse { display: none; }
-  .sidebar-browse.open { display: flex; }
-  .wiki-body { grid-template-columns: minmax(0, 1fr); }
-  .footer-links a { padding: 6px 0; }
 }
-@media (max-width: 600px) {
-  .hero-cta { flex-direction: column; }
-  .hero-cta .btn { justify-content: center; }
-  .scam-grid { grid-template-columns: minmax(0, 1fr); }
+.nav,.footer {
+  background:#0e2343; --text-1:#fff; --text-2:#e4eeff; --text-3:#c9daef;
+  --accent-bright:#9bceff; color:white;
+}
+.nav-inner { height:74px; gap:18px }
+.nav-logo-img { width:clamp(180px,22vw,264px); height:auto }
+.nav-links { gap:clamp(14px,2vw,26px); white-space:nowrap }
+.nav-links a:not(.btn):hover,.footer a:hover { text-decoration:underline; text-underline-offset:4px }
+.btn { justify-content:center; border-radius:9px }
+.btn-primary { background:#155bd4; box-shadow:0 3px 7px #052f681a }
+.btn-primary:hover { background:#1047aa; opacity:1 }
+.btn-secondary { background:var(--surface); border-color:var(--border) }
+.footer-links { flex-wrap:wrap; gap:14px 24px }
+.footer-brand { max-width:100%; overflow-wrap:anywhere }
+.footer-logo-img { height:auto }
+html { scroll-padding-top:86px }
+.hero { padding:clamp(40px,5vw,76px) 0; background:linear-gradient(115deg,var(--surface),var(--wash)) }
+.hero-inner--single {
+  max-width:1100px; text-align:left; gap:20px 3%;
+  grid-template-columns:56% 41%;
+}
+.hero-inner--single::after {
+  content:""; grid-column:2; grid-row:1/5; width:100%; aspect-ratio:1.1;
+  background:center/contain no-repeat url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20440%20400%22%20fill%3D%22none%22%3E%0A%3Ccircle%20cx%3D%22219%22%20cy%3D%22202%22%20r%3D%22176%22%20fill%3D%22%23cadeff%22/%3E%0A%3Ccircle%20cx%3D%22219%22%20cy%3D%22202%22%20r%3D%22191%22%20stroke%3D%22%2382a7e6%22%20stroke-dasharray%3D%222%207%22/%3E%0A%3Cellipse%20cx%3D%22222%22%20cy%3D%22335%22%20rx%3D%22192%22%20ry%3D%2213%22%20fill%3D%22%23749cdb%22%20opacity%3D%22.3%22/%3E%0A%3Cg%20stroke%3D%22%23102f61%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%223%22%3E%0A%3Cpath%20d%3D%22M17%20126Q133%2086%20213%20143Q288%2087%20406%20126L421%20312Q320%20287%20227%20330H201Q102%20288%207%20312Z%22%20fill%3D%22%231c61d8%22/%3E%0A%3Cg%20transform%3D%22%22%3E%3Cpath%20d%3D%22M32%20112Q133%2080%20213%20135V320Q122%20277%2019%20298Z%22%20fill%3D%22%23a4bef2%22/%3E%3Cpath%20d%3D%22M42%2096Q137%2070%20213%20130V315Q120%20260%2027%20286Z%22%20fill%3D%22white%22/%3E%3Cpath%20d%3D%22M200%20124L213%20130V315L200%20307Z%22%20stroke%3D%22none%22%20fill%3D%22%23d7e6fc%22/%3E%3Cpath%20d%3D%22M60%20129q66%20-14%20120%2017%22%20stroke%3D%22%232a64bf%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59%20143q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M58%20157q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57%20171q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M56%20185q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M55%20199q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M54%20213q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M53%20227q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M52%20241q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M51%20255q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28426%200%29%20scale%28-1%201%29%22%3E%3Cpath%20d%3D%22M32%20112Q133%2080%20213%20135V320Q122%20277%2019%20298Z%22%20fill%3D%22%23a4bef2%22/%3E%3Cpath%20d%3D%22M42%2096Q137%2070%20213%20130V315Q120%20260%2027%20286Z%22%20fill%3D%22white%22/%3E%3Cpath%20d%3D%22M200%20124L213%20130V315L200%20307Z%22%20stroke%3D%22none%22%20fill%3D%22%23d7e6fc%22/%3E%3Cpath%20d%3D%22M60%20129q66%20-14%20120%2017%22%20stroke%3D%22%232a64bf%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M59%20143q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M58%20157q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M57%20171q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M56%20185q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M55%20199q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M54%20213q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M53%20227q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M52%20241q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M51%20255q66%20-14%20120%2017%22%20stroke%3D%22%2399b4d9%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Cpath%20d%3D%22M93%20276V344L112%20326L130%20349V280Q112%20275%2093%20276%22%20fill%3D%22%23147770%22/%3E%0A%3Cg%20transform%3D%22rotate%28-41%20276%20150%29%22%3E%0A%3Crect%20x%3D%22266%22%20y%3D%22236%22%20width%3D%2220%22%20height%3D%2250%22%20fill%3D%22%23ccdefe%22/%3E%0A%3Crect%20x%3D%22256%22%20y%3D%22263%22%20width%3D%2240%22%20height%3D%22126%22%20rx%3D%2215%22%20fill%3D%22%23104ba9%22/%3E%0A%3Cpath%20d%3D%22M257%20281H295M257%20365H295%22%20stroke%3D%22%2372a7ff%22/%3E%0A%3Ccircle%20cx%3D%22276%22%20cy%3D%22150%22%20r%3D%2296%22%20fill%3D%22%231d5fc9%22/%3E%0A%3Ccircle%20cx%3D%22276%22%20cy%3D%22150%22%20r%3D%2283%22%20fill%3D%22%23f8fbff%22/%3E%0A%3C/g%3E%0A%3Cpath%20d%3D%22M276%2095Q300%20112%20321%20111V145Q321%20186%20276%20207Q231%20186%20231%20145V111Q252%20112%20276%2095Z%22%20fill%3D%22%23127967%22/%3E%0A%3Cpath%20d%3D%22M254%20148L270%20164L300%20132%22%20stroke%3D%22white%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22/%3E%0A%3Cpath%20d%3D%22M106%2028V62M89%2045H123M397%2042V68M384%2055H410M29%2056V76M19%2066H39%22%20stroke%3D%22%233673d3%22/%3E%0A%3C/g%3E%3C/svg%3E");
+}
+.hero-badge,.section-badge {
+  justify-self:start; padding:0; margin:0; background:none;
+  font-size:13px; letter-spacing:.09em; text-transform:uppercase; font-weight:700;
+}
+.hero-badge::before { content:""; display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:9px; background:var(--success) }
+.hero-title,.section-header h2,.download-inner h2,.scam-card :is(h2,h3),.wiki-section-heading {
+  font-family:var(--editorial); letter-spacing:-.025em; font-weight:700;
+}
+.hero-title { margin:0; font-size:clamp(38px,5.3vw,66px); line-height:1.04 }
+.gradient-text { background:none; -webkit-text-fill-color:currentColor; color:var(--accent) }
+.hero-inner--single .hero-sub { margin:0; max-width:60ch; font-size:17px; line-height:1.65 }
+.hero-inner--single .hero-cta { justify-content:flex-start; gap:12px; margin-top:6px }
+.hero-cta .btn { padding:15px 19px }
+.stats { padding:16px 0 }
+.stat { display:flex; gap:12px; align-items:center }
+.stat-number { font:700 30px var(--editorial) }
+.stat-label { margin:0; text-align:left; font-size:16px }
+.section { padding:60px 0 }
+.section-header { margin-bottom:32px }
+.section-header h2 { line-height:1.14 }
+.step-card,.feature-card,.scam-card { box-shadow:0 4px 12px #10284a08; padding:22px; overflow-wrap:anywhere }
+.step-card p,.feature-card p,.scam-card p { font-size:16px }
+.step-card,.feature-card { text-align:left }
+.step-icon,.feature-icon { font-size:24px }
+.scam-card-meta { flex-wrap:wrap; font-size:13px; gap:6px 9px }
+.scam-card-meta .scam-cat { margin:0 }
+.scam-card :is(h2,h3) { font-size:22px; line-height:1.23 }
+.scam-card:hover { box-shadow:0 6px 20px #10284a12 }
+.ai-pill,.gov-pill,.wiki-byline :is(.ai-pill,.gov-pill) { font-size:12px }
+.sidebar-search { border:2px solid var(--accent); box-shadow:0 3px 12px #154eaf10 }
+.sidebar-search input { font-size:16px; min-width:0; padding:14px 0 }
+.sidebar-link { justify-content:flex-start; gap:12px }
+.wiki-main,.wiki-body>*,.wiki-shell>*,.wiki-article-header { min-width:0; overflow-wrap:anywhere }
+.wiki-browse-header p,.wiki-byline,.wiki-toc a,.wiki-tips li,.wiki-redflags li,.wiki-examples li { font-size:16px }
+.wiki-byline { font-size:14px }
+.wiki-byline a:not(.ai-pill),.wiki-breadcrumb a { color:var(--accent); text-decoration:underline; text-underline-offset:3px }
+.wiki-article-header h1 { font-size:clamp(32px,4.3vw,52px); letter-spacing:-.025em }
+.wiki-section-heading { font-size:25px }
+.wiki-summary { font-size:18px; line-height:1.7 }
+.wiki-toc { width:100%; border-left:4px solid var(--accent) }
+.wiki-toc ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(215px,1fr)); gap:8px 32px }
+.wiki-infobox-title { color:var(--text-1) }
+.wiki-infobox-value { font-size:15px }
+.wiki-infobox-label,.sidebar-heading { font-size:13px }
+.az-item { gap:12px }
+@media(max-width:1000px) {
+  .nav-inner { height:auto; min-height:66px; padding-block:12px; flex-wrap:wrap; gap:12px }
+  .nav-links { gap:12px; flex-wrap:wrap; font-size:14px }
+  .hero-inner--single { grid-template-columns:1fr }
+  .hero-inner--single::after { display:none }
+  .hero-inner--single .hero-sub { max-width:72ch }
+  .hero-title { font-size:clamp(34px,7vw,56px) }
+  .scam-cards { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media(max-width:900px) {
+  .nav { position:static }
+  html { scroll-padding-top:12px }
+  .wiki-shell { padding-block:28px 54px; gap:24px }
+  .wiki-sidebar { gap:15px }
+  #sidebar-cats,.wiki-sidebar nav[aria-label="Browse"] { display:flex; gap:6px; overflow-x:auto; padding:5px }
+  .wiki-sidebar nav[aria-label="Browse"] .sidebar-heading { position:absolute; clip-path:inset(50%) }
+  .sidebar-link,.sidebar-cat-link { flex:none; white-space:nowrap; background:var(--surface); border:1px solid var(--border); gap:8px }
+  .sidebar-stats,.sidebar-report { padding-top:10px }
+  .wiki-infobox { display:grid; grid-template-columns:1fr 1fr; position:static }
+  .wiki-infobox-title { grid-column:1/-1 }
+  .wiki-infobox-row { padding:10px }
+  .wiki-body { gap:22px }
+}
+@media(max-width:600px) {
+  .container { padding-inline:16px }
+  .nav-inner { gap:6px }
+  .nav-logo-img { width:clamp(128px,42vw,210px) }
+  .nav-links .btn { padding:10px 11px; font-size:13px }
+  .hero { padding:34px 0 }
+  .hero-inner--single { gap:16px }
+  .hero-badge { font-size:12px; letter-spacing:.05em }
+  .hero-cta .btn { width:100%; padding:13px }
+  .section { padding:38px 0 }
+  .scam-cards,.scam-grid,.wiki-toc ol { grid-template-columns:minmax(0,1fr) }
+  .stat-label { font-size:14px }
+  .footer-brand { justify-content:center }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior:auto }
+  .btn,.scam-card,.feature-card { transition:none; transform:none!important }
+}
+.course-page main,.course-page .footer { overflow-wrap:anywhere }
+@media(max-width:600px) {
+  body.course-page .nav-inner { gap:12px; padding:14px 16px }
+  body.course-page .nav-links { gap:10px 14px; white-space:normal }
+  body.course-page .nav-links .btn { padding:7px 12px }
+}
+
+/* ---- Home page search, help button, "Show more" (2026-12-24) ---- */
+.hero-inner--single::after { grid-row:1/7 }
+.hero-search { display:flex; gap:10px; max-width:560px }
+.hero-search input {
+  flex:1; min-width:0; padding:13px 16px; font:inherit; font-size:18px;
+  background:var(--surface); color:var(--text-1);
+  border:2px solid var(--accent); border-radius:9px;
+}
+.hero-search input::placeholder { color:var(--text-3) }
+.hero-search .btn { padding:13px 22px; font-size:17px }
+.btn-help { background:var(--surface); color:var(--danger); border:2px solid var(--danger) }
+.hero-note { max-width:60ch; font-size:15px; color:var(--text-3) }
+.hero-note a { color:var(--accent); text-decoration:underline; text-underline-offset:3px }
+.wiki-cta .btn { padding:12px 22px }
+@media(max-width:600px) {
+  .hero-search .btn { width:auto }
+}
+@media(max-width:1000px) {
+  .hero-inner--single { grid-template-columns:minmax(0,1fr) }
+}
+/* Phones: scams come before the stats and report form. */
+@media(max-width:900px) {
+  .wiki-shell { display:flex; flex-direction:column; align-items:stretch }
+  .wiki-sidebar { display:contents }
+  .wiki-main { order:1 }
+  .sidebar-stats,.sidebar-report { order:2 }
+}
+/* Phones: logo and app button share row 1, the menu gets row 2. */
+@media(max-width:600px) {
+  .nav .nav-inner, body.course-page .nav-inner { justify-content:flex-start; gap:0 16px; padding:12px 16px 4px }
+  .nav .nav-links { display:contents }
+  .nav-logo { margin-right:auto }
+  .nav-inner::after { content:""; order:2; flex-basis:100%; height:0 }
+  .nav-links .btn { order:1; white-space:nowrap }
+  .nav-links a:not(.btn) { order:3; padding:10px 0; font-size:15px }
 }
