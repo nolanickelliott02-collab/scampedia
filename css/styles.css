@@ -14,7 +14,7 @@
   --danger:     #F87171;
   --neutral:    #94A3B8;
   --text-1:     #F0F4FF;
-  --text-2:     #8892A4;
+  --text-2:     #B3BCCB;
   /* Was #4A5568 (2.63:1 against --bg — fails WCAG AA's 4.5:1 for normal
      text). Confirmed via a real Lighthouse run against the live site
      (color-contrast audit, hit on footer copy, sidebar labels, card
@@ -22,7 +22,7 @@
      with real headroom — while staying visibly more muted than --text-2
      (~6.9:1), so the tertiary/secondary distinction this token exists
      for is preserved, not flattened. */
-  --text-3:     #7A8699;
+  --text-3:     #929DB0;
   --divider:    #1E2030;
   --border:     #252840;
   --radius-sm:  8px;
@@ -50,6 +50,7 @@ body {
   font-family: 'Inter', -apple-system, sans-serif;
   font-size: var(--text-body);
   line-height: 1.6;
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -284,7 +285,7 @@ img { max-width: 100%; }
 }
 .step-icon { font-size: 36px; margin-bottom: 14px; }
 .step-card h3 { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
-.step-card p  { color: var(--text-2); font-size: 15px; }
+.step-card p  { color: var(--text-2); font-size: 16px; }
 
 /* ===========================
    FEATURES
@@ -306,7 +307,7 @@ img { max-width: 100%; }
 .feature-card.accent { border-color: rgba(45,126,255,.4); background: rgba(45,126,255,.08); }
 .feature-icon { font-size: 32px; margin-bottom: 14px; }
 .feature-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
-.feature-card p  { color: var(--text-2); font-size: 14px; line-height: 1.7; }
+.feature-card p  { color: var(--text-2); font-size: 16px; line-height: 1.7; }
 
 /* ===========================
    SCAM CARDS (home preview)
@@ -341,8 +342,8 @@ img { max-width: 100%; }
    js/app.js's cardHtml — fixed a real h1→h3 heading-order skip there,
    caught by a live Lighthouse accessibility audit). Same visual size
    either way. */
-.scam-card h2, .scam-card h3 { font-size: 16px; font-weight: 700; margin-bottom: 8px; }
-.scam-card p  { color: var(--text-2); font-size: 14px; line-height: 1.6; }
+.scam-card h2, .scam-card h3 { font-size: 18px; line-height: 1.4; font-weight: 700; margin-bottom: 8px; }
+.scam-card p  { color: var(--text-2); font-size: 16px; line-height: 1.6; }
 .scam-count {
   margin-top: 14px;
   font-size: 12px;
@@ -391,7 +392,7 @@ a.ai-pill { text-decoration: none; }
   outline: none;
   color: var(--text-1);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 16px;
   width: 100%;
   padding: 11px 0;
 }
@@ -412,11 +413,12 @@ a.ai-pill { text-decoration: none; }
   gap: 8px;
   padding: 8px 10px;
   border-radius: var(--radius-sm);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 500;
   color: var(--text-2);
   transition: background .15s, color .15s;
 }
+.sidebar-link { justify-content: flex-start; }
 .sidebar-link:hover, .sidebar-cat-link:hover { background: var(--surface); color: var(--text-1); }
 .sidebar-link.active, .sidebar-cat-link.active {
   background: rgba(45,126,255,.12);
@@ -489,9 +491,10 @@ a.ai-pill { text-decoration: none; }
 .scam-card-meta {
   display: flex;
   align-items: center;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px 8px;
   margin-bottom: 10px;
-  font-size: 11.5px;
+  font-size: 13px;
   color: var(--text-3);
   font-weight: 600;
 }
@@ -502,7 +505,7 @@ a.ai-pill { text-decoration: none; }
   gap: 4px;
   border-radius: 99px;
   padding: 2px 9px;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: .02em;
 }
@@ -604,11 +607,11 @@ a.ai-pill { text-decoration: none; }
   align-items: center;
   gap: 10px;
   margin-top: 14px;
-  font-size: 13px;
+  font-size: 15px;
   color: var(--text-3);
 }
 .wiki-byline .sep { color: var(--text-3); }
-.wiki-byline .ai-pill, .wiki-byline .gov-pill { font-size: 11px; }
+.wiki-byline .ai-pill, .wiki-byline .gov-pill { font-size: 12.5px; }
 
 .wiki-body { display: grid; grid-template-columns: 1fr 260px; gap: 40px; align-items: start; }
 
@@ -636,7 +639,7 @@ a.ai-pill { text-decoration: none; }
   border: 1px solid rgba(248,113,113,.25);
   border-radius: var(--radius-md);
   padding: 14px 16px;
-  font-size: 14px;
+  font-size: 17px;
   color: var(--text-1);
   line-height: 1.6;
 }
@@ -649,9 +652,8 @@ a.ai-pill { text-decoration: none; }
   border-left: 3px solid var(--accent);
   border-radius: 0 var(--radius-md) var(--radius-md) 0;
   padding: 12px 16px;
-  font-size: 14px;
+  font-size: 17px;
   color: var(--text-2);
-  font-style: italic;
   line-height: 1.6;
 }
 
@@ -662,7 +664,7 @@ a.ai-pill { text-decoration: none; }
   color: var(--text-2);
   border-radius: 99px;
   padding: 6px 14px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
 }
 
@@ -670,7 +672,7 @@ a.ai-pill { text-decoration: none; }
   margin-top: 40px;
   padding-top: 20px;
   border-top: 1px solid var(--divider);
-  font-size: 12.5px;
+  font-size: 15px;
   color: var(--text-3);
   line-height: 1.7;
 }
@@ -687,7 +689,8 @@ a.ai-pill { text-decoration: none; }
   text-align: center;
 }
 .wiki-cta-title { font-size: 18px; font-weight: 800; margin-bottom: 8px; }
-.wiki-cta p { color: var(--text-2); font-size: 14.5px; line-height: 1.6; margin-bottom: 16px; }
+.wiki-cta .btn { padding: 12px 22px; }
+.wiki-cta p { color: var(--text-2); font-size: 16px; line-height: 1.6; margin-bottom: 16px; }
 
 .wiki-check-box {
   margin: 24px 0;
@@ -698,7 +701,7 @@ a.ai-pill { text-decoration: none; }
   border-radius: var(--radius-lg);
 }
 .wiki-check-title { font-size: 16px; font-weight: 800; margin-bottom: 6px; }
-.wiki-check-box p { color: var(--text-2); font-size: 14.5px; line-height: 1.6; margin-bottom: 12px; }
+.wiki-check-box p { color: var(--text-2); font-size: 16px; line-height: 1.6; margin-bottom: 12px; }
 
 .wiki-infobox {
   background: var(--surface);
@@ -722,10 +725,10 @@ a.ai-pill { text-decoration: none; }
   gap: 3px;
   padding: 12px 16px;
   border-bottom: 1px solid var(--divider);
-  font-size: 13px;
+  font-size: 15px;
 }
 .wiki-infobox-row:last-child { border-bottom: none; }
-.wiki-infobox-label { color: var(--text-3); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
+.wiki-infobox-label { color: var(--text-3); font-size: 12.5px; text-transform: uppercase; letter-spacing: .05em; font-weight: 700; }
 .wiki-infobox-value { color: var(--text-1); font-weight: 600; }
 
 .wiki-section { margin-bottom: 32px; }
@@ -736,7 +739,7 @@ a.ai-pill { text-decoration: none; }
   padding-bottom: 8px;
   border-bottom: 1px solid var(--divider);
 }
-.wiki-summary { color: var(--text-2); font-size: 16px; line-height: 1.8; }
+.wiki-summary { color: var(--text-2); font-size: 18px; line-height: 1.8; }
 
 .wiki-tips { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .wiki-tips li {
@@ -747,7 +750,7 @@ a.ai-pill { text-decoration: none; }
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 14px 16px;
-  font-size: 14px;
+  font-size: 17px;
   color: var(--text-1);
   line-height: 1.6;
 }
@@ -763,7 +766,7 @@ a.ai-pill { text-decoration: none; }
   color: var(--accent-bright);
   border-radius: 99px;
   padding: 8px 16px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   transition: all .15s;
 }
@@ -851,8 +854,8 @@ a.ai-pill { text-decoration: none; }
 }
 .footer-brand { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
 .footer-logo-img { height: 18px; width: auto; display: block; }
-.footer-copy  { color: var(--text-3); font-size: 13px; }
-.footer-links { display: flex; gap: 24px; color: var(--text-2); font-size: 14px; }
+.footer-copy  { color: var(--text-3); font-size: 14px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 10px 24px; color: var(--text-2); font-size: 15px; }
 .footer-links a:hover { color: var(--text-1); }
 
 /* ===========================
@@ -870,13 +873,11 @@ a.ai-pill { text-decoration: none; }
   .wiki-shell          { grid-template-columns: 1fr; }
   .wiki-sidebar        { position: static; }
   .wiki-body           { grid-template-columns: 1fr; }
-  .wiki-infobox        { order: -1; }
 }
 @media (max-width: 600px) {
   .features-grid { grid-template-columns: 1fr; }
   .scam-cards    { grid-template-columns: 1fr; }
   .pricing-grid  { grid-template-columns: 1fr; }
-  .nav-links a:not(.btn) { display: none; }
   .footer-inner  { flex-direction: column; text-align: center; }
   .footer-links  { justify-content: center; }
   .scam-grid     { grid-template-columns: 1fr; }
@@ -898,3 +899,66 @@ a.ai-pill { text-decoration: none; }
 }
 .sidebar-report-consent { font-size: 12px; line-height: 1.45; color: var(--text-3); margin: 2px 0 6px; }
 .sidebar-report-consent a { color: var(--accent-bright); text-decoration: underline; }
+
+/* ---- Home page search and help button (2026-12-24) ---- */
+.hero-inner--single { display: block; }
+.hero-search { display: flex; gap: 10px; max-width: 560px; margin: 0 auto 20px; }
+.hero-search input {
+  flex: 1; min-width: 0;
+  background: var(--surface); color: var(--text-1);
+  border: 1px solid var(--text-3); border-radius: var(--radius-lg);
+  padding: 14px 18px; font: inherit; font-size: 18px;
+}
+.hero-search input::placeholder { color: var(--text-3); }
+.hero-search .btn { padding: 14px 24px; font-size: 17px; }
+.btn-help { background: rgba(248,113,113,.12); color: #FCA5A5; border: 1px solid rgba(248,113,113,.5); }
+.hero-note { margin: 32px auto 0; max-width: 560px; font-size: 15px; color: var(--text-3); }
+.hero-note a { color: var(--accent-bright); text-decoration: underline; }
+
+.sidebar-toggle { display: none; }
+.sidebar-browse { display: flex; flex-direction: column; gap: 28px; }
+
+/* ---- Phones and small tablets (2026-12-24) ----
+   Row 1: logo and app button. Row 2: the site's own pages, always visible
+   (no hamburger to find). The zero-height ::after forces the row break. */
+@media (max-width: 900px) {
+  .nav { position: static; }
+  .nav-inner { height: auto; flex-wrap: wrap; justify-content: flex-start; gap: 0 22px; padding-top: 12px; padding-bottom: 6px; }
+  .nav-logo { min-width: 0; margin-right: auto; }
+  .nav-logo-img { width: min(230px, calc(100vw - 218px)); height: auto; }
+  .nav-links { display: contents; }
+  .nav-links .btn { order: 1; white-space: nowrap; font-size: 14px; padding: 9px 14px; }
+  .nav-inner::after { content: ''; order: 2; flex-basis: 100%; height: 0; }
+  .nav-links a:not(.btn) { order: 3; padding: 10px 0; font-size: 16px; font-weight: 600; color: var(--text-2); }
+  .nav-links a.active { color: var(--text-1); }
+  /* Both VerifyGuard site links are one tap away in the footer or the app button. */
+  .nav-links a[href^="https://officialverifyguard.com"]:not(.btn) { display: none; }
+
+  .hero { padding: 48px 0; }
+  .section { padding: 64px 0; }
+  .section-header { margin-bottom: 36px; }
+
+  /* Database: search, category button, scams, then stats and the report form. */
+  .wiki-shell { display: flex; flex-direction: column; align-items: stretch; gap: 18px; padding-top: 28px; padding-bottom: 64px; }
+  .wiki-sidebar { display: contents; }
+  .wiki-main { order: 1; min-width: 0; margin-top: 10px; }
+  .sidebar-stats, .sidebar-report { order: 2; }
+  .sidebar-toggle {
+    display: flex; justify-content: space-between; align-items: center;
+    width: 100%; padding: 13px 16px;
+    background: var(--surface); color: var(--text-1);
+    border: 1px solid var(--border); border-radius: var(--radius-md);
+    font: inherit; font-weight: 600; cursor: pointer;
+  }
+  .sidebar-toggle::after { content: '▾'; }
+  .sidebar-toggle[aria-expanded="true"]::after { content: '▴'; }
+  .sidebar-browse { display: none; }
+  .sidebar-browse.open { display: flex; }
+  .wiki-body { grid-template-columns: minmax(0, 1fr); }
+  .footer-links a { padding: 6px 0; }
+}
+@media (max-width: 600px) {
+  .hero-cta { flex-direction: column; }
+  .hero-cta .btn { justify-content: center; }
+  .scam-grid { grid-template-columns: minmax(0, 1fr); }
+}

@@ -183,7 +183,7 @@ function courseShell({ title, description, canonical, ogImage, jsonLd, bodyHtml,
         ${suppressAppCta ? '' : `
         <a href="https://officialverifyguard.com#pricing">Pricing</a>
         <a href="https://officialverifyguard.com">Official Site</a>
-        <a href="../index.html#get-app" class="btn btn-primary btn-sm">Download Free</a>`}
+        <a href="https://apps.apple.com/us/app/verifyguard-scam-detector/id6794175364" class="btn btn-primary btn-sm">Download Free</a>`}
       </div>
     </div>
   </nav>

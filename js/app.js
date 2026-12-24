@@ -84,6 +84,7 @@ async function initScampedia() {
   bindSidebarSearch();
   bindRandomLink();
   bindReportForm();
+  bindSidebarToggle();
 
   window.addEventListener('hashchange', route);
   route();
@@ -142,6 +143,36 @@ function bindReportForm() {
       submitBtn.disabled = false;
       submitBtn.textContent = originalLabel;
     }
+  });
+}
+
+// Phones: the Browse/Categories lists sit behind one button so scams come first.
+function setSidebarOpen(open) {
+  const btn = document.getElementById('sidebar-toggle');
+  const panel = document.getElementById('sidebar-browse');
+  if (!btn || !panel) return;
+  panel.classList.toggle('open', open);
+  btn.setAttribute('aria-expanded', String(open));
+}
+
+function bindSidebarToggle() {
+  const btn = document.getElementById('sidebar-toggle');
+  if (!btn) return;
+  btn.addEventListener('click', () => setSidebarOpen(btn.getAttribute('aria-expanded') !== 'true'));
+  // Also covers tapping the category that's already showing, which fires no hashchange.
+  document.getElementById('sidebar-browse')?.addEventListener('click', e => {
+    if (e.target.closest('a')) setSidebarOpen(false);
+  });
+}
+
+// ---- Home page: search box, opens the database's own search ----
+function bindHeroSearch() {
+  const form = document.getElementById('hero-search');
+  if (!form) return;
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const q = document.getElementById('hero-search-input').value.trim();
+    location.href = q ? `scampedia.html#/search/${encodeURIComponent(q)}` : 'scampedia.html';
   });
 }
 
@@ -239,6 +270,29 @@ function noResultsHtml(query) {
   `;
 }
 
+// How many cards the grid shows before "Show more". The count is kept in
+// history.state, so Back from an article returns to the same place.
+const CARDS_PER_PAGE = 24;
+
+function bindShowMore(reports) {
+  const btn = document.getElementById('show-more');
+  if (!btn) return;
+  btn.addEventListener('click', () => {
+    const grid = document.querySelector('#wiki-main .scam-grid');
+    const from = grid.children.length;
+    const to = Math.min(from + CARDS_PER_PAGE, reports.length);
+    grid.insertAdjacentHTML('beforeend', reports.slice(from, to).map(cardHtml).join(''));
+    history.replaceState({ ...history.state, shown: to }, '');
+    grid.children[from]?.focus({ preventScroll: true });
+    if (to >= reports.length) btn.parentElement.remove();
+    else btn.textContent = showMoreLabel(reports.length - to);
+  });
+}
+
+function showMoreLabel(left) {
+  return `Show more (${left} left)`;
+}
+
 // ---- Browse view (grid, optionally filtered) ----
 function renderBrowse({ categorySlug, query }) {
   const main = document.getElementById('wiki-main');
@@ -283,8 +337,11 @@ function renderBrowse({ categorySlug, query }) {
     reports = sortReportsByNewest(reports);
   }
 
+  const shown = Math.min(Math.max(Number(history.state?.shown) || 0, CARDS_PER_PAGE), reports.length);
+  const left = reports.length - shown;
   const gridHtml = reports.length
-    ? `<div class="scam-grid">${reports.map(cardHtml).join('')}</div>`
+    ? `<div class="scam-grid">${reports.slice(0, shown).map(cardHtml).join('')}</div>
+       ${left > 0 ? `<div class="center-btn"><button type="button" class="btn btn-secondary btn-lg" id="show-more">${showMoreLabel(left)}</button></div>` : ''}`
     : noResultsHtml(query);
 
   main.innerHTML = `
@@ -295,6 +352,7 @@ function renderBrowse({ categorySlug, query }) {
     ${isFeed ? `<div class="wiki-feed-note"><span class="live-dot"></span> Synced live with the VerifyGuard app</div>` : ''}
     ${gridHtml}
   `;
+  bindShowMore(reports);
 }
 
 function formatDate(iso) {
@@ -360,6 +418,7 @@ function renderAZIndex() {
 
 // ---- Init ----
 document.addEventListener('DOMContentLoaded', () => {
+  bindHeroSearch();
   renderHomePreview();
   renderEntryCountStat();
   initScampedia();

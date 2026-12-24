@@ -1625,7 +1625,7 @@
         "Voice-security firm Pindrop's CEO described catching a fake remote-job candidate dubbed \"Ivan X\" who used deepfake software and generative AI tools during interviews to try to get hired at the company.",
         "The FBI and IC3 have issued multiple advisories since 2022 warning businesses about North Korean IT workers using witting and unwitting US-based facilitators, fraudulent documents, and now increasingly deepfake technology to secure remote technical jobs at US companies."
       ],
-      "source": "FBI/IC3 Advisory \"North Korean IT Workers Conducting Data Extortion\" (ic3.gov/PSA/2025/PSA250123); NYSBA \"Addressing the Threat of Fake Job Candidates\" (nysba.org, May 2026); CNBC \"Fake job seekers use AI to interview for remote jobs\" (April 8, 2025)",
+      "source": "FBI/IC3 Advisory \"North Korean IT Workers Conducting Data Extortion\" https://www.ic3.gov/PSA/2025/PSA250123; NYSBA \"Addressing the Threat of Fake Job Candidates\" (nysba.org, May 2026); CNBC \"Fake job seekers use AI to interview for remote jobs\" (April 8, 2025)",
       "spreadPlatforms": [
         "Video Conferencing (Zoom/Teams)",
         "Job Boards & LinkedIn",
@@ -1669,7 +1669,7 @@
         "The BBB warned about a fake RV dealership, listed as Accelerated Motors LLC, that advertised on Facebook with a Baton Rouge address that was actually an empty parking lot with no RVs, using AI-altered photos and a misspelled business name.",
         "Risk management firm Point Predictive identified more than 100 'dealership cloning' websites impersonating active or defunct dealerships nationwide."
       ],
-      "source": "Auto Finance News, autofinancenews.net/allposts/risk-management/ai-cloning-scam-impersonates-dealerships-with-fake-websites/; Autoblog, autoblog.com/news/ai-is-making-fake-car-dealerships-look-real-and-its-costing-buyers-thousands; WAFB, wafb.com/2026/07/22/bbb-warns-ai-powered-rv-dealer-scam-targeting-facebook-users/",
+      "source": "Auto Finance News, https://www.autofinancenews.net/allposts/risk-management/ai-cloning-scam-impersonates-dealerships-with-fake-websites/; Autoblog, https://www.autoblog.com/news/ai-is-making-fake-car-dealerships-look-real-and-its-costing-buyers-thousands; WAFB, https://www.wafb.com/2026/07/22/bbb-warns-ai-powered-rv-dealer-scam-targeting-facebook-users/",
       "spreadPlatforms": [
         "Facebook",
         "Social Media Ads",
@@ -1884,7 +1884,7 @@
         "Reports describe a persistent operation using the name \\\"CNFI USA\\\" and an \\\"Alexis\\\" persona sending nearly identical pre-approval texts, with complaints filed with BBB and ScamPulse between 2025 and early 2026",
         "Military Consumer (a federal consumer-protection site) republished the FTC guidance on spotting fake loan texts in January 2026"
       ],
-      "source": "Federal Trade Commission, Consumer Alert \"Can you spot a fake loan text scam?\" (Jan. 20, 2026), consumer.ftc.gov/consumer-alerts/2026/01/can-you-spot-fake-loan-text-scam",
+      "source": "Federal Trade Commission, Consumer Alert \"Can you spot a fake loan text scam?\" (Jan. 20, 2026), https://consumer.ftc.gov/consumer-alerts/2026/01/can-you-spot-fake-loan-text-scam",
       "spreadPlatforms": [
         "Text Messages",
         "Robocalls"
@@ -3356,7 +3356,10 @@
       "summary": "Scammers are posing as Federal Communications Commission (FCC) Commissioners or employees in calls, texts, and emails, falsely claiming a victim's phone number is linked to criminal activity in order to extract payment or personal financial information.",
       "category": "Government Scam",
       "firstReported": "2026-08-10",
-      "relatedScams": [],
+      "relatedScams": [
+        "CFPB Imposter Scam",
+        "SSA Imposter Scam Using Real Employee Names and Fake Badges"
+      ],
       "safetyTips": [
         "Know that the FCC will never ask you for payment of any kind over the phone, including cash apps, cryptocurrency, gift cards, or store credit",
         "Know that the FCC will never ask for your Social Security number, driver's license number, bank account information, or security information like PINs and passwords",
@@ -3474,7 +3477,10 @@
       "summary": "Scammers target homeowners facing foreclosure with false promises of loan modification or \"rescue\" services, often posing as government-affiliated help while charging illegal upfront fees or stealing the title to the home.",
       "category": "Government Scam",
       "firstReported": "2025-06-04",
-      "relatedScams": [],
+      "relatedScams": [
+        "Advance Fee Loan Scam",
+        "Vacant Land & Seller Impersonation Deed Fraud Scam"
+      ],
       "safetyTips": [
         "Know that real government officials never ask for payment to help you with your mortgage",
         "Remember companies offering mortgage assistance or foreclosure help cannot legally collect fees up front, only after a deal is reached",
@@ -6108,7 +6114,10 @@
       "summary": "Scammers advertise on social media offering to return or exchange unwanted holiday gifts for shoppers in exchange for a fee, then disappear with the merchandise and money instead of ever processing a refund.",
       "category": "Shopping Scam",
       "firstReported": "2025-12-25",
-      "relatedScams": [],
+      "relatedScams": [
+        "Fake Online Store Scam",
+        "Online Marketplace Buyer Scam"
+      ],
       "safetyTips": [
         "Always return items directly through the original retailer whenever possible rather than a third party",
         "Be cautious of any third-party return service that seems too convenient, especially ones found through social media",
