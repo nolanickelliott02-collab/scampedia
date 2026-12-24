@@ -260,7 +260,7 @@
       "safetyTips": [
         "You cannot win a contest you never entered.",
         "Legitimate prizes never require upfront fees or taxes to claim.",
-        "Winning notifications are never sent by email, phone, or letter.",
+        "Be suspicious of any call, letter, or email saying you won something you never entered.",
         "The only real lottery is one you purchased a ticket for yourself."
       ],
       "datePublished": "2005-01-01T00:00:00Z",
@@ -385,7 +385,7 @@
       "title": "Jury Duty Scam",
       "summary": "A caller claims to be a sheriff or court officer saying you missed jury duty and now face arrest unless you immediately pay a fine — usually via gift cards or a prepaid card — to avoid being taken into custody.",
       "category": "Government Scam",
-      "firstReported": "2014-01-01T00:00:00Z",
+      "firstReported": "2005-07-29T00:00:00Z",
       "relatedScams": [
         "Fake IRS Tax Refund Scam",
         "USCIS / Immigration Scam"
@@ -405,7 +405,7 @@
         "Use of official-sounding badge or case numbers to sound legitimate."
       ],
       "realExamples": [],
-      "source": "FTC Consumer Advice, \"Did you get a call or email saying you missed jury duty and need to pay? It's a scam,\" https://consumer.ftc.gov/consumer-alerts/2024/09/did-you-get-call-or-email-saying-you-missed-jury-duty-and-need-pay-its-scam",
+      "source": "FTC Consumer Advice, \"Did you get a call or email saying you missed jury duty and need to pay? It's a scam,\" https://consumer.ftc.gov/consumer-alerts/2024/09/did-you-get-call-or-email-saying-you-missed-jury-duty-and-need-pay-its-scam; Arizona Attorney General (July 2005), https://www.azag.gov/node/2357; FBI (September 2005), https://www.fbi.gov/news/pressrel/press-releases/telephone-fraud-involving-jury-duty",
       "spreadPlatforms": [
         "Phone Calls"
       ],
@@ -614,7 +614,7 @@
       "title": "QR Code Scam",
       "summary": "A malicious QR code — placed over a legitimate one on a parking meter, menu, or poster, or sent digitally — redirects victims to a fake payment or login page designed to steal money or credentials.",
       "category": "Tech Scam",
-      "firstReported": "2021-01-01T00:00:00Z",
+      "firstReported": "2021-12-01T00:00:00Z",
       "relatedScams": [
         "Phishing Email Scam"
       ],
@@ -632,8 +632,10 @@
         "The QR code was in an unsolicited email, text, or unattended public flyer.",
         "You're asked for card details on a page that doesn't match the business's usual branding."
       ],
-      "realExamples": [],
-      "source": "FTC Consumer Advice, \"See a QR code parked somewhere? Don't scan it...yet!\" September 2026, https://consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet",
+      "realExamples": [
+        "In January 2022 fraudulent QR code stickers were found on more than two dozen parking pay stations in Austin, Texas. The FBI issued a national warning about tampered QR codes the same month."
+      ],
+      "source": "FTC Consumer Advice, \"See a QR code parked somewhere? Don't scan it...yet!\" September 2026, https://consumer.ftc.gov/consumer-alerts/2026/09/see-qr-code-parked-somewhere-dont-scan-ityet; FBI/IC3 (January 2022), https://www.ic3.gov/PSA/2022/PSA220118; ABC7 New York, https://abc7ny.com/post/qr-code-warning-fbi-codes-scams-how-to-scan/11491522/; ESET, https://www.eset.com/blog/es/hogar/seguridad-digital/estafadores-colocaron-falsos-codigos-qr-en-parquimetros-para-robar-datos-de-pago/",
       "spreadPlatforms": [
         "Fake Websites",
         "Text Messages"
@@ -794,8 +796,11 @@
         "Slight glitches in lip-sync, unnatural blinking, or robotic-sounding audio.",
         "The ad links to an unfamiliar trading platform or \"double your money\" giveaway."
       ],
-      "realExamples": [],
-      "source": "Federal Trade Commission, \"FTC Proposes New Protections to Combat AI Impersonation of Individuals,\" February 2024, https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-proposes-new-protections-combat-ai-impersonation-individuals",
+      "realExamples": [
+        "In October 2023, Tom Hanks warned his followers about a video promoting a dental plan with an AI version of him. He said he had nothing to do with it.",
+        "AI-generated ads used Taylor Swift's likeness to promote a fake Le Creuset cookware giveaway. Le Creuset confirmed it had no partnership with her."
+      ],
+      "source": "Federal Trade Commission, \"FTC Proposes New Protections to Combat AI Impersonation of Individuals,\" February 2024, https://www.ftc.gov/news-events/news/press-releases/2024/02/ftc-proposes-new-protections-combat-ai-impersonation-individuals; Deseret News, https://www.deseret.com/entertainment/2024/1/12/24036060/taylor-swift-deepfake-ai/; CBS News, https://cbsnews.com/boston/news/taylor-swift-le-creuset-ai-generated-ads",
       "spreadPlatforms": [
         "Social Media",
         "Fake Websites"
@@ -808,7 +813,7 @@
       "title": "AI Chatbot Romance Scam",
       "summary": "An AI-powered chatbot, sometimes on a dating app, carries on a convincingly personal conversation for weeks or months before steering the victim toward sending money, gifts, or investing in a fraudulent scheme.",
       "category": "AI Scam",
-      "firstReported": "2023-01-01T00:00:00Z",
+      "firstReported": "2023-08-01T00:00:00Z",
       "relatedScams": [
         "Romance / Military Scam",
         "AI Voice Clone Scam"
@@ -827,8 +832,11 @@
         "The match consistently avoids or postpones video calls.",
         "The relationship eventually pivots toward an investment tip or financial request."
       ],
-      "realExamples": [],
-      "source": "Federal Trade Commission, \"FTC Launches Inquiry into AI Chatbots Acting as Companions,\" September 2025, https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions",
+      "realExamples": [
+        "Sophos described a case where a scammer pasted AI-written text into a WhatsApp chat, including a line saying that as a language model it has no feelings. The target grew suspicious and reported it.",
+        "Avast researchers found a tool they named LoveGPT that uses ChatGPT to create fake profiles and chat with people on Tinder, Bumble, and more than a dozen other dating apps."
+      ],
+      "source": "Sophos, https://www.sophos.com/en-us/blog/sha-zhu-pan-scam-uses-ai-chat-to-target-iphone-and-android-users; The Record, https://therecord.media/lovegpt-romance-scam-tool-uses-chatgpt; Computer Weekly, https://www.computerweekly.com/news/366546576/Pig-butchers-caught-using-ChatGPT-to-con-victims",
       "spreadPlatforms": [
         "Dating Apps",
         "Social Media"
@@ -972,7 +980,7 @@
       "title": "Fake Trading App Scam",
       "summary": "Victims are convinced to download a fraudulent investment or trading app that shows fabricated, ever-increasing account balances, but withdrawals are blocked or additional \"fees\" are demanded before any money can be returned.",
       "category": "Investment Scam",
-      "firstReported": "2021-01-01T00:00:00Z",
+      "firstReported": "2021-10-01T00:00:00Z",
       "relatedScams": [
         "Pig Butchering Scam",
         "Crypto Investment Scam"
@@ -991,8 +999,10 @@
         "Withdrawal requests are blocked or trigger a demand for an additional fee.",
         "Customer support is unreachable except through the same contact who introduced the app."
       ],
-      "realExamples": [],
-      "source": "FINRA, \"Be Alert to Signs of Imposter Investment Scams,\" https://www.finra.org/investors/insights/be-alert-signs-imposter-investment-scams",
+      "realExamples": [
+        "In July 2022 the FBI said it had identified 244 victims of fraudulent cryptocurrency investment apps, with losses of about $42.7 million. Some were told to pay taxes before withdrawing, paid, and still could not get their money out."
+      ],
+      "source": "FINRA, \"Be Alert to Signs of Imposter Investment Scams,\" https://www.finra.org/investors/insights/be-alert-signs-imposter-investment-scams; FBI (July 2022), https://ic3.gov/CSA/2022/220718.pdf; SiliconANGLE, https://siliconangle.com/2022/07/18/fbi-warns-fake-cryptocurrency-apps-defrauding-investors/",
       "spreadPlatforms": [
         "Social Media",
         "Fake Websites"
@@ -1025,7 +1035,7 @@
         "The platform is unfamiliar and was recommended only by this one contact."
       ],
       "realExamples": [],
-      "source": "FinCEN, \"Alert on Prevalent Virtual Currency Investment Scam Commonly Known as 'Pig Butchering'\" (FIN-2023-Alert005), September 8, 2023, https://www.fincen.gov/system/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf",
+      "source": "FinCEN, \"Alert on Prevalent Virtual Currency Investment Scam Commonly Known as 'Pig Butchering'\" (FIN-2023-Alert005), September 8, 2023, https://www.fincen.gov/system/files/shared/FinCEN_Alert_Pig_Butchering_FINAL_508c.pdf; FBI/IC3 (October 2022), https://www.ic3.gov/PSA/2022/PSA221003; International Business Times, https://www.ibtimes.com/pig-butchering-old-scam-new-name-drains-investors-their-crypto-funds-3606057",
       "spreadPlatforms": [
         "Dating Apps",
         "Social Media",
@@ -1124,7 +1134,7 @@
         "Pressure to ship or refund quickly before you've verified the payment cleared."
       ],
       "realExamples": [],
-      "source": "FTC Consumer Advice, \"The bottom line on fake checks scams,\" https://consumer.ftc.gov/consumer-alerts/2020/02/ftc-bottom-line-fake-checks-scams",
+      "source": "FTC Consumer Advice, \"The bottom line on fake checks scams,\" https://consumer.ftc.gov/consumer-alerts/2020/02/ftc-bottom-line-fake-checks-scams; National Cybersecurity Alliance, https://www.staysafeonline.org/articles/stay-safe-on-facebook-marketplace-how-to-avoid-online-marketplace-scams; Better Business Bureau, https://www.bbb.org/article/scams/23570-bbb-scam-alert-selling-used-items-online-beware-of-this-overpayment-scam",
       "spreadPlatforms": [
         "Fake Websites",
         "Text Messages"
@@ -2036,7 +2046,7 @@
         "Verify by going directly to official FTC.gov contact channels rather than replying to the text or calling numbers it provides"
       ],
       "datePublished": "2026-08-10T10:02:17.897Z",
-      "howItWorks": "Fraudsters contact people—often those who already lost money to an earlier scam or filed a fraud report—via text message or a messaging app like WhatsApp, claiming to be an FTC employee or \"agent\" who can help recover their prior losses. To build trust, the scammer sends a photo of what looks like an official government employee ID card and badge, all of which are fabricated. Once the victim is convinced, the scammer asks them to pay a fee, move money into an account the scammer controls, or hand over bank account or Social Security information supposedly needed to process the \"refund.\" In reality the FTC has no such recovery agents, never initiates contact this way, and the victim's money or data is simply stolen.",
+      "howItWorks": "Fraudsters contact people—often those who already lost money to an earlier scam—via text message or a messaging app like WhatsApp, claiming to be an FTC employee or \"agent\" who can help recover their prior losses. To build trust, the scammer sends a photo of what looks like an official government employee ID card and badge, all of which are fabricated. Once the victim is convinced, the scammer asks them to pay a fee, move money into an account the scammer controls, or hand over bank account or Social Security information supposedly needed to process the \"refund.\" In reality the FTC has no such recovery agents, never initiates contact this way, and the victim's money or data is simply stolen.",
       "redFlags": [
         "Contact by text message or WhatsApp from someone claiming to be an FTC employee or 'agent'",
         "Being sent a photo of an employee ID or badge as 'proof' of identity",
@@ -2045,8 +2055,7 @@
         "Urgency or pressure to act quickly to 'secure' recovered funds"
       ],
       "realExamples": [
-        "FTC consumer alert describing victims receiving texts from people claiming to be FTC employees who send fake photo IDs and badges before requesting money or financial information for a bogus refund/recovery service",
-        "Consumer coverage describing the scam specifically targeting people who had already reported being defrauded, exploiting their hope of recovering losses"
+        "FTC consumer alert describing victims receiving texts from people claiming to be FTC employees who send fake photo IDs and badges before requesting money or financial information for a bogus refund/recovery service"
       ],
       "source": "FTC Consumer Advice, \"A real FTC employee won't text you their photo ID to 'verify' their identity,\" https://consumer.ftc.gov/consumer-alerts/2026/06/real-ftc-employee-wont-text-you-their-photo-id-verify-their-identity",
       "spreadPlatforms": [
@@ -2063,22 +2072,21 @@
       "title": "Refund and Recovery \"Sucker List\" Scam",
       "summary": "Scammers buy and sell lists of people who were previously defrauded, then pose as government agencies, law firms, or consumer groups offering to recover the victim's lost money for an upfront fee — draining them a second time.",
       "category": "Government Scam",
-      "firstReported": "2025-11-26",
+      "firstReported": "2023-12-14",
       "relatedScams": [
         "IC3/FBI Recovery Impersonation Scam",
         "FTC Impersonator Fake Employee ID Refund Recovery Scam",
         "Spoofed IC3/FBI Fraud-Reporting Website Scam"
       ],
       "safetyTips": [
-        "Never pay an upfront fee or give financial/personal information to get a refund \"no legitimate government agency or company requires this",
+        "Never pay an upfront fee or give financial or personal information to get a refund. No legitimate government agency or company requires this.",
         "If someone contacts you claiming to be from a government agency or law firm about a past scam, independently look up and call that organization directly rather than using contact info they provide",
         "Search the organization's name online along with words like 'complaint,' 'scam,' or 'review' before engaging further",
         "Be skeptical of any unsolicited call, text, email, or social media message referencing a scam you previously fell for",
-        "Avoid searching online for 'scam recovery' or similar help services, as this can lead directly to more recovery scammers",
         "Report suspected refund/recovery scams to the FTC at ReportFraud.ftc.gov"
       ],
       "datePublished": "2026-08-12T09:45:49.273Z",
-      "howItWorks": "After someone falls for an initial scam, their contact details and information about how they were scammed often end up on a \"sucker list\" that fraud rings buy and sell. A new scammer then calls, emails, texts, messages on social media, or mails a letter claiming they can help recover the money, prize, or merchandise the person lost. They may claim to be from a federal agency like the FTC, a consumer advocacy group, a law firm, or even the original scammy company offering refunds to \"dissatisfied customers.\" Because they already know details of the original fraud, their pitch sounds credible. Before \"releasing\" the recovered funds, they ask the victim to pay an upfront \"retainer fee,\" \"processing fee,\" \"administrative charge,\" \"tax,\" or \"shipping and handling charge,\" or to hand over a Social Security number or bank/debit account information — which the scammer then uses to steal money or commit identity theft. The FTC also warns scammers are now using AI to make these pitches look and sound more legitimate.",
+      "howItWorks": "After someone falls for an initial scam, their contact details and information about how they were scammed often end up on a \"sucker list\" that fraud rings buy and sell. A new scammer then calls, emails, texts, messages on social media, or mails a letter claiming they can help recover the money, prize, or merchandise the person lost. They may claim to be from a federal agency like the FTC, a consumer advocacy group, a law firm, or even the original scammy company offering refunds to \"dissatisfied customers.\" Because they already know details of the original fraud, their pitch sounds credible. Before \"releasing\" the recovered funds, they ask the victim to pay an upfront \"retainer fee,\" \"processing fee,\" \"administrative charge,\" \"tax,\" or \"shipping and handling charge,\" or to hand over a Social Security number or bank/debit account information — which the scammer then uses to steal money or commit identity theft.",
       "redFlags": [
         "Someone contacts you out of the blue claiming they can recover money you lost to a past scam",
         "You're asked to pay any kind of upfront fee, 'tax,' or 'processing charge' before receiving a promised refund",
@@ -2088,9 +2096,7 @@
         "They claim to guarantee they can get your name 'to the top of a list' for reimbursement"
       ],
       "realExamples": [
-        "FTC consumer alert describes scammers buying lists of previously defrauded people that include names, addresses, phone numbers, the type of scam used, and how much the victim paid.",
-        "News outlets reported scammers posing as federal agencies, consumer advocacy groups, or law firms and asking for upfront fees or financial information to 'recover' lost funds.",
-        "A regional TV consumer report quoted an FTC official warning that scammers are increasingly using AI to look and sound more legitimate when running these refund/recovery pitches."
+        "FTC guidance describes scammers buying lists of previously defrauded people that include names, addresses, phone numbers, the type of scam used, and how much the victim paid."
       ],
       "source": "FTC Consumer Advice, \"Refund and Recovery Scams,\" https://consumer.ftc.gov/articles/refund-and-recovery-scams",
       "spreadPlatforms": [
@@ -2355,7 +2361,7 @@
         "Report suspected pet scams to the FTC at ReportFraud.ftc.gov"
       ],
       "datePublished": "2026-09-18T21:45:00.000Z",
-      "howItWorks": "Scammers post ads, particularly for puppies, on social media, online marketplaces, or streetcorner flyers, using an appealing photo to draw buyers in. The animals are often priced at a few hundred dollars when that breed would normally cost thousands, and the listing pressures buyers to act fast before the pet is gone. The scammer insists on payment up front, before any in-person meeting or video call with the animal. Once payment is sent, the buyer never receives the pet, who may not even exist, and the money is gone for good.",
+      "howItWorks": "Scammers post ads, particularly for puppies, on social media, online marketplaces, or street corners, using an appealing photo to draw buyers in. The animals are often priced at a few hundred dollars when that breed would normally cost thousands, and the listing pressures buyers to act fast before the pet is gone. The scammer insists on payment up front, before any in-person meeting or video call with the animal. Once payment is sent, the buyer never receives the pet, who may not even exist, and the money is gone for good.",
       "redFlags": [
         "Seller insists on payment before you can see or meet the pet in person or by video",
         "Price seems far below what that breed normally costs, and the seller pushes you to act fast before it's gone",
@@ -2632,7 +2638,7 @@
       ],
       "safetyTips": [
         "Do not click buyer-sent links; these often lead to phishing sites or hidden malware downloads",
-        "Never enter payment info on unfamiliar sites \" if a buyer insists you use a website you've never heard of, stop immediately and verify the site's legitimacy before sharing any financial or personal details",
+        "Never enter payment info on unfamiliar sites. If a buyer insists you use a website you've never heard of, stop and verify the site is legitimate before sharing any financial or personal details",
         "Stick to established, trusted report services like Carfax, AutoCheck, or NMVTIS",
         "Include your vehicle's VIN in your ad so genuine buyers can run their own reports without needing your involvement",
         "Report suspicious messages directly to the platform and to the FTC at reportfraud.ftc.gov",
@@ -2783,7 +2789,7 @@
       "title": "Fake Check Scam Targeting Childcare Providers",
       "summary": "Scammers pose as parents urgently needing childcare, send providers a check for more than owed, then ask for the \"overpayment\" to be wired or sent back — leaving the provider on the hook when the check bounces.",
       "category": "Employment Scam",
-      "firstReported": "2026-06-01",
+      "firstReported": "2026-05-07",
       "relatedScams": [
         "Mystery Shopper Check Scam",
         "Car Wrap Advertising Scam",
@@ -2845,8 +2851,7 @@
         "Friends or family who've already joined pressure you to sign up too"
       ],
       "realExamples": [
-        "FTC consumer alert describes the scheme circulating under names like 'The Circle Game,' 'Blessing Loom,' and 'Money Board,' spreading at a time when many people were out of work and looking for extra cash",
-        "Commenters on the FTC's alert page describe joining after a friend or family member recruited them, paying in along with a relative, and never receiving the promised payout"
+        "FTC consumer alert describes the scheme circulating under names like 'The Circle Game,' 'Blessing Loom,' and 'Money Board,' spreading at a time when many people were out of work and looking for extra cash"
       ],
       "source": "FTC Consumer Advice, https://consumer.ftc.gov/consumer-alerts/2020/05/game-chain-letter-scam",
       "spreadPlatforms": [
@@ -2922,7 +2927,7 @@
       "datePublished": "2026-10-06T21:22:30.336Z",
       "howItWorks": "Because nearly all trademark application data (owner name, serial number, legal entity type, address, and assigned USPTO law office) is publicly searchable in the USPTO's Trademark Status and Document Retrieval database, scammers scrape this real information and mail-merge it into convincing phishing emails. The emails use urgent subject lines and claim the applicant must schedule or attend a \"mandatory verification appointment\" with a supposed examining attorney, warning that failure to do so could result in abandonment of the application. Victims who call the listed phone number may be asked by the scammer to provide payment information, personal identifying information, or both, which can then be used for fraud. The senders use look-alike domains rather than the real @uspto.gov address to make the messages appear legitimate.",
       "redFlags": [
-        "Email demands a \"mandatory verification appointment\" or phone call with an \"examining attorney\" \" the USPTO does not schedule such calls",
+        "Email demands a \"mandatory verification appointment\" or phone call with an \"examining attorney.\" The USPTO does not schedule such calls",
         "Sender domain is not @uspto.gov (reported lookalikes include domains such as @uspto-trademark.live, @lawoffice119.com, and @uspto-trademark-gov.live)",
         "Message threatens abandonment of the trademark application if you don't call by a specific date/time",
         "Caller or email attempts to obtain payment information or personal identifying information over the phone",
@@ -2984,7 +2989,7 @@
       "id": "81",
       "slug": "solar-clean-energy-home-improvement-scam",
       "title": "Solar / Clean Energy Home Improvement Scam",
-      "summary": "Scammers posing as government officials or utility company reps push \"free\" solar panels and energy-efficiency upgrades, then stick homeowners with hidden costs, predatory financing, or no installation at all.",
+      "summary": "Scammers posing as government officials or utility company reps push \"free\" solar panels and energy-efficiency upgrades, then pressure homeowners into deals that can cost tens of thousands of dollars.",
       "category": "Shopping Scam",
       "firstReported": "2024-08-07",
       "relatedScams": [
@@ -3000,7 +3005,7 @@
         "Report solar and clean energy imposters to the FTC at reportfraud.ftc.gov"
       ],
       "datePublished": "2026-10-07T02:11:12.657Z",
-      "howItWorks": "The scam usually starts with an unexpected phone call, a social media message, or an in-person visit from someone claiming to represent the government or the homeowner's utility company. The so-called official offers a \"free\" energy audit or tries to sign the homeowner up for a program to make their home more energy efficient with solar panels, falsely claiming the utility company already enrolled them and now they just need to pay. The pitch typically includes promises of big savings on utility bills, free or low-cost solar panels, or huge rebates, tax credits, or utility incentives covering the cost — all of which are lies, since the federal government does not install solar systems in homes for free. Victims who agree can end up locked into unfair financing schemes or predatory contracts that cost tens of thousands of dollars.",
+      "howItWorks": "The scam usually starts with an unexpected phone call, a social media message, or an in-person visit from someone claiming to represent the government or the homeowner's utility company. The so-called official offers a \"free\" energy audit or tries to sign the homeowner up for a program to make their home more energy efficient with solar panels, falsely claiming the utility company already enrolled them and now they just need to pay. The pitch typically includes promises of big savings on utility bills, free or low-cost solar panels, or huge rebates, tax credits, or utility incentives covering the cost — all of which are lies, since the federal government does not install solar systems in homes for free. The FTC warns that agreeing to the offer could cost you tens of thousands of dollars.",
       "redFlags": [
         "Claims to be from the government or your utility company offering 'free' or 'no cost' solar panels",
         "High-pressure tactics demanding you sign a contract or pay immediately",
@@ -3514,7 +3519,7 @@
       "safetyTips": [
         "Independently search the case name to confirm it appears in a real court docket or known settlement website rather than clicking any link in the message",
         "Visit the official settlement website directly by typing the URL yourself instead of following a link from an email or text",
-        "Never provide a Social Security number or bank account information to claim a settlement \"” legitimate administrators only need basic contact info and rarely need such details until payment time, and even then only through secure channels",
+        "Be wary of any notice that asks for your full Social Security number or bank details just to see if you qualify. Real settlements rarely need them until payment time, and then only through secure channels.",
         "Remember that genuine settlements never require you to pay a fee or wire money to receive funds you're owed",
         "If you suspect it's a scam, don't respond, and report it to the FTC via reportfraud.ftc.gov"
       ],
@@ -4154,7 +4159,7 @@
       ],
       "safetyTips": [
         "Never click links or buttons in unexpected inheritance or estate emails; go directly to your state's official unclaimed property website instead",
-        "Do not pay any fee, tax, or charge to receive an inheritance \"you didn't know you had\" \", legitimate estates never require upfront payment to release funds",
+        "Do not pay any fee, tax, or charge to receive an inheritance you didn't know you had. Legitimate estates never require upfront payment to release funds",
         "Verify any claimed government agency or employee by calling the agency directly using a number from its official .gov website, not one provided in the email",
         "Be skeptical of deadlines pressuring you to act within hours; real legal and probate processes do not operate on urgent email countdowns",
         "Report suspicious inheritance emails to the FTC, your state Attorney General, and forward phishing emails to the appropriate reporting address"
@@ -5519,7 +5524,7 @@
         "Social media accounts or ads claiming to offer expedited or 'official' card services for payment"
       ],
       "realExamples": [
-        "[\"SSA OIG issued a public scam alert titled 'SSA Provides New and Replacement Social Security Cards for FREE!' warning that numerous online websites offer Social Security card-related services for a fee that users are not required to use.\", \"The alert cites Section 1140 of the Social Security Act, which specifically prohibits misleading SSA-related communications and places restrictions on the charging for services that SSA provides for free."
+        "SSA OIG issued a public scam alert titled 'SSA Provides New and Replacement Social Security Cards for FREE!' warning that numerous online websites offer Social Security card-related services for a fee that users are not required to use.\", \"The alert cites Section 1140 of the Social Security Act, which specifically prohibits misleading SSA-related communications and places restrictions on the charging for services that SSA provides for free."
       ],
       "source": "Social Security Administration Office of the Inspector General, https://oig.ssa.gov/scam-alerts/2026-03-10-ssa-provides-new-and-replacement-social-security-cards-for-free/",
       "spreadPlatforms": [
