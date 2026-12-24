@@ -57,8 +57,9 @@ const TOOL = {
             kind: { type: 'string', enum: ['contradicted', 'not-in-source'] },
             severity: { type: 'string', enum: ['high', 'medium', 'low'], description: 'high: wrong or unsupported about a named person or organization, a legal outcome, money, a statistic, a quote, or a phone number. medium: another specific fact. low: a minor detail.' },
             sourceSays: { type: 'string', description: 'What the source says instead, or "nothing on this"' },
+            realProblem: { type: 'boolean', description: 'Decide this last. false if, on reflection, the claim is a fair paraphrase, matches the source, or would not mislead a reader. true only if the entry should be corrected.' },
           },
-          required: ['field', 'claim', 'kind', 'severity', 'sourceSays'],
+          required: ['field', 'claim', 'kind', 'severity', 'sourceSays', 'realProblem'],
           additionalProperties: false,
         },
       },
@@ -78,7 +79,7 @@ at a time. Report each one the pages don't contain or that they contradict. Also
 is stronger than the source ("often" when the source reports one case, a full ban when it is
 partial, money "lost" when it was stopped).
 
-Don't report: paraphrase, general advice, common-sense warning signs, or a general description of how
+Don't report: paraphrase, a name the entry leaves out, general advice, common-sense warning signs, or a general description of how
 this kind of scam works. "First reported" shows as a year only: report it only if the pages give no
 date in that year.
 ${missing.length ? `\nThese cited pages could not be read, so a claim may come from them. Report it, and say so in sourceSays: ${missing.join(', ')}\n` : ''}
@@ -118,7 +119,10 @@ async function auditEntry(client, r) {
   if (res.stop_reason === 'max_tokens' || !Array.isArray(call?.input?.problems)) {
     return { ...base, status: 'error', unread, problems: [], error: `incomplete answer (${res.stop_reason})` };
   }
-  const { problems } = call.input;
+  // "First reported" is shown as a year, so only a year the pages never mention counts.
+  const text = pages.map(p => p.text || '').join(' ');
+  const year = String(r.firstReported || '').slice(0, 4);
+  const problems = call.input.problems.filter(p => p.realProblem && !(p.field === 'firstReported' && text.includes(year)));
   return { ...base, status: problems.length ? 'problems' : 'ok', unread, problems };
 }
 

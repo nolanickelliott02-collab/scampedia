@@ -12,7 +12,8 @@ test('audit: a cut-off answer is an error, never a pass', async (t) => {
   t.mock.method(globalThis, 'fetch', async () => new Response(page, { headers: { 'content-type': 'text/html' } }));
   assert.equal((await auditEntry(client('max_tokens', {}), entry)).status, 'error');
   assert.equal((await auditEntry(client('tool_use', { problems: [] }), entry)).status, 'ok');
-  assert.equal((await auditEntry(client('tool_use', { problems: [{}] }), entry)).status, 'problems');
+  assert.equal((await auditEntry(client('tool_use', { problems: [{ realProblem: true }] }), entry)).status, 'problems');
+  assert.equal((await auditEntry(client('tool_use', { problems: [{ realProblem: false }] }), entry)).status, 'ok');
 });
 
 test('audit: an entry whose pages can\'t be read is not reported as fine', async (t) => {
