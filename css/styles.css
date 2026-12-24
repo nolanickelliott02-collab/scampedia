@@ -876,7 +876,6 @@ a.ai-pill { text-decoration: none; }
   .features-grid { grid-template-columns: 1fr; }
   .scam-cards    { grid-template-columns: 1fr; }
   .pricing-grid  { grid-template-columns: 1fr; }
-  .nav-links a:not(.btn) { display: none; }
   .footer-inner  { flex-direction: column; text-align: center; }
   .footer-links  { justify-content: center; }
   .scam-grid     { grid-template-columns: 1fr; }
@@ -1059,3 +1058,40 @@ html { scroll-padding-top:86px }
 .step-icon,.feature-icon { font-size:30px }
 .sidebar-search .search-icon,.sidebar-link>span { font-size:18px }
 .sidebar-cat-link>span:first-child { word-spacing:1px }
+
+/* ---- Home page search, help button, "Show more" (2026-12-24) ---- */
+.hero-inner--single::after { grid-row:1/7 }
+.hero-search { display:flex; gap:10px; max-width:560px }
+.hero-search input {
+  flex:1; min-width:0; padding:13px 16px; font:inherit; font-size:18px;
+  background:var(--surface); color:var(--text-1);
+  border:2px solid var(--accent); border-radius:9px;
+}
+.hero-search input::placeholder { color:var(--text-3) }
+.hero-search .btn { padding:13px 22px; font-size:17px }
+.btn-help { background:var(--surface); color:var(--danger); border:2px solid var(--danger) }
+.hero-note { max-width:60ch; font-size:15px; color:var(--text-3) }
+.hero-note a { color:var(--accent); text-decoration:underline; text-underline-offset:3px }
+.wiki-cta .btn { padding:12px 22px }
+@media(max-width:600px) {
+  .hero-search .btn { width:auto }
+}
+@media(max-width:1000px) {
+  .hero-inner--single { grid-template-columns:minmax(0,1fr) }
+}
+/* Phones: scams come before the stats and report form. */
+@media(max-width:900px) {
+  .wiki-shell { display:flex; flex-direction:column; align-items:stretch }
+  .wiki-sidebar { display:contents }
+  .wiki-main { order:1 }
+  .sidebar-stats,.sidebar-report { order:2 }
+}
+/* Phones: logo and app button share row 1, the menu gets row 2. */
+@media(max-width:600px) {
+  .nav .nav-inner, body.course-page .nav-inner { justify-content:flex-start; gap:0 16px; padding:12px 16px 4px }
+  .nav .nav-links { display:contents }
+  .nav-logo { margin-right:auto }
+  .nav-inner::after { content:""; order:2; flex-basis:100%; height:0 }
+  .nav-links .btn { order:1; white-space:nowrap }
+  .nav-links a:not(.btn) { order:3; padding:10px 0; font-size:15px }
+}

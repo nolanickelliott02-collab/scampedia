@@ -36,5 +36,4 @@ _No screenshots yet._
 
 Items that can't be checked by this script and must be confirmed by a human before /learn/ goes live. Remove a line once it's actually been confirmed — don't let this list go stale by assumption.
 
-- **Legacy pages (scam database, homepage) still lose nav links entirely below 600px effective width** — the underlying `@media (max-width: 600px) { .nav-links a:not(.btn) { display: none; } }` rule in `css/styles.css` is unchanged; only `.course-page` scopes got the real fix (`flex-wrap` + a growable `.nav-inner` height, in `css/course.css`, fixed 2026-08-08). Deliberately scoped rather than site-wide per instruction, to avoid risking legacy pages that haven't been checked against this change. Revisit when the legacy scam pages migrate to the shared static-generation pattern (see Phase 0 report) — same spirit as the type-scale item above, one more reason those pages need a real migration pass rather than living forever as a separate system.
 
