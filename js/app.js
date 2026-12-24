@@ -415,7 +415,7 @@ const FALLBACK_REPORTS = [
   {
     id: "2", title: "AI Voice Clone Scam",
     summary: "Deepfake voice calls impersonating family members in manufactured emergency situations.",
-    category: "AI Scam", firstReported: "2023-03-15T00:00:00Z", relatedScams: [],
+    category: "AI Scam", firstReported: "2023-03-20T00:00:00Z", relatedScams: [],
     safetyTips: ["Establish a family safe word.", "Hang up and call back on a saved number."]
   },
   {

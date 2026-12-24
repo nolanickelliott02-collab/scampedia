@@ -46,7 +46,7 @@
       "title": "AI Voice Clone Scam",
       "summary": "Using just a few seconds of audio from social media, scammers clone a loved one's voice with AI and call you claiming to be in an emergency. The voice sounds completely real.",
       "category": "AI Scam",
-      "firstReported": "2023-03-15T00:00:00Z",
+      "firstReported": "2023-03-20T00:00:00Z",
       "relatedScams": [
         "Grandparent Emergency Scam",
         "Virtual Kidnapping Scam",
@@ -68,8 +68,10 @@
         "Payment is requested via gift cards, wire transfer, or cryptocurrency.",
         "The \"family member\" avoids or fumbles a question only the real person would know."
       ],
-      "realExamples": [],
-      "source": "FBI Internet Crime Complaint Center (IC3), 2025 Internet Crime Report, https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
+      "realExamples": [
+        "NPR reported in March 2023 that at least eight senior citizens in Canada had lost a combined $200,000 in an apparent voice-cloning scam earlier that year."
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3), 2025 Internet Crime Report, https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf; FTC (March 2023), https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes; NPR, https://www.npr.org/2023/03/22/1165448073/voice-clones-ai-scams-ftc",
       "spreadPlatforms": [
         "Phone Calls",
         "Voicemail",
@@ -135,8 +137,10 @@
         "You're asked to install remote-access software like AnyDesk or TeamViewer for a stranger.",
         "Payment is requested via gift card, wire transfer, or a \"protection plan\" subscription."
       ],
-      "realExamples": [],
-      "source": "FTC Consumer Advice, \"How To Spot, Avoid, and Report Tech Support Scams,\" https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams",
+      "realExamples": [
+        "In early 2024 a man in Berkshire County, Massachusetts got a message saying his computer was frozen, with a number that appeared to be for Microsoft. The scheme went on to take about $500,000 from him."
+      ],
+      "source": "FTC Consumer Advice, \"How To Spot, Avoid, and Report Tech Support Scams,\" https://consumer.ftc.gov/articles/how-spot-avoid-and-report-tech-support-scams; U.S. Department of Justice, https://www.justice.gov/usao-ma/pr/south-boston-man-pleads-guilty-role-wire-fraud-conspiracy-defrauded-victim-nearly-500000",
       "spreadPlatforms": [
         "Fake Websites",
         "Phone Calls"
@@ -159,7 +163,7 @@
         "Never send money to someone you have not met in person.",
         "Do a reverse image search on their profile photos — they are often stolen.",
         "Be suspicious of anyone who refuses to video chat or always cancels.",
-        "Deployed US military personnel have access to military banking and don't need money wired."
+        "Servicemembers never have to pay for leave, food, medical treatment, or packages, so a request for help with those costs is a scam."
       ],
       "datePublished": "2010-01-01T00:00:00Z",
       "howItWorks": "A scammer builds a fake dating or social media profile, often using photos stolen from a real service member, doctor, or engineer, and reaches out with flattering, attentive messages that quickly escalate into a whirlwind long-distance romance. Because the persona is \"deployed overseas,\" \"on an oil rig,\" or \"on a humanitarian mission,\" they always have a built-in excuse for never video calling or meeting in person, and after weeks or months of relationship-building they introduce a sudden financial emergency and ask the victim to wire money or buy gift cards.",
@@ -170,7 +174,7 @@
         "Profile photos are professionally lit, model-like, or reused across other profiles."
       ],
       "realExamples": [],
-      "source": "Military Consumer (FTC-affiliated), \"Military Consumers and Romance Scams,\" https://www.militaryconsumer.gov/blog/military-consumers-romance-scams",
+      "source": "Military Consumer (FTC-affiliated), \"Military Consumers and Romance Scams,\" https://www.militaryconsumer.gov/blog/military-consumers-romance-scams; FTC, https://consumer.ftc.gov/articles/what-know-about-romance-scams",
       "spreadPlatforms": [
         "Dating Apps",
         "Social Media",
@@ -361,10 +365,11 @@
         "Hang up and call the number on the back of your card, never a number from the text or call itself.",
         "Never share a one-time passcode with anyone, even someone claiming to be your bank.",
         "Banks never ask for your full PIN or password over phone or text.",
-        "Log in directly through your bank's official app or website to check for real alerts."
+        "Log in directly through your bank's official app or website to check for real alerts.",
+        "Never move your money to \"protect\" it because a caller told you to."
       ],
       "datePublished": "2019-01-01T00:00:00Z",
-      "howItWorks": "A text or spoofed phone call appears to come from the victim's real bank, warning of a suspicious charge or login attempt and asking them to \"verify\" their identity. The victim is directed to reply to the text, click a link to a fake bank login page, or stay on the phone with a fake \"fraud department\" representative, who then asks for the debit card number, PIN, or a one-time passcode the bank just sent by text — a code that, once handed over, lets the scammer complete a real transaction or password reset on the victim's actual account.",
+      "howItWorks": "A text or spoofed phone call appears to come from the victim's real bank, warning of a suspicious charge or login attempt and asking them to \"verify\" their identity. The victim is directed to reply to the text, click a link to a fake bank login page, or stay on the phone with a fake \"fraud department\" representative, who then asks for the debit card number, PIN, or a one-time passcode the bank just sent by text — a code that, once handed over, lets the scammer complete a real transaction or password reset on the victim's actual account. Other callers say the victim's savings are at risk and offer to \"protect\" the money by moving it to another account.",
       "redFlags": [
         "An unsolicited text or call about a \"fraud alert\" asking you to confirm account details.",
         "A request for a one-time passcode you just received by text.",
@@ -602,7 +607,7 @@
         "A request to enter a password or one-time code on the linked page."
       ],
       "realExamples": [],
-      "source": "Federal Communications Commission, \"How to Identify and Avoid Package Delivery Scams,\" https://www.fcc.gov/how-identify-and-avoid-package-delivery-scams",
+      "source": "Federal Communications Commission, \"How to Identify and Avoid Package Delivery Scams,\" https://www.fcc.gov/how-identify-and-avoid-package-delivery-scams; FTC (May 2026), https://consumer.ftc.gov/consumer-alerts/2026/05/new-trends-reports-imposter-scams",
       "spreadPlatforms": [
         "Text Messages"
       ],
@@ -648,7 +653,7 @@
       "title": "Fake Antivirus / Scareware Scam",
       "summary": "A pop-up or fake scan result falsely claims your device is riddled with viruses and pressures you to buy bogus security software or call a \"support\" number, which leads straight into a tech support scam.",
       "category": "Tech Scam",
-      "firstReported": "2009-01-01T00:00:00Z",
+      "firstReported": "2008-12-01T00:00:00Z",
       "relatedScams": [
         "Tech Support Pop-Up Scam"
       ],
@@ -666,7 +671,9 @@
         "A prompt to buy security software directly from the pop-up itself.",
         "A phone number displayed to call for \"immediate removal.\""
       ],
-      "realExamples": [],
+      "realExamples": [
+        "The FTC said more than one million people bought programs such as Winfixer, Drive Cleaner, and Antivirus XP after ads showed fake system scans. The software was sold for $40 to $60. A court halted the scheme in December 2008, and one operator agreed to give up $8.2 million."
+      ],
       "source": "Federal Trade Commission, \"Operator of Deceptive 'Scareware' Scheme Will Pay More than $8 Million to Settle FTC Charges,\" https://www.ftc.gov/news-events/news/press-releases/2011/01/operator-deceptive-scareware-scheme-will-pay-more-8-million-settle-ftc-charges",
       "spreadPlatforms": [
         "Fake Websites"
@@ -880,7 +887,7 @@
       "id": "27",
       "slug": "sextortion-scam",
       "title": "Sextortion Scam",
-      "summary": "A scammer coerces or tricks a victim into sharing intimate photos or video, then threatens to release them to friends, family, or publicly unless paid, often escalating demands after the first payment.",
+      "summary": "A scammer coerces or tricks a victim into sharing intimate photos or video, then threatens to release them to friends, family, or publicly unless paid, often escalating demands after the first payment. Kids and teens are frequent targets.",
       "category": "Romance Scam",
       "firstReported": "2015-01-01T00:00:00Z",
       "relatedScams": [
@@ -889,11 +896,13 @@
       "safetyTips": [
         "Stop all contact and payment — paying rarely stops the threats and often increases them.",
         "Report the account to the platform and preserve evidence with screenshots.",
-        "Contact the National Center for Missing & Exploited Children or local law enforcement, especially if a minor is involved.",
-        "Remember you are the victim of a crime, not someone at fault for being deceived."
+        "Report it to the FBI at 1-800-CALL-FBI or tips.fbi.gov, or to local law enforcement. If a minor is involved, also report to the National Center for Missing & Exploited Children at report.cybertip.org.",
+        "Remember you are the victim of a crime, not someone at fault for being deceived.",
+        "Get images taken down for free through takeitdown.ncmec.org (under 18) or StopNCII.org (adults), and avoid companies that charge a fee to help.",
+        "If you are a teen, tell an adult you trust. You are not the one in trouble."
       ],
       "datePublished": "2015-01-01T00:00:00Z",
-      "howItWorks": "A scammer, often posing as an attractive stranger, quickly builds rapport online and convinces the victim to share intimate photos or video, or in some cases records a video call without the victim's knowledge or uses a fabricated image. Once they have the material, the scammer reveals their real intent, threatening to send the images to the victim's friends, family, or employer unless a payment is made, and frequently continues demanding more money even after the first payment is sent.",
+      "howItWorks": "A scammer, often posing as an attractive stranger or as someone the victim's own age, quickly builds rapport online and convinces the victim to share intimate photos or video, or in some cases records a video call without the victim's knowledge or uses a fabricated image. Once they have the material, the scammer reveals their real intent, threatening to send the images to the victim's friends, family, or employer unless a payment is made, and frequently continues demanding more money even after the first payment is sent.",
       "redFlags": [
         "A new online contact pushes quickly toward exchanging intimate photos or video.",
         "A sudden shift from friendly conversation to threats and demands for payment.",
@@ -1145,7 +1154,7 @@
       "id": "35",
       "slug": "fake-job-offer-scam",
       "title": "Fake Job Offer Scam",
-      "summary": "A recruiter offers a remote job with little to no interview, then asks the \"new hire\" to pay for training materials, equipment, or a background check upfront, or to deposit a check and wire back the difference.",
+      "summary": "A recruiter offers a remote job with little to no interview, then asks the \"new hire\" to pay for training, a starter kit, or certifications upfront, or to deposit a check and wire back the difference.",
       "category": "Employment Scam",
       "firstReported": "2012-01-01T00:00:00Z",
       "relatedScams": [
@@ -1158,7 +1167,7 @@
         "Never deposit a check and wire money back to an \"employer.\""
       ],
       "datePublished": "2012-01-01T00:00:00Z",
-      "howItWorks": "A scammer posts an appealing remote job listing or messages candidates directly, offering a position with little to no real interview process. Once \"hired,\" the victim is asked to pay upfront for training materials, equipment, or a background check, or is sent a check to deposit with instructions to use part of it to purchase equipment from a specific vendor and wire back the remainder — with the original check later bouncing and leaving the victim responsible for the full amount and out any money they wired.",
+      "howItWorks": "A scammer posts an appealing remote job listing or messages candidates directly, offering a position with little to no real interview process. Once \"hired,\" the victim is asked to pay upfront for training, a starter kit, or certifications, or is sent a check to deposit with instructions to use part of it to purchase equipment from a specific vendor and wire back the remainder — with the original check later bouncing and leaving the victim responsible for the full amount and out any money they wired.",
       "redFlags": [
         "A job offer arrives with minimal or no real interview.",
         "A request to pay for training, equipment, or a background check upfront.",
@@ -1433,7 +1442,7 @@
       "title": "Fake CAPTCHA \"ClickFix\" Malware Scam",
       "summary": "Scammers plant fake \"I'm not a robot\" CAPTCHA verification screens on compromised or malicious websites that trick visitors into manually running a hidden malicious command, infecting their own device with password- and data-stealing malware.",
       "category": "Tech Scam",
-      "firstReported": "2025-03-01",
+      "firstReported": "2024-03-01",
       "relatedScams": [
         "Tech Support Pop-Up Scam",
         "Fake Antivirus / Scareware Scam",
@@ -1457,10 +1466,10 @@
       ],
       "realExamples": [
         "The FTC issued a June 2026 consumer alert describing reports of fake CAPTCHA phishing pages that trick users into installing malware on their own devices",
-        "Security researchers and malware removal forums have documented widespread 'Fake Captcha (WIN+R, Ctrl+V, Enter)' incidents tied to infostealer malware such as Lumma Stealer",
-        "Security vendors have tracked and named this attack pattern 'ClickFix,' describing clipboard-hijacking campaigns that silently copy malicious commands to a victim's clipboard when they click a fake verification button"
+        "In September 2024 Sophos found a campaign that used fake CAPTCHA sites to get people to paste a command into Windows. The command installed Lumma Stealer, which steals information.",
+        "Proofpoint tracks this technique as \"ClickFix\" and saw early versions of it in March 2024. Later campaigns used a fake \"Verify You Are Human\" check."
       ],
-      "source": "FTC Consumer Advice, \"How to spot a CAPTCHA scam,\" June 8, 2026, https://consumer.ftc.gov/consumer-alerts/2026/06/how-spot-captcha-scam",
+      "source": "FTC Consumer Advice, \"How to spot a CAPTCHA scam,\" June 8, 2026, https://consumer.ftc.gov/consumer-alerts/2026/06/how-spot-captcha-scam; Sophos, https://www.sophos.com/en-us/blog/lumma-stealer-coming-and-going; Proofpoint, https://www.proofpoint.com/us/blog/threat-insight/security-brief-clickfix-social-engineering-technique-floods-threat-landscape; Splunk, https://splunk.com/en_us/blog/security/unveiling-fake-captcha-clickfix-attacks.html",
       "spreadPlatforms": [
         "Compromised Websites",
         "Phishing Emails",
