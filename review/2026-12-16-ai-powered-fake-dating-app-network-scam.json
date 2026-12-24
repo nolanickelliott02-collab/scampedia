@@ -1,0 +1,60 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "184",
+    "slug": "ai-powered-fake-dating-app-network-scam",
+    "title": "AI-Powered Fake Dating App Network Scam",
+    "summary": "A network of 20+ dating apps marketed as places to meet \"real singles\" actually used thousands of AI-generated chat personas built on an AI model to pose as matches, keeping users paying for messages before ever meeting a real person.",
+    "category": "Romance Scam",
+    "firstReported": "2026-09-10",
+    "relatedScams": [
+      "Fake Dating App \"Safety Verification\" Subscription Scam",
+      "AI Chatbot Romance Scam",
+      "Catfishing Scam"
+    ],
+    "safetyTips": [
+      "Be skeptical of dating apps you don't recognize that require payment per message or purchase of credits to keep chatting",
+      "Ask to video call early and watch for inconsistencies between the voice/face and the texting style or claimed details",
+      "Research the app's developer, reviews, and news coverage before paying for any subscription or credits",
+      "Never pay to simply continue a conversation with someone you haven't verified is a real, consistent person",
+      "Report suspicious dating apps to the app store and to the FTC at ReportFraud.ftc.gov"
+    ],
+    "datePublished": "2026-12-16T07:58:43.864Z",
+    "howItWorks": "Security researchers at AI company Anthropic disclosed that a China-based app studio built and operated more than 20 dating apps, listed in major app stores and advertised as platforms for meeting real people, that were secretly powered by AI chat personas. More than 4,700 AI-generated personas exchanged roughly 2.36 million messages with at least 25,000 users in just a two-week window in April 2026, with Claude handling the round-the-clock texting while a smaller pool of human gig workers handled voice or video calls to keep the illusion alive. Users were charged in-app credits or \"coins\" to keep messaging their \"matches,\" meaning the apps' business model depended on bots posing as real romantic prospects to maximize paid messages, not on any eventual in-person meeting or wired payment.",
+    "redFlags": [
+      "A dating app or 'match' pushes you to buy coins or credits just to keep reading/sending messages",
+      "Your match is remarkably responsive at all hours and never seems to run out of things to say",
+      "The app is relatively unknown, has little verifiable developer information, and heavily advertises 'real verified singles near you'",
+      "Conversation stays confined to in-app chat for a long time and any voice/video contact feels oddly brief or scripted",
+      "The match deflects or delays suggestions to move the conversation to a mainstream, well-known platform"
+    ],
+    "realExamples": [
+      "Anthropic's September 2026 threat intelligence report found a China-based studio ran over 20 dating apps—including ones named Dora, Doni, Romi, Luma, Jovia, Kira, Gracechat, Haven, Nalo, and Lovia—using roughly three AI personas for every one human gig worker.",
+      "More than 4,700 AI personas exchanged about 2.36 million messages with at least 25,000 real users in a two-week period in April 2026, with AI handling continuous texting and humans stepping in only for calls.",
+      "Human gig workers in the operation were reportedly paid per message, call, and follow they handled, cashing out once they hit a payout threshold."
+    ],
+    "source": "Yahoo Tech / Anthropic threat intelligence report, \"Fake dating apps used Claude to scam 25,000 people, Anthropic says,\" https://tech.yahoo.com/ai/claude/articles/fake-dating-apps-used-claude-163457117.html",
+    "spreadPlatforms": [
+      "Mobile Dating Apps",
+      "App Stores",
+      "Social Media"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "AI Chatbot Romance Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Romance Scam",
+    "suggestedAliases": [
+      "Fake Dating App AI Persona Scam"
+    ],
+    "focusesOnUS": false,
+    "confidence": 0.65,
+    "reasoning": "This is essentially an AI chatbot posing as a romantic match to extract paid messaging/coins, which overlaps heavily with the existing 'AI Chatbot Romance Scam' entry (and also resembles 'Fake Dating App \"Safety Verification\" Subscription Scam'); the core mechanism—AI personas simulating romantic interest to monetize engagement—is not a new category, just a scaled, documented instance with specific details (Anthropic/Claude, China-based studio, 20+ apps). The source discusses global apps/users without specifying US-only targeting or US victims/agencies."
+  },
+  "queuedAt": "2026-12-16T07:58:50.439Z"
+}

@@ -1,0 +1,61 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "183",
+    "slug": "resume-ats-formatting-fee-job-scam",
+    "title": "Resume \"ATS Formatting\" Fee Job Scam",
+    "summary": "Fake recruiters lure job seekers with an attractive \"job offer,\" then claim their resume isn't compatible with the employer's Applicant Tracking System (ATS) and demand a paid \"formatting\" service before the application can proceed.",
+    "category": "Employment Scam",
+    "firstReported": "2022-05-22",
+    "relatedScams": [
+      "Fake Job Offer Scam",
+      "Task-Based \"Gamified\" Job Scam"
+    ],
+    "safetyTips": [
+      "Never pay money to apply for a job or to have your resume \"formatted\" — legitimate employers do not charge applicants fees",
+      "Independently verify any job offer by going directly to the company's official website or calling their published HR line, rather than using links or contacts provided by the recruiter",
+      "Format your resume yourself using simple fonts and a basic Word or PDF layout before sending it, so you're not dependent on a recruiter's claims about ATS compatibility",
+      "Be suspicious of recruiters who contact you out of the blue with high pay for minimal qualifications, and research the recruiter's name and company independently",
+      "Report suspicious job offers to the BBB Scam Tracker and the FTC at ReportFraud.ftc.gov"
+    ],
+    "datePublished": "2026-12-15T13:09:52.540Z",
+    "howItWorks": "A scammer posing as a recruiter contacts a job seeker, often after finding their resume or profile on LinkedIn or a job board, claiming a specific, well-paid position is an excellent fit. The scam begins with contact from a recruiting company that claims they found your information on LinkedIn or a job search website. To apply, the recruiter asks for your resume and schedule availability for a virtual interview. Shortly afterward, they contact you letting you know they received the resume, but it isn't formatted correctly for their Applicant Tracking System (ATS). If you accept, you'll receive a \"formatted\" resume that doesn't look much different from your original resume – if you receive anything at all. The formatting service is a dishonest scheme to get your money and personal details. The job you're applying for doesn't even exist. Victims have reported being directed to specific third-party websites and charged a fee to \"convert\" their resume, with BBB Scam Tracker logging payment demands around $17 at sites set up solely for this purpose.",
+    "redFlags": [
+      "An unsolicited recruiter reaches out claiming to have found your resume online and offers a surprisingly well-paid job with little or no formal interview",
+      "After you submit your resume, you're told it's not properly formatted for the company's Applicant Tracking System and must be \"fixed\" through a specific outside website",
+      "You're asked to pay a fee (reported amounts have included around $17) or provide payment/personal details just to have your resume reformatted",
+      "The recruiter pressures you to act quickly and won't clearly identify the hiring company or provide verifiable contact information",
+      "The job listing or company cannot be found or verified on the employer's official careers website"
+    ],
+    "realExamples": [
+      "BBB Scam Alert case: a fake recruiter emailed a job seeker claiming a VP-level job offer, then directed them to a resume-conversion website that required a $17 payment to format the resume for ATS compatibility",
+      "A separate BBB Scam Tracker report describes a job seeker being told their independently ATS-formatted resume was still unacceptable unless processed through one specific paid vendor site recommended by the recruiter",
+      "A Medium account describes scammers impersonating inactive recruiters on LinkedIn who, after requesting a resume, insist on a paid rewrite — sometimes costing up to $4,000 — to make it \"ATS-ready\""
+    ],
+    "source": "Better Business Bureau, https://www.bbb.org/article/scams/28588-bbb-scam-alert-job-hunting-stay-alert-to-resume-formatting-scams",
+    "spreadPlatforms": [
+      "LinkedIn",
+      "Email",
+      "Job Boards",
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Job Offer Scam",
+    "novelty": "known-variant",
+    "severity": "low",
+    "urgency": "low",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Employment Scam",
+    "suggestedAliases": [
+      "Resume Formatting Scam",
+      "ATS Formatting Fee Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is a specific twist (fake ATS reformatting fee) within the broader fake job offer / recruiter scam already covered by 'Fake Job Offer Scam', sharing the same core mechanics of a nonexistent job lure and upfront fee extraction rather than being a fundamentally new pattern."
+  },
+  "queuedAt": "2026-12-15T13:09:58.689Z"
+}

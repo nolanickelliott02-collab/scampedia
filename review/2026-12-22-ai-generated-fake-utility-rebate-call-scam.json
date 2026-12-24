@@ -1,0 +1,60 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "196",
+    "slug": "ai-generated-fake-utility-rebate-call-scam",
+    "title": "AI-Generated Fake Utility Rebate Call Scam",
+    "summary": "Scammers use AI-generated voices that sound like a utility company representative to call, text, or email customers with a too-good-to-be-true offer of a cash energy rebate and a free air conditioner, pressuring them to call back immediately and hand over personal and payment information.",
+    "category": "AI Scam",
+    "firstReported": "2026-05-17",
+    "relatedScams": [
+      "Utility Company Shutoff Scam",
+      "AI Voice Clone Scam",
+      "Tariff Rebate / \"Tariff Dividend\" Check Scam"
+    ],
+    "safetyTips": [
+      "Never call back a number provided in an unsolicited rebate message; instead look up your utility's number on your bill or official website",
+      "Remember that legitimate utilities do not demand instant payment via gift cards, Zelle, or Cash App over the phone",
+      "Check your utility's official programs page directly to confirm whether a rebate or discount program is real before giving any information",
+      "Hang up on calls that create urgency with phrases like \"last notice\" or threaten immediate loss of a benefit",
+      "Report suspicious calls, texts, or emails directly to your utility company's fraud reporting channel and to the FTC"
+    ],
+    "datePublished": "2026-12-22T21:45:57.941Z",
+    "howItWorks": "Fraudsters place AI-synthesized voice calls (and matching texts or emails) impersonating a real electric utility, such as Florida Power & Light. The message claims the customer's home has been flagged for an \"energy compliance review\" and that they qualify for a large rebate and a free air conditioner, but must act immediately. One documented script states: \"Your home has been flagged for an energy compliance review. As a result, you may be eligible to receive up to $4,000 in energy rebates and get an air-conditioner at no cost\" The AI voice often addresses the victim by name and frames the offer as a final notice, and the company has said in one version, the message gives a number to call back, addresses the recipient by first name, and describes the offer as the \"last notice\" to claim the benefits Victims who call the number back are asked to provide account details, Social Security or payment information, or are pushed toward instant payment apps; the company has noted that common red flags include asking for payment via Zelle or Cash App, demanding an immediate response, or claiming a customer is \"out of compliance\" with unfamiliar power rules The scam blends a real rebate program the utility does legitimately offer with fabricated urgency to make the pitch believable, and it reaches victims through phone, text, and email alike.",
+    "redFlags": [
+      "An unsolicited call, text, or email offering a large cash rebate (e.g., up to $4,000) and a free appliance like an air conditioner",
+      "Claims that your home has been \"flagged\" for an energy compliance review or that you are suddenly \"out of compliance\" with unfamiliar rules",
+      "Pressure to call back immediately or lose the offer, described as a \"last notice\"",
+      "Requests to pay or verify identity using Zelle, Cash App, or other instant payment apps",
+      "A voice that sounds slightly too smooth, generic, or oddly paced, which can indicate an AI-generated recording"
+    ],
+    "realExamples": [
+      "Florida Power & Light issued a public warning after AI-generated calls circulated telling customers their homes had been \"flagged for an energy compliance review\" and offering up to $4,000 in rebates plus a free air conditioner",
+      "FPL's communications manager said scams offering immediate rebates or threatening immediate payment to avoid disconnection are especially targeted at older customers",
+      "An earlier wave of the same scam reported in May 2026 offered victims up to $3,000 in rebates and a free air conditioner if they called back immediately"
+    ],
+    "source": "NBC6 Miami, https://www.nbcmiami.com/news/local/ai-generated-scam-calls-are-targeting-utility-customers/3831677/",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Text Messages",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "AI Scam",
+    "suggestedAliases": [
+      "Fake Utility Rebate Compliance Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This combines elements of existing 'Utility Company Shutoff Scam' and general AI voice cloning, but the specific hook (AI-generated rebate/free AC 'energy compliance review' offer rather than shutoff threat) and reliance on FPL's documented script is a distinct enough variant to merit its own entry, though it overlaps conceptually with Utility Company Shutoff Scam and AI Voice Clone Scam. The source is a credible local news outlet citing FPL directly, with no reported loss figures given, suggesting medium severity/urgency."
+  },
+  "queuedAt": "2026-12-22T21:46:04.931Z"
+}

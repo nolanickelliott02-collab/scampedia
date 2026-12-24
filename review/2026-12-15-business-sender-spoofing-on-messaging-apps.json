@@ -1,0 +1,56 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "183",
+    "slug": "business-sender-spoofing-on-messaging-apps",
+    "title": "Business Sender Spoofing on Messaging Apps",
+    "summary": "Scammers use forged business paperwork to create fake, seemingly-verified company profiles on messaging apps, then send urgent texts about \"bank credits\" or unpaid tolls containing malicious QR codes that install keylogging software.",
+    "category": "Phone Scam",
+    "firstReported": "2026-12-10",
+    "relatedScams": [
+      "Fake Toll Road Text Scam",
+      "Fake CAPTCHA \"ClickFix\" Malware Scam",
+      "QR Code Scam"
+    ],
+    "safetyTips": [
+      "Never scan a QR code from an unexpected text, even if it appears to come from a verified-looking business account, since legitimate banks and carriers will never ask you to scan a code to \"secure\" your account",
+      "Remember that even business accounts on messaging apps can be compromised or faked with forged paperwork, so verification badges alone aren't proof of legitimacy",
+      "Go directly to your bank's or toll agency's official app or website to check your account rather than clicking any link or code in an unsolicited message",
+      "Use built-in scam detection tools on your phone and messaging app, which can flag suspicious links and messages in real time"
+    ],
+    "datePublished": "2026-12-15T13:07:34.063Z",
+    "howItWorks": "Fraud rings submit forged incorporation or verification paperwork to messaging platforms in order to stand up fake company profiles that appear to be legitimate, recognized businesses (such as banks or toll agencies). Posing as these spoofed businesses, they blast out urgent texts claiming the recipient has an unpaid toll fee or an incoming \"bank credit,\" pushing the victim to scan an attached QR code to resolve the issue. Scanning the code secretly installs hidden software that logs every keystroke the victim types afterward; a scammer monitoring the compromised device in real time can then pop up fake bank login or verification screens to harvest credentials and one-time codes as the victim enters them.",
+    "redFlags": [
+      "An unexpected text from a \"business\" account urging you to scan a QR code to fix a toll bill or claim a bank credit",
+      "Urgency language demanding immediate action to avoid a fee or to receive money",
+      "A request to scan a QR code rather than log in directly through your bank's or toll agency's official app or website",
+      "A business sender profile on a messaging app that you don't recall ever contacting first"
+    ],
+    "realExamples": [
+      "Google's December 2026 fraud and scams advisory describes scammers using forged paperwork to create fake company profiles on messaging apps that then send urgent texts about \"bank credits\" or unpaid toll fees with malicious QR codes attached.",
+      "In June 2026, Google joined U.S. federal law enforcement and telecom partners in a civil lawsuit against a phishing network known as \"Outsider,\" an action Google says shut down thousands of scam websites and cut related messaging scam exposure by over 40%."
+    ],
+    "source": "Google - https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/",
+    "spreadPlatforms": [
+      "Text Messages",
+      "Messaging Apps"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Tech Scam",
+    "suggestedAliases": [
+      "Business Spoofing"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This describes a specific technique—forging business verification paperwork on messaging platforms to create trusted fake company profiles that then send malicious QR codes installing keylogging malware—which is a more specific and distinct mechanism than the general 'QR Code Scam' or 'Fake Toll Road Text Scam' entries, combining business identity spoofing with keylogging/credential harvesting. It overlaps conceptually with existing QR Code Scam and Fake Toll Road Text Scam entries but the forged-business-verification angle and real-time keylogging overlay is a distinguishing twist worth flagging as a known-variant rather than fully novel."
+  },
+  "queuedAt": "2026-12-15T13:07:42.836Z"
+}

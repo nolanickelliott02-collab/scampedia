@@ -1,6 +1,6 @@
 {
-  "version": 151,
-  "lastUpdated": "2026-12-14T10:40:38.553Z",
+  "version": 165,
+  "lastUpdated": "2026-12-24T03:10:14.258Z",
   "reports": [
     {
       "id": "1",
@@ -7049,6 +7049,549 @@
         "Mail",
         "Social Media",
         "Messaging Apps"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "183",
+      "slug": "ai-shopping-agent-fake-store-scam",
+      "title": "AI Shopping Agent Fake Store Scam",
+      "summary": "Scammers are using generative AI to rapidly clone legitimate retailers' online stores, and the AI shopping agents/chatbots millions of holiday shoppers now rely on to find deals and even complete purchases often can't tell the fakes from the real sites.",
+      "category": "Shopping Scam",
+      "firstReported": "2026-11-27",
+      "relatedScams": [
+        "Fake Online Store Scam"
+      ],
+      "safetyTips": [
+        "Manually verify a store's web address against the brand's official site before buying, even if an AI assistant recommended it",
+        "Don't let AI shopping agents complete purchases fully autonomously without reviewing the final checkout URL and merchant details yourself",
+        "Check for a working corporate phone number, physical address, and reviews on BBB or ScamAdviser before entering payment information",
+        "Be extra skeptical of steep discounts on popular brands surfaced through AI search results or chatbot answers"
+      ],
+      "datePublished": "2026-12-15T13:10:47.097Z",
+      "howItWorks": "Fraudsters use generative AI tools to quickly build convincing copycat e-commerce sites that duplicate a real brand's logo, marketing language, product images, and descriptions, using a look-alike web address such as \"us-stussy.com\" instead of the real \"stussy.com\". When shoppers ask AI assistants like ChatGPT, Gemini, or Perplexity where to buy a specific brand, or let an AI shopping agent search for deals and complete checkout automatically, the bots frequently cannot distinguish the fake storefronts from legitimate ones and steer shoppers (or their AI agents) straight to the scam sites.",
+      "redFlags": [
+        "Web address that looks almost right but has extra words or misspellings compared to the brand's real site",
+        "Site lacks a corporate phone number or physical address",
+        "Prices that are too good to be true",
+        "Third-party warnings about the site on ScamAdviser or from the BBB",
+        "The store was recommended by an AI chatbot or AI shopping agent rather than found directly on the brand's known website"
+      ],
+      "realExamples": [
+        "Spokeo, a data aggregation firm, identified 65 distinct online stores mimicking the legitimate sites of 60 brand names as of November 15, including UGG, L.L.Bean, Converse, and Stella McCartney",
+        "A fake store used the address 'us-stussy.com' to imitate the real brand site 'stussy.com', with Perplexity mistakenly identifying it as the brand's official website",
+        "Podqi, a firm tracking intellectual property infringement, tested AI tools including ChatGPT, Gemini, and Perplexity on where to buy specific brands online and found more than 18% of the AI-generated responses relied on fraudulent, infringing, or invalid websites"
+      ],
+      "source": "CBS News, https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/",
+      "spreadPlatforms": [
+        "AI Chatbots",
+        "Online Shopping Platforms",
+        "Search Engines",
+        "Social Media"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "184",
+      "slug": "hhs-oig-telephone-number-spoofing-scam",
+      "title": "HHS-OIG Telephone Number Spoofing Scam",
+      "summary": "Scammers spoof the caller ID of the real U.S. Department of Health and Human Services Office of Inspector General (HHS-OIG) hotline and other HHS numbers, posing as federal officials to pressure people into handing over personal and financial information.",
+      "category": "Government Scam",
+      "firstReported": "2026-12-10",
+      "relatedScams": [
+        "CFPB Imposter Scam",
+        "Phantom Debt Collector Scam",
+        "Government Grant Scam"
+      ],
+      "safetyTips": [
+        "Never give out or confirm Social Security numbers, dates of birth, credit card information, driver's license numbers, bank account information, or mother's maiden name to someone who calls you, even if caller ID looks legitimate",
+        "Do not verify your name or any other personal information to an unknown caller",
+        "Remain vigilant, protect your personal information, and guard against providing personal information during calls that purport to be from HHS-OIG telephone numbers",
+        "If you believe you've been targeted, report it to the HHS-OIG Hotline at 1-800-HHS-TIPS (1-800-447-8477) or online, or file a complaint with the FTC at 1-877-FTC-HELP (1-877-382-4357)"
+      ],
+      "datePublished": "2026-12-16T10:18:55.150Z",
+      "howItWorks": "Fraudsters use caller-ID spoofing technology to make their calls appear to come from legitimate, publicly listed HHS-OIG telephone numbers, including the agency's own fraud hotline. Posing as HHS-OIG employees, they use various tactics to obtain or verify a victim's personal information, such as Social Security numbers, dates of birth, and bank account information. Once obtained, criminals use this information to steal money directly from victims' accounts or to commit other fraudulent activity.",
+      "redFlags": [
+        "Caller ID shows an official HHS-OIG or other HHS phone number but the caller asks for personal or financial information",
+        "The caller uses various tactics to try to obtain or verify your personal information over the phone",
+        "You are pressured to confirm your Social Security number, date of birth, or bank details to an unsolicited caller"
+      ],
+      "realExamples": [
+        "HHS-OIG confirmed its official telephone numbers, including its fraud hotline, were used as part of a nationwide telephone spoofing scam where callers represented themselves as HHS-OIG employees and altered caller ID to appear as if the call came from HHS-OIG phone numbers found on its public website"
+      ],
+      "source": "U.S. Department of Health and Human Services, Office of Inspector General: https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-hhs-oig-telephone-numbers-used-scam/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Robocalls"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "185",
+      "slug": "offer-in-compromise-oic-mill-tax-debt-relief-scam",
+      "title": "Offer in Compromise (OIC) Mill Tax Debt Relief Scam",
+      "summary": "So-called \"OIC mills\" use aggressive or misleading marketing about the Offer in Compromise program, overpromising results and charging high fees to struggling taxpayers who don't qualify.",
+      "category": "Government Scam",
+      "firstReported": "2026-03-05",
+      "relatedScams": [
+        "Foreclosure Relief / Mortgage Rescue Scam"
+      ],
+      "safetyTips": [
+        "Use the IRS's free Offer in Compromise Pre-Qualifier Tool to check eligibility yourself before paying anyone",
+        "Remember the OIC application itself only requires a $205 fee (often waived for low-income taxpayers) plus an initial payment",
+        "If you want help, use a licensed enrolled agent or a reputable accountant in your area rather than relying on aggressive marketing",
+        "Check OIC eligibility using free IRS tools to avoid high-pressure sales tactics"
+      ],
+      "datePublished": "2026-12-16T10:21:58.847Z",
+      "howItWorks": "The IRS's legitimate Offer in Compromise (OIC) program lets certain eligible taxpayers settle tax debt for less than the full amount owed when they can't pay in full or doing so would cause financial hardship, for an application fee of $205 plus an initial payment (waived for qualifying low-income taxpayers). \"OIC mills\" are companies that exploit this real program: they use aggressive or misleading marketing schemes that often overpromise results, then sign up taxpayers — including many who don't qualify — and charge high fees using high-pressure sales tactics. Taxpayers can check their own eligibility using free IRS tools, such as the Offer in Compromise Pre-Qualifier Tool, to avoid falling for these high-pressure sales tactics.",
+      "redFlags": [
+        "Aggressive or misleading marketing about settling IRS tax debt through an Offer in Compromise",
+        "High-pressure sales tactics",
+        "A company charges high fees to taxpayers who don't qualify for an Offer in Compromise",
+        "A company urges you to apply for an Offer in Compromise without you first checking your eligibility using free IRS tools"
+      ],
+      "realExamples": [
+        "The IRS added \"aggressive or misleading Offer in Compromise marketing\" (\"OIC mills\") as item #12 on its 2026 Dirty Dozen list of tax scams, warning that OIC mills often overpromise results and charge high fees to taxpayers who don't qualify for an OIC."
+      ],
+      "source": "IRS, \"Eligible taxpayers may be able to resolve tax debt through an offer in compromise\" and \"Dirty Dozen tax scams for 2026\" — https://www.irs.gov/newsroom/eligible-taxpayers-may-be-able-to-resolve-tax-debt-through-an-offer-in-compromise ; https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats",
+      "spreadPlatforms": [
+        "Television Ads",
+        "Radio Ads",
+        "Direct Mail",
+        "Telemarketing"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "186",
+      "slug": "traveling-asphalt-driveway-paving-scam",
+      "title": "Traveling Asphalt Driveway Paving Scam",
+      "summary": "Unlicensed, out-of-state paving crews show up unannounced claiming they have \"leftover asphalt\" from a nearby job and offer homeowners a cut-rate driveway resurfacing, then switch materials, balloon the price, or demand thousands in cash once the work is already done.",
+      "category": "Shopping Scam",
+      "firstReported": "2004-01-05",
+      "relatedScams": [
+        "Disaster Recovery Contractor Scam",
+        "Rogue Mover \"Hostage Load\" Scam",
+        "Solar / Clean Energy Home Improvement Scam"
+      ],
+      "safetyTips": [
+        "Never agree to same-day paving or driveway work from an unsolicited crew; always get multiple written quotes from established local, licensed contractors first",
+        "Verify the company's license, insurance, and local address with your state contractor licensing board or attorney general's office before any money changes hands",
+        "Get the full price in writing before work starts, and refuse to let a crew expand the scope of work beyond what was agreed",
+        "If pressured or threatened after work has begun, call local law enforcement immediately rather than paying on the spot",
+        "Warn elderly relatives and neighbors specifically, since crews are reported to deliberately target rural homeowners with gravel driveways and older residents living alone"
+      ],
+      "datePublished": "2026-12-16T23:19:18.447Z",
+      "howItWorks": "A crew of workers, often in trucks with out-of-state plates, knocks on a homeowner's door or pulls into the driveway unsolicited, claiming their paving company just finished a job \"down the road\" and has surplus asphalt or gravel they can use at a steep discount if the homeowner agrees right away. Victims are quoted a small, vague price (sometimes \"per foot\" rather than per square foot) for a minor patch job, but the crew then paves the entire driveway or delivers a different, inferior material than promised, and once the job is finished, demands a dramatically higher final bill, pressuring them to pay immediately. The material used is typically cheap, poorly mixed, or just a thin topcoat over existing gravel, so it fails within months, but by then the crew has already moved on to the next town or state.",
+      "redFlags": [
+        "Workers show up unannounced claiming to have \"leftover\" or \"extra\" asphalt from a nearby job",
+        "High-pressure demand to sign or start work the same day, with no written contract",
+        "Vague pricing (e.g., quoted \"per foot\" instead of per square foot) that balloons dramatically once work begins or is finished",
+        "Out-of-state license plates, no local business address, no proof of license or insurance",
+        "Insistence on full payment immediately after the job is done"
+      ],
+      "realExamples": [
+        "In November 2026, Avoyelles Today reported that traveling asphalt crews had been seen in the Simmesport, Louisiana area the week before, and warned residents to watch for them.",
+        "The same report noted earlier warnings about these crews from the Iowa Attorney General in October 2025 and the Stone County, Mississippi Sheriff's Department in November 2025."
+      ],
+      "source": "Avoyelles Today, https://www.avoyellestoday.com/scam-alert-asphalt-scammers-last-seen-in-simmesport-keep-an-eye-out/",
+      "spreadPlatforms": [
+        "Door-to-Door Solicitation",
+        "In-Person/Driveway Approach",
+        "Word of Mouth",
+        "Local News and Sheriff Alerts"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "187",
+      "slug": "pdf-attachment-mobile-mishing-scam",
+      "title": "PDF Attachment Mobile \"Mishing\" Scam",
+      "summary": "Scammers are now texting malicious PDF files instead of plain links, disguising them as toll bills, delivery notices, or payment invoices so the hidden phishing link slips past phone security scanners.",
+      "category": "Tech Scam",
+      "firstReported": "2025-01-27",
+      "relatedScams": [
+        "Fake Toll Road Text Scam",
+        "Package Delivery Text Scam"
+      ],
+      "safetyTips": [
+        "Never open a PDF attachment texted from an unknown or unexpected number, even if it references a toll, delivery, or payment account",
+        "Go directly to the official EZDriveMA, USPS, or PayPal app or website instead of tapping any button or link inside a texted PDF",
+        "Don't call a 'support' number printed in a texted PDF; use the number on the company's official website or app",
+        "Keep mobile security/threat-detection apps updated, since this technique is built to evade older link-scanning tools",
+        "Forward suspicious texts to 7726 (SPAM) and delete them without opening attachments"
+      ],
+      "datePublished": "2026-12-17T20:56:08.725Z",
+      "howItWorks": "Instead of the usual text message with a suspicious link, victims receive an SMS or MMS with a PDF file attached that looks like an official notice — a USPS delivery alert, an EZDriveMA toll bill, or a PayPal cryptocurrency invoice. The PDF contains a \"Click Update\" or \"Pay Now\" button, but researchers at Zimperium's zLabs found the clickable link is hidden inside the PDF's underlying code using unconventional formatting (such as burying the URL inside a compressed stream or behind a graphical overlay) instead of the standard tag that most mobile security tools scan for, letting it slip past detection. Tapping the button redirects to a convincing fake site that harvests names, addresses, logins, or card numbers; in one PayPal-themed version, the PDF also gives a fake support phone number, so the victim ends up talking to a scammer posing as support. Because PDFs feel official, are common in business communication, and aren't scanned for links the way raw text messages are, this format bypasses many email gateways, network filters, and mobile security apps, and attackers can spin up thousands of new phishing domains to outrun blocklists.",
+      "redFlags": [
+        "An unsolicited text arrives with a PDF file attached rather than just a plain link",
+        "The PDF urges you to tap a 'Click Update' or 'Pay Now' button to resolve an unpaid toll, delivery, or invoice",
+        "The sender's number is a random long number or VoIP line, not an official toll agency or company short code",
+        "The PDF lists a 'support' number to call about a charge you don't recognize",
+        "The link in the PDF only appears when you tap the button, never as plain visible text"
+      ],
+      "realExamples": [
+        "Zimperium zLabs found over 20 malicious PDF variants and 630 fake USPS phishing pages in a January 2025 campaign that hid phishing links inside PDF files using a previously unseen obfuscation method",
+        "In a December 2025 report, Zimperium identified a campaign spoofing Massachusetts' EZDriveMA toll system with texted PDF attachments, in which attackers created about 2,145 new domains between February and April",
+        "A parallel campaign detailed in the same December 2025 report impersonated PayPal with a fake cryptocurrency invoice PDF that combined a link with a fake support phone number"
+      ],
+      "source": "Zimperium zLabs, \"PDF Phishing: The Hidden Mobile Threat\" https://zimperium.com/blog/pdf-phishing-the-hidden-mobile-threat; Zimperium zLabs, \"Hidden in Plain Sight: PDF Mishing Attack\" https://www.zimperium.com/blog/hidden-in-plain-sight-pdf-mishing-attack",
+      "spreadPlatforms": [
+        "Text Messages",
+        "MMS"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "188",
+      "slug": "fake-courier-proof-of-delivery-tracking-scam",
+      "title": "Fake Courier \"Proof of Delivery\" Tracking Scam",
+      "summary": "Fake online stores now pay a network of bogus shipping companies to generate fake tracking numbers and \"delivered\" histories, so they can collect payment and defeat credit-card chargebacks even though nothing was ever shipped.",
+      "category": "Shopping Scam",
+      "firstReported": "2026-12-03",
+      "relatedScams": [
+        "Fake Online Store Scam",
+        "Online Marketplace Buyer Scam"
+      ],
+      "safetyTips": [
+        "Buy from retailers you know, typing their web address directly or using their official app instead of clicking ads or search links",
+        "Look up unfamiliar courier/shipping brand names before trusting a tracking number they provide",
+        "Save screenshots of the order, listing, and tracking page in case you need to dispute the charge",
+        "If an item never arrives despite a 'delivered' tracking status, dispute the charge with your card issuer and explain specifically why you believe the tracking record is fake",
+        "Report suspicious online stores and fake tracking numbers to the BBB Scam Tracker and the FTC at ReportFraud.ftc.gov"
+      ],
+      "datePublished": "2026-12-17T20:58:04.949Z",
+      "howItWorks": "Scam shops that take your money and never ship anything have started outsourcing the \"proof\" part of their fraud. Researchers identified a network of dozens of fake courier companies that sell scam shops fabricated tracking numbers and pre-written, multi-step delivery histories for parcels that were never actually sent. The fake tracking numbers are built to appear on legitimate package-tracking aggregator sites so they look real to both the shopper and the shopper's bank or payment provider. When the buyer never receives the item and disputes the charge, the scam shop submits the bogus \"delivered\" tracking record to the payment processor as proof of delivery, which can make it harder for the victim to win a chargeback. One investigation found the main platform behind this network was generating thousands of fake shipment updates per day, and a separate review of online shopping scam complaints found roughly 1 in 10 mentioned fake tracking information.",
+      "redFlags": [
+        "A brand-new or heavily discounted online store you've never heard of, often found through a social media ad or search result rather than the retailer's real site",
+        "A tracking number from an unfamiliar courier brand that you can't verify independently",
+        "Tracking status updates that appear all at once or were time-stamped before you even completed your purchase",
+        "Shipment shows as 'delivered' on a date you know you never received anything",
+        "Seller pressures fast payment but is slow or unreachable when you ask about order status"
+      ],
+      "realExamples": [
+        "NordVPN's Threat Intelligence team identified a network of 54 fake courier companies that sell fabricated tracking numbers and parcel journeys to online scam shops",
+        "One analysis found the main platform behind the fake-courier network generated an estimated 3,000 to 4,000 fake shipment updates per day",
+        "A review of roughly 121,000 online shopping scam reports submitted to the BBB found about 1 in 10 mentioned fake tracking information"
+      ],
+      "source": "AOL (via NordVPN research), https://www.aol.com/articles/fake-online-stores-using-bogus-210124000.html",
+      "spreadPlatforms": [
+        "Social Media Ads",
+        "Fake Retail Websites",
+        "Search Engines",
+        "AI Shopping Assistants"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "189",
+      "slug": "fake-holiday-party-e-vite-phishing-scam",
+      "title": "Fake Party E-Vite Phishing Scam",
+      "summary": "Scammers send unexpected \"you're invited\" emails and texts mimicking Evite, Paperless Post, or Punchbowl to trick recipients into handing over their email password or login credentials, hijacking the account and relaunching the scam on the victim's own contacts.",
+      "category": "Tech Scam",
+      "firstReported": "2026-05-26",
+      "relatedScams": [
+        "Phishing Email Scam",
+        "Calendar Invite Phishing Scam",
+        "Social Media Account Takeover Scam"
+      ],
+      "safetyTips": [
+        "Be wary of anything that asks you to download an attachment or log in/register just to reply to an invitation",
+        "Hover over the URL and never put in information if the link doesn't seem right",
+        "Check the sender's email address, which is the most reliable indicator of whether an invite is real",
+        "Contact the invitation company directly through their listed email contact to ask if an invite is a scam",
+        "Keep security software up to date, use two-factor authentication, and act quickly if you think you've been scammed"
+      ],
+      "datePublished": "2026-12-18T20:53:49.197Z",
+      "howItWorks": "The scam arrives as an email or text styled like a real online party invitation from well-known invitation platforms like Evite or Paperless Post, sometimes appearing to come from someone the recipient knows, such as a classmate. Clicking the invitation link leads to a fake login page, such as one mimicking Gmail, that asks the recipient to share login credentials before showing the event details. This is a scammer trying to steal or reset the victim's account information. If scammers get in, they might take over the victim's email account and send the same scam to the victim's contacts, spreading it further. In some cases, victims who entered their password and completed multi-factor authentication on the fake page later found scammers had used that information to access other accounts, such as their bank account.",
+      "redFlags": [
+        "An invitation asks you to download an attachment",
+        "An invitation asks you to log in or register to do something basic like reply or RSVP",
+        "An image in the invitation won't load, logos are the wrong size, or text does not align",
+        "The invitation's URL doesn't seem right when you hover over or examine it closely"
+      ],
+      "realExamples": [
+        "Alyssa Williamson received an email from a college classmate that looked like an alumni event invitation; clicking the link opened a Gmail login page, and after entering her information, scammers sent the same invitation to her contacts.",
+        "Alexis Moser, who runs a preschool in Whittier, California, received a similar invitation that looked authentic; after entering her password and completing multi-factor authentication, scammers used that information to access her bank account and made transactions totaling about $5,500."
+      ],
+      "source": "ABC News, https://abcnews.com/GMA/News/ftc-warns-email-scam-masking-party-invitations/story?id=133415361",
+      "spreadPlatforms": [
+        "Email",
+        "Text Messages"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "190",
+      "slug": "fake-sober-living-behavioral-health-treatment-center-fraud-targeting-native-americans",
+      "title": "Fake Sober Living / Behavioral Health Treatment Center Fraud Targeting Native Americans",
+      "summary": "Fraudulent \"sober living homes\" and behavioral health outpatient treatment centers lure vulnerable Native American individuals with offers of food, cash, and other inducements, enroll them using their Medicaid benefits, and then bill Medicaid for services that are not actually provided or do not match the time claimed.",
+      "category": "Government Scam",
+      "firstReported": "2023-05-16",
+      "relatedScams": [
+        "Addiction Treatment Center Impersonation Lead-Gen Scam",
+        "Medicare / Health Insurance Scam"
+      ],
+      "safetyTips": [
+        "Be wary of anyone who approaches you or a family member offering food, cash, money for rent, or other gifts in exchange for enrolling in a treatment program",
+        "Be cautious of individuals claiming to be healthcare providers who ask for personal information or medical identity details",
+        "Never let someone else use or bill your Medicaid benefits for services you did not actually receive or cannot verify",
+        "Report suspected fraud to the HHS-OIG Hotline at 1-800-HHS-TIPS (1-800-447-8477) or online at tips.hhs.gov"
+      ],
+      "datePublished": "2026-12-19T02:00:11.212Z",
+      "howItWorks": "HHS-OIG warns that scammers target vulnerable Native Americans by establishing phony sober living homes that claim to provide addiction treatment and support, but which are actually fronts for illegal activity. Employees or recruiters working for fraudulent behavioral health outpatient treatment centers (OTCs) seek out Native Americans outside of reservations and entice them with inducements such as food, cash incentives, money for rent, and other gifts. Perpetrators also masquerade as healthcare providers, offering fake medical services while stealing personal information and medical identities. After an intake process with a licensed behavioral health professional specializing in substance abuse counseling, the suspect company bills Medicaid for services that do not align with the actual time spent, defrauding the program while victims do not receive genuine help.",
+      "redFlags": [
+        "Unsolicited offers of food, cash incentives, money for rent, or other gifts in exchange for enrolling in a treatment program",
+        "Recruiters who are employees of outpatient treatment centers approaching people outside of reservation areas rather than through a referral from a known healthcare provider",
+        "Someone posing as a healthcare provider offering medical services or treatments while collecting your personal information or medical identity",
+        "Billing or intake practices where the time billed to Medicaid does not align with the actual time spent with a licensed behavioral health professional"
+      ],
+      "realExamples": [
+        "HHS-OIG issued a Consumer Alert describing fraud schemes in which scammers set up phony sober living homes claiming to offer addiction treatment and support to Native Americans, while recruiters working for fraudulent outpatient treatment centers lured prospects outside of reservations with offers of food, cash, and money for rent, then billed Medicaid for services not aligned with actual time spent."
+      ],
+      "source": "HHS Office of Inspector General, https://oig.hhs.gov/fraud/consumer-alerts/fraud-alert-behavioral-health-otcs",
+      "spreadPlatforms": [
+        "In-Person Recruitment",
+        "Phone",
+        "Referral Networks",
+        "Social Media"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "191",
+      "slug": "workers-compensation-fake-hearing-fraud-scheme",
+      "title": "Workers' Compensation Fake Hearing Fraud Scheme",
+      "summary": "Scammers impersonating judges, government officials, attorneys, and workers' compensation professionals contact injured workers and pressure them to join fake online hearings and pay money to \"receive\" benefits or a settlement.",
+      "category": "Government Scam",
+      "firstReported": "2026-04-27",
+      "relatedScams": [
+        "Fake Process Server Phishing Call Scam",
+        "Government Grant Scam",
+        "Phantom Debt Collector Scam"
+      ],
+      "safetyTips": [
+        "Never send money in exchange for workers' compensation benefits or a settlement",
+        "Know that the Industrial Commission does not contact workers' compensation claimants by text, video call, or social media",
+        "If you have concerns about the legitimacy of an email or phone call purporting to be from the Industrial Commission, do not respond to or click any links, and do not give any information to the caller — instead call the Industrial Commission's information specialists to verify",
+        "Report any request for payment in exchange for workers' compensation benefits or a settlement immediately to the Industrial Commission"
+      ],
+      "datePublished": "2026-12-19T02:05:33.634Z",
+      "howItWorks": "Fraudulent actors contact people who have filed workers' compensation claims through phone calls, emails, texts, video calls, and social media, impersonating judicial officials, government employees, attorneys, and other workers' compensation professionals. Using official-looking communications, they convince the injured worker to attend a fake online workers' compensation hearing and then demand money before the victim can supposedly receive an award of benefits or a settlement. The scheme has been reported across multiple states, including western and south central states as well as Tennessee, and appears to specifically target Spanish-speaking claimants.",
+      "redFlags": [
+        "Being asked to make any payment before receiving workers' compensation benefits or a settlement",
+        "Being contacted about your claim via text message, video call, or social media rather than official mail or verified phone lines",
+        "Pressure to join an online hearing and pay money to receive an award or settlement",
+        "Callers claiming to be judges, government employees, attorneys, or workers' compensation professionals who demand money",
+        "Communications targeting Spanish-speaking claimants"
+      ],
+      "realExamples": [
+        "The North Carolina Industrial Commission reported a sophisticated fraud scheme targeting workers' compensation claimants across multiple states through official-looking communications and fake hearings, with incidents also reported in western, south central, and Tennessee jurisdictions.",
+        "Scammers contacted injured workers through phone, email, text, video call, and social media, convincing them to attend fake online workers' compensation hearings and pay money to receive an award or settlement."
+      ],
+      "source": "North Carolina Industrial Commission, https://www.ic.nc.gov/news/press-releases/2026/04/27/north-carolina-industrial-commission-warns-workers-compensation-fraud-scheme-targeting-injured",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Email",
+        "Text Messages",
+        "Video Calls",
+        "Social Media"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "192",
+      "slug": "fake-blockchain-recruiter-cita-lab-malware-job-scam",
+      "title": "Fake Blockchain Recruiter \"CITA Lab\" Malware Job Scam",
+      "summary": "North Korean state hackers built a fake blockchain infrastructure company called \"CITA Lab\" to recruit DevOps employees at crypto and blockchain firms, then used fraudulent \"code review tests\" to secretly install malware that stole credentials and company crypto assets.",
+      "category": "Employment Scam",
+      "firstReported": "2026-07-01",
+      "relatedScams": [
+        "Deepfake Job Candidate / Fake AI Employee Scam",
+        "Fake Job Offer Scam"
+      ],
+      "safetyTips": [
+        "Never clone or execute unverified code repositories, especially as part of a 'job interview,' on any device that has access to corporate systems, wallets, or sensitive credentials",
+        "Independently verify a recruiting company's legitimacy through sources outside its own website, such as business registries, press coverage, or mutual industry contacts, before engaging further",
+        "Run any required coding tests only in a contained/isolated environment, and do not execute code or files on company devices as part of a purported 'code review test' or 'skill assessment'",
+        "Report suspicious recruitment contacts, including the recruiter's profile, company name, domains, and any compromise, to your employer's security team and to the FBI at ic3.gov"
+      ],
+      "datePublished": "2026-12-19T20:06:15.308Z",
+      "howItWorks": "Hackers tied to the North Korean group TraderTraitor set up a fictitious blockchain infrastructure company with its own website and job listings, then posted openings and also directly messaged DevOps (development operations) employees at real blockchain and cryptocurrency companies through LinkedIn and its Chinese equivalent, Maimai, offering fraudulent employment opportunities. As part of the fake hiring process, targets were invited to complete an \"interview\" or \"code review test\" that required them to clone and run code from a rigged Git repository hosted on lookalike domains. Running this \"test\" secretly installed malware that stole the victim's login credentials, escalated the attacker's access, and was ultimately used to drain the victim's employer's cryptocurrency holdings, all while the target believed they were simply going through a normal technical hiring exercise.",
+      "redFlags": [
+        "An unsolicited job offer or recruiter message for a DevOps/crypto role via LinkedIn, Maimai, or similar platforms from a company you've never heard of",
+        "A required coding exercise, 'skills test,' or 'code review' that asks you to clone and execute a git repository on your own or a work computer",
+        "Recruiter company has a professional-looking website and job postings but little independent verification, press coverage, or employee presence outside its own site"
+      ],
+      "realExamples": [
+        "The FBI's IC3 warned that since at least late July 2026, TraderTraitor actors operated a front company called CITA Lab, which portrayed itself as a blockchain infrastructure provider and posted job listings on its own website and on professional networking and employment platforms.",
+        "Individuals posing as CITA Lab recruiters used LinkedIn and its Chinese equivalent, Maimai, to directly message DevOps employees at blockchain and cryptocurrency companies with fraudulent employment opportunities.",
+        "In October 2026, infrastructure associated with the CITA Lab campaign was taken offline, and the FBI notified blockchain and cryptocurrency companies of DevOps employees who had been compromised by the campaign."
+      ],
+      "source": "FBI Internet Crime Complaint Center (IC3), PSA I-121726-PSA, https://www.ic3.gov/PSA/2026/PSA261217",
+      "spreadPlatforms": [
+        "LinkedIn",
+        "Professional networking platforms",
+        "Job boards",
+        "Email"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "193",
+      "slug": "amazon-prime-settlement-refund-scam",
+      "title": "Amazon Prime Settlement Refund Scam",
+      "summary": "Scammers are exploiting the real FTC-Amazon Prime settlement by calling, texting, or emailing people to \"help\" them claim a refund, demanding fees or personal/financial information for payments that are actually automatic and free.",
+      "category": "Government Scam",
+      "firstReported": "2026-10-08",
+      "relatedScams": [
+        "Fake Class Action Settlement Notice Scam",
+        "FTC Official Impersonation Bitcoin ATM Scam",
+        "CFPB Imposter Scam"
+      ],
+      "safetyTips": [
+        "Remember real settlement refunds are automatic and may arrive by mailed check, PayPal, or Venmo, with no fees required to claim them",
+        "Do not pay a fee, share a password, or provide sensitive information to get a refund",
+        "You do not need to apply, fill out a form, or click a special link to receive a legitimate refund",
+        "To check your status, sign in to your Amazon account and contact customer service through your account",
+        "Remember that the FTC and Amazon are not calling customers about these refunds, so be suspicious of unexpected calls about the settlement"
+      ],
+      "datePublished": "2026-12-19T20:09:17.574Z",
+      "howItWorks": "Amazon is sending automatic refunds to millions of Prime customers under a real settlement in which Amazon agreed to pay up to $1.5 billion in consumer redress plus a $1 billion civil penalty over allegations it enrolled people in Prime without consent and made cancellation difficult. Because the real payouts are legitimate and widely reported, scam messages may look similar to legitimate notices, claiming recipients qualify for a refund (often citing the real $200 maximum) and directing them to pages branded with Amazon and FTC language. The FTC notes that it and Amazon are not calling customers about these refunds, and warns that a promise of more than $200, a request for payment or sensitive information, or an unexpected call claiming to be about the settlement should raise suspicion. Victims may be asked to pay a fee, share a password, or provide sensitive information to receive a refund, even though no such steps are required to get the real, automatic payment.",
+      "redFlags": [
+        "An unexpected call claiming to be about the Prime settlement refund",
+        "Any request to pay a fee or provide a password or other sensitive information to get a refund",
+        "A promise of more than $200, the settlement's stated maximum per customer",
+        "Being told you need to apply, fill out a form, or click a special link to claim the refund"
+      ],
+      "realExamples": [
+        "The FTC warned that scam messages can look like the real refund notices. As a comparison, a KCTV5 reporter's real refund was $25 through Venmo, with a note naming the FTC v. Amazon.com Prime subscription case and a claim ID, and no fee to claim it."
+      ],
+      "source": "KCTV5, https://www.kctv5.com/2026/10/08/amazon-prime-settlement-refunds-are-going-out-heres-how-spot-scam/",
+      "spreadPlatforms": [
+        "Text Messages",
+        "Email",
+        "Phone Calls"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "194",
+      "slug": "efin-phishing-scam-targeting-tax-professionals",
+      "title": "EFIN Phishing Scam Targeting Tax Professionals",
+      "summary": "Scammers pose as tax software providers and email tax preparers demanding their Electronic Filing Identification Number (EFIN) documentation, then use the stolen number to steal client data and file fraudulent tax returns for refunds.",
+      "category": "Tech Scam",
+      "firstReported": "2025-08-14",
+      "relatedScams": [
+        "Ghost Tax Preparer Scam",
+        "Phishing Email Scam",
+        "Fake Antivirus / Scareware Scam"
+      ],
+      "safetyTips": [
+        "Never provide EFIN documentation, e-Services usernames, or passwords in response to an unsolicited email or fax",
+        "Verify any request for EFIN information by contacting your tax software provider directly through their official portal, not a number or link in the email",
+        "Save the suspicious email, including its header, and report it as an attachment to phishing@irs.gov",
+        "Notify the Treasury Inspector General for Tax Administration (TIGTA) if the email impersonates the IRS, and contact your local IRS Stakeholder Liaison right away if you suspect data theft"
+      ],
+      "datePublished": "2026-12-21T01:58:55.405Z",
+      "howItWorks": "The IRS warns that a common scam geared towards tax pros aims to collect their Electronic Filing Identification Numbers, with the scammer posing as a tax software provider and emailing the tax pro with a request to provide their EFIN information by fax. When the tax pro faxes back their EFIN information, the scammer uses the information to steal client data and file fraudulent tax returns for refunds. The IRS stresses that requests for EFIN information should be handled through the appropriate tax software preparation provider's portal after the request has been verified, not via unsolicited email or fax.",
+      "redFlags": [
+        "An unsolicited email claiming to be from a tax software provider asking you to fax or email your EFIN documentation",
+        "A request to provide EFIN information by fax in response to an unsolicited email",
+        "A request to verify your EFIN by sending documents or e-Services login credentials outside the official software provider portal"
+      ],
+      "realExamples": [
+        "IRS Tax Tip 2025-57 describing scammers posing as tax software providers and requesting EFIN documents by fax from tax professionals"
+      ],
+      "source": "IRS Newsroom, \"Tax pros: EFIN scams don't sleep\" (IRS Tax Tip 2025-57), https://www.irs.gov/newsroom/tax-pros-efin-scams-dont-sleep",
+      "spreadPlatforms": [
+        "Email",
+        "Fax"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "195",
+      "slug": "ai-face-swap-live-video-call-romance-scam",
+      "title": "AI Face-Swap Live Video Call Romance Scam",
+      "summary": "Overseas romance-scam operations are now using real-time AI face-swapping and voice-cloning during live video calls, so an operator can briefly appear and sound like a fabricated persona and defeat the common advice to \"ask for a video call\" to confirm a new online partner is real. Google reported the technique spreading across scam compounds in its December 2026 fraud advisory.",
+      "category": "Romance Scam",
+      "firstReported": "2026-12-10",
+      "relatedScams": [
+        "AI Chatbot Romance Scam",
+        "Video Call Deepfake Extortion Scam",
+        "Pig Butchering Scam"
+      ],
+      "safetyTips": [
+        "Do not treat a single short video call as proof someone is who they claim",
+        "Ask unscripted questions during a video call and watch for lag, glitching, or lighting and audio that do not quite match",
+        "Never send money, gift cards, or cryptocurrency to someone you have only met online, even after a video call",
+        "Talk to a trusted friend or family member about a new online relationship before sending any money",
+        "Report a suspected romance scam to the FTC at ReportFraud.ftc.gov"
+      ],
+      "datePublished": "2026-12-21T13:10:27.990Z",
+      "howItWorks": "A scammer builds a relationship over weeks through a dating app, social media, or messaging app, following the same long-game pattern used in romance and \"pig butchering\" scams. Google reported in December 2026 that scam compounds in Southeast Asia and fraud networks in West Africa now use AI to do this at scale, pasting a victim's age, job, family, and estimated savings into AI prompts to write personalized replies. When the victim grows suspicious and asks for a live video call as proof, the scammer uses real-time face-swapping and voice-cloning software to briefly join the call as the stolen persona. The relationship then continues toward requests for money or crypto \"investments.\"",
+      "redFlags": [
+        "A video-call partner who keeps the call unusually short or avoids calling again",
+        "Facial movement, lighting, or audio that looks or sounds slightly off, delayed, or out of sync during a video call",
+        "An online romantic partner who has never met you in person and avoids any verification beyond one brief video call",
+        "Pressure to send money, gift cards, or put money into a crypto \"investment\" soon after the relationship is confirmed by video"
+      ],
+      "realExamples": [
+        "In October 2024, Hong Kong police said they arrested 27 people accused of running romance scams that took about $46 million from men in Hong Kong, mainland China, Taiwan, India, and Singapore. Police said the group used deepfake face-swapping when victims asked for video calls.",
+        "In its December 10, 2026 fraud advisory, Google said scammers now use real-time face-swapping and voice-cloning software to briefly step onto video calls when a target asks for proof, and warned that a short live video call no longer proves who someone is."
+      ],
+      "source": "Google, December 2026 fraud and scams advisory, https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/; The Record, \"Hong Kong police bust fraud ring that used face-swapping tech for romance scams,\" https://therecord.media/hong-kong-police-bust-romance-scammers-face-swapping-deepfakes",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Social Media",
+        "Video Calls",
+        "Messaging Apps"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "196",
+      "slug": "certificate-of-status-business-formation-letter-scam",
+      "title": "\"Certificate of Status\" Business Formation Letter Scam",
+      "summary": "Scammers mail newly registered small businesses official-looking letters demanding payment for a \"Certificate of Status,\" \"Certificate of Existence,\" or mandatory workplace poster — items that are actually free or far cheaper from the real Secretary of State.",
+      "category": "Government Scam",
+      "firstReported": "2022-03-22",
+      "relatedScams": [
+        "Fake Business \"Annual Report\" Filing Notice Scam",
+        "Government Grant Scam",
+        "Fake USPTO \"Trademark Verification Appointment\" Scam"
+      ],
+      "safetyTips": [
+        "Never pay a fee from an unsolicited letter without verifying it directly on your state Secretary of State's official website",
+        "Remember that certificates of status/existence can be obtained directly from your Secretary of State for a small fee, and required workplace posters are free from state and federal labor agencies",
+        "Search the exact company name plus \"scam\" or check your Secretary of State's website, which often posts warnings and sample copies of these deceptive letters",
+        "Report suspicious solicitations to your state Attorney General's consumer protection division"
+      ],
+      "datePublished": "2026-12-24T03:09:56.427Z",
+      "howItWorks": "Shortly after a business owner registers a new LLC or corporation, a company such as \"CA Certificate Service\" or \"Labor Poster Compliance\" sends a letter and envelope designed to imitate official government mail. The letter creates a false sense of urgency, claiming the business owner must purchase a \"Certificate of Status\" to complete business registration, or must buy a \"labor law poster\" to comply with workplace requirements — even when the business has no employees and no such requirement applies. Business owners who pay later discover the real Secretary of State certificate costs a fraction of that amount, and that workplace posters are available for free from state and federal labor agencies. Some of the same operators have continued the scheme for over a decade under rebranded company names despite prior legal settlements.",
+      "redFlags": [
+        "Letter or envelope mimics the look of official state government mail but comes from a private company",
+        "Urgent language implying a certificate or poster is required to 'complete' business registration",
+        "Requested fee is many times higher than the real government fee (or the item is actually free)",
+        "Company name sounds like a government office (e.g., \"CA Certificate Service,\" \"Labor Poster Compliance\") but is not affiliated with any agency",
+        "Solicitation arrives within days of newly registering a business, suggesting the sender pulled data from public business registration filings"
+      ],
+      "realExamples": [
+        "Washington State's Attorney General filed a third enforcement action against Labor Law Poster Service (formerly Mandatory Poster Agency) and the Michigan brothers behind it, alleging more than 300,000 Consumer Protection Act violations over at least seven years. The posters were sold for $79.50.",
+        "In November 2022, Washington won a judgment of more than $24.8 million against CA Certificate Service and Labor Poster Compliance.",
+        "In 2013, Wisconsin reached a consent judgment over more than 72,000 deceptive mailers, with $340,000 in restitution and civil forfeitures."
+      ],
+      "source": "Washington State Attorney General's Office, https://www.atg.wa.gov/news/news-releases/ag-ferguson-sues-repeat-offender-labor-law-poster-service-defrauding-thousands",
+      "spreadPlatforms": [
+        "Postal Mail"
       ],
       "isAIDiscovered": true,
       "isGovSourced": true

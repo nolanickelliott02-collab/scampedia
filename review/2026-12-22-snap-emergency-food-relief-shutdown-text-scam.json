@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "196",
+    "slug": "snap-emergency-food-relief-shutdown-text-scam",
+    "title": "SNAP \"Emergency Food Relief\" Shutdown Text Scam",
+    "summary": "During the 2025 federal government shutdown, scammers sent SNAP recipients fake texts promising a $1,000 \"emergency food relief\" payment to trick them into handing over EBT card numbers and PINs.",
+    "category": "Government Scam",
+    "firstReported": "2025-10-11",
+    "relatedScams": [
+      "EBT/SNAP Card Skimming Scam",
+      "Government Grant Scam",
+      "Unemployment Benefits Identity Theft Scam"
+    ],
+    "safetyTips": [
+      "Never give your EBT card number or PIN to anyone contacting you by text, email, or unsolicited phone call",
+      "Go directly to your state SNAP agency's official website or call your caseworker using a number you look up yourself to verify any benefit notice",
+      "Don't click links in unexpected texts about benefit relief, even if they reference real news events like a government shutdown",
+      "Report suspicious SNAP-related texts to your state Department of Human/Social Services and local law enforcement",
+      "Remember that state benefit agencies will never ask for your PIN number or personal information via unsolicited text"
+    ],
+    "datePublished": "2026-12-22T21:48:26.091Z",
+    "howItWorks": "As the government shutdown threatened to freeze SNAP (food stamp) benefits starting November 1, 2025, scammers began mass-texting SNAP recipients with messages claiming they qualified for emergency grocery relief. The fraudulent message was formatted to look like an official benefits notice, reading in part \"Food Debit Emergency Relief Card\" with a fake card number and a promise that \"[Your County] approves $1000 emergency food relief for October 2025\" and that \"All MN residents qualify for $1000 grocery relief\" if claimed by a deadline. Victims who click the link or call the listed number are asked to \"verify eligibility\" by providing their EBT card number, PIN, and other personal or financial information, which the scammers then use to drain actual SNAP balances or commit identity theft. Officials noted the scam exploited real fear and confusion caused by the shutdown, since more than 40 million Americans were bracing for food assistance to lapse on November 1.",
+    "redFlags": [
+      "Unsolicited text or call promising a surprise cash relief amount (e.g., \"$1,000 grocery relief\") tied to a current news event like a shutdown",
+      "Message asks you to click a link or call a number to \"verify eligibility\" or \"claim\" benefits",
+      "Request for your EBT card number or PIN over text, phone, or a web form",
+      "Urgent deadline pressure to \"claim by\" a specific date",
+      "Message appears to come from a government program but uses generic or garbled formatting"
+    ],
+    "realExamples": [
+      "A circulating Minnesota text read: \"Food Debit Emergency Relief Card # 12345678 Exp 12/8/24 $1000 [Your County] approves $1000 emergency food relief for October 2025. All MN residents qualify for $1000 grocery relief – Claim by October 27, 2025.\"",
+      "Minnesota authorities, including the Anoka County Sheriff's Office and Pine County Sheriff's Office, issued public alerts after residents reported receiving the fraudulent $1,000 relief texts amid the SNAP funding lapse threat affecting more than 450,000 Minnesotans.",
+      "The Birmingham, Alabama Better Business Bureau reported an uptick in calls about scammers posing as government officials and contacting people through phone calls, texts, and phishing emails to exploit shutdown-related fear."
+    ],
+    "source": "FOX 9 Minneapolis, https://www.fox9.com/news/minnesota-snap-scam-2025",
+    "spreadPlatforms": [
+      "Text Messages",
+      "Phone Calls",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "EBT/SNAP Card Skimming Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is a smishing scam targeting SNAP/EBT recipients to steal card numbers and PINs, which closely overlaps with the existing \"EBT/SNAP Card Skimming Scam\" and \"Smishing Text Message Scam\" entries; the shutdown-specific $1000 relief lure is a topical variant rather than a fundamentally new mechanism."
+  },
+  "queuedAt": "2026-12-22T21:48:32.384Z"
+}

@@ -1,0 +1,60 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "194",
+    "slug": "fake-holiday-survey-text-scam",
+    "title": "Fake Holiday Survey Text Scam",
+    "summary": "Scammers send holiday shoppers a text message posing as a well-known retailer, offering a free gift, discount, or gift card in exchange for completing a short \"survey\" that actually steals personal information and can expose devices to malware.",
+    "category": "Shopping Scam",
+    "firstReported": "2021-11-01",
+    "relatedScams": [
+      "Smishing Text Message Scam",
+      "Fake Retail Coupon / Promo Code Scam",
+      "Fake Courier \"Proof of Delivery\" Tracking Scam"
+    ],
+    "safetyTips": [
+      "Be cautious of unexpected texts with suspicious links, typos, or unusual requests",
+      "Don't click links in unsolicited survey texts; instead go directly to the retailer's official website to check if a survey or promotion is real",
+      "Question offers that promise unusually valuable rewards for a quick survey and resist urgent, limited-time pressure",
+      "Search online for the survey or promotion name along with the word 'scam' before participating",
+      "Never give out sensitive personal information like Social Security numbers or financial details in response to a text survey"
+    ],
+    "datePublished": "2026-12-20T20:23:25.393Z",
+    "howItWorks": "During the busy holiday shopping season, scammers send a text message that appears to come from a well-known chain store. The message says the \"store\" is offering a free product, discount, or gift card to anyone who completes a short questionnaire or survey, and it pressures the recipient to act fast because the offer is only available for a limited time. Clicking the link in the text does not take the victim to the retailer's real website but instead to a third-party site that asks for personal information such as full name, address, and email address, and in some cases the site can expose the victim's device to malware. The scam does not end with the holidays — similar fake survey texts continue to circulate throughout the year.",
+    "redFlags": [
+      "Unsolicited text message claiming to be from a retailer you didn't sign up for texts from",
+      "Offer of a free product, discount, or gift card just for completing a quick survey",
+      "Urgent, limited-time pressure to complete the survey fast",
+      "Link leads to an unfamiliar third-party website instead of the retailer's real domain",
+      "Survey or form asks for personal details like full address, email, or other sensitive information",
+      "Typos or unusual wording in the text message"
+    ],
+    "realExamples": [
+      "BBB warned in a December 2026 alert that consumers should watch for fake survey offers sent by text promising free products, discounts, or gift cards in exchange for personal information.",
+      "Earlier BBB alerts described the same scam: scammers send a text appearing to be from a well-known chain store offering a free product, discount, or gift card for completing a short questionnaire, with clicking the link leading to a third-party site asking for personal information rather than the retailer's real site.",
+      "Coverage of the scam noted it recurs every holiday season and that similar fake survey scams continue even after the holidays end."
+    ],
+    "source": "BBB Scam Alert, https://tech.yahoo.com/cybersecurity/articles/fake-survey-texts-holiday-deals-105225941.html",
+    "spreadPlatforms": [
+      "Text Messages"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Retail Coupon / Promo Code Scam",
+    "novelty": "known-variant",
+    "severity": "low",
+    "urgency": "medium",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Fake Survey Text Scam",
+      "Holiday Survey Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.5,
+    "reasoning": "This is essentially a smishing/fake retail promo scam where a text impersonates a retailer offering a discount/gift card via survey link to harvest personal info, closely overlapping with existing 'Smishing Text Message Scam' and 'Fake Retail Coupon / Promo Code Scam' entries; the holiday framing is a seasonal variant rather than a structurally new mechanism. Source is a BBB-syndicated local news scam alert, a legitimate consumer-protection source but describes a generic recurring text scam pattern already covered."
+  },
+  "queuedAt": "2026-12-20T20:23:33.798Z"
+}
