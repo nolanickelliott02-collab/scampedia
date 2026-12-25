@@ -1,0 +1,59 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "199",
+    "slug": "friend-in-need-gift-card-favor-impersonation-scam",
+    "title": "\"Friend in Need\" Gift Card Favor Impersonation Scam",
+    "summary": "Scammers send a casual-sounding text or email impersonating a friend, family member, or pastor who claims to be busy or traveling and asks the recipient to urgently buy gift cards as a favor, then drains the cards once the codes are shared.",
+    "category": "Phone Scam",
+    "firstReported": "2023-12-01",
+    "relatedScams": [
+      "Boss/CEO Gift Card Impersonation (BEC) Scam",
+      "Gift Card Draining Scam"
+    ],
+    "safetyTips": [
+      "Verify any unusual request by calling or texting the person directly using a phone number you already have saved, not one provided in the suspicious message",
+      "Never share a gift card's PIN or send photos of the card codes to anyone, since this is equivalent to handing over cash",
+      "Contact the organization (church office, employer, etc.) directly through its official number to confirm whether the request is legitimate",
+      "Be skeptical of any payment request that specifies gift cards as the only acceptable method",
+      "Report suspicious messages to BBB Scam Tracker or local police so others can be warned"
+    ],
+    "datePublished": "2026-12-25T21:48:44.184Z",
+    "howItWorks": "The scam starts with a message that looks like it's from someone the victim knows well. According to the BBB, you receive an email or text that appears to come from a friend, family member or someone you trust, and the message may start with a casual greeting and ask for a quick favor. Once the recipient responds, the sender explains that they are busy or traveling and need you to purchase a gift card for someone else, promising to pay them back and asking them to send a photo of the card or its PIN. In reality, the message is not from the real friend, and scammers who obtain gift card numbers and PINs can quickly spend the balance, making it difficult to recover the money. A particularly effective variant impersonates clergy: AARP's Amy Nofziger reported that many recent texts and emails asking for favors involved scammers impersonating church pastors reaching out to the faithful, with the ruse often being a mission to help someone in the congregation who cannot afford food. Scammers also mine publicly available information to make the message convincing, since their strategy is to pose as someone people respond to regularly, such as an executive, employee, or a leader at a house of worship, and updates to profiles like LinkedIn can give scammers more information to reference.",
+    "redFlags": [
+      "An unexpected text or email from a known contact asking for a 'quick favor' before explaining details",
+      "The sender claims to be too busy, traveling, or in a meeting to talk by phone or video",
+      "You're asked to buy gift cards and then send a photo of the card or its PIN code",
+      "The message uses a slightly unfamiliar name, nickname, or tone compared to how the real person usually communicates",
+      "Requests reference a sympathetic cause (sick relatives, cancer patients, families in need) to add urgency and guilt"
+    ],
+    "realExamples": [
+      "An Ohio consumer reported receiving a text message that appeared to come from their pastor, asking them to purchase three $200 eBay gift cards for cancer patients; they became suspicious only after a second request and confirmed with the church office that it was a scam.",
+      "A Wisconsin pastor's name and identity were used in a text scam telling congregants 'This is Pastor Brewer. Could you do me a favor?' before asking them to buy gift cards for women receiving cancer treatment; the scam used details pulled from the church directory.",
+      "Wyoming Area Regional Police in Pennsylvania investigated reports of a scammer impersonating 'Pastor Sempa' of a local parish via text messages requesting gift card and cash donations for families in need."
+    ],
+    "source": "Yahoo News / BBB Scam Alert, https://www.yahoo.com/news/us/articles/dont-fall-friend-gift-card-105026997.html",
+    "spreadPlatforms": [
+      "Text Messages",
+      "Email"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Boss/CEO Gift Card Impersonation (BEC) Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "low",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Phone Scam",
+    "suggestedAliases": [
+      "Pastor Gift Card Scam",
+      "Friend/Family Gift Card Favor Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.6,
+    "reasoning": "This is essentially the same core mechanism as the existing 'Boss/CEO Gift Card Impersonation (BEC) Scam' and overlaps with 'Gift Card Draining Scam' — impersonating a trusted figure (friend, family, pastor instead of boss) to solicit gift card purchases and codes. The underlying tactic (impersonation + urgent favor + gift card code theft) is already represented in the database, making this a variant on relationship type rather than a genuinely new pattern."
+  },
+  "queuedAt": "2026-12-25T21:48:51.903Z"
+}

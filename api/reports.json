@@ -1,6 +1,6 @@
 {
-  "version": 165,
-  "lastUpdated": "2026-12-24T03:10:14.258Z",
+  "version": 167,
+  "lastUpdated": "2026-12-24T21:47:05.905Z",
   "reports": [
     {
       "id": "1",
@@ -7586,6 +7586,85 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "197",
+      "slug": "pre-ipo-share-investment-scam",
+      "title": "Pre-IPO Share Investment Scam",
+      "summary": "Fraudsters pose as brokers offering investors a chance to buy \"pre-IPO\" shares of hot private companies before they go public, then pocket the money without ever delivering real stock.",
+      "category": "Investment Scam",
+      "firstReported": "2024-06-07",
+      "relatedScams": [
+        "SEC Impersonation Investment Scam",
+        "Ponzi Scheme",
+        "Pump and Dump Scam"
+      ],
+      "safetyTips": [
+        "Use the SEC's free search tool on Investor.gov to check whether the person or firm offering pre-IPO shares is actually registered or licensed",
+        "Never make investment decisions based solely on information from social media platforms or apps",
+        "Be skeptical of unsolicited offers to buy stock in a company before it goes public, especially those pushed through social media or investment group chats",
+        "Research the background of anyone promoting the investment, including checking for past SEC or FINRA disciplinary actions",
+        "Treat promises of 'no upfront fees' with suspicion, as promoters may actually be charging exorbitant, undisclosed markups"
+      ],
+      "datePublished": "2026-12-24T21:44:44.572Z",
+      "howItWorks": "Scammers cold-call, email, or message investors through social media, investment-related group chats, or professional-looking websites, claiming to offer an exclusive chance to buy shares in a company before its initial public offering, often naming companies claiming to focus on emerging technologies or industries like crypto assets or artificial intelligence to sound credible. An unregistered, unlicensed \"sales agent\" builds a relationship with the investor, sometimes claiming to have only a limited number of shares available or offering them below the anticipated public offering price to create urgency. In many cases the promoters do not actually own the shares they claim to be selling and instead use the investor's money for personal use, while also hiding the identity of involved individuals who have red flags in their backgrounds, such as past disciplinary actions by regulators like the SEC or FINRA.",
+      "redFlags": [
+        "Unlicensed or unregistered sales agents who contact you via cold call, social media, or group chat",
+        "Claims of only a 'limited number of shares' available or shares offered below the expected public offering price",
+        "Promoters who hide the identity of involved individuals who have red flags in their backgrounds, including past regulatory discipline",
+        "Claims about the timing of the IPO being 'imminent' or happening 'this year'",
+        "The offering is not registered with the SEC"
+      ],
+      "realExamples": [
+        "The SEC charged three New Yorkers for raising more than $184 million through pre-IPO fraud schemes (June 7, 2024)"
+      ],
+      "source": "U.S. Securities and Exchange Commission, Investor.gov - https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/investor-48",
+      "spreadPlatforms": [
+        "Social Media",
+        "Phone",
+        "Email",
+        "Websites",
+        "Group Chats"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "198",
+      "slug": "walmart-playstation-5-purchase-impersonation-robocall-scam",
+      "title": "Walmart \"PlayStation 5 Purchase\" Impersonation Robocall Scam",
+      "summary": "A mass robocall campaign uses a prerecorded voice posing as a Walmart employee to warn people of a fake $919.45 PlayStation 5 \"purchase,\" then transfers panicked victims to live scammers who ask for Social Security numbers and other personal data.",
+      "category": "Phone Scam",
+      "firstReported": "2023-01-01",
+      "relatedScams": [
+        "\"Can You Hear Me?\" Robocall Scam",
+        "Fake Bank Fraud Alert Scam",
+        "Wangiri / One-Ring Callback Scam"
+      ],
+      "safetyTips": [
+        "Never press 1 or press any number in response to an unexpected automated call about a purchase; don't engage",
+        "Don't give out your Social Security number, card numbers, or passwords to anyone who calls you first",
+        "If you're worried about a charge, check your Walmart account through the official app or website, or call Walmart using a number on their website",
+        "Be cautious of calls, texts, or emails claiming to be from Walmart, since scammers target it as a trusted brand with a huge customer base"
+      ],
+      "datePublished": "2026-12-24T21:46:29.726Z",
+      "howItWorks": "Victims receive a prerecorded call from someone claiming to be from Walmart, identifying themselves by a first name (bad actors have used more than 50 aliases, including male names like David, Brandon, Michael and Paul earlier in the campaign, later swapped for female names like Olivia, Jessica and Naomi). The message states that a pre-authorized purchase of $919.45 for a PlayStation 5 and 3D headset was just placed through a Walmart account registered to the listener's name and phone number, and instructs them to press 1 to speak with a Walmart representative immediately if they didn't authorize it. Pressing 1 connects the caller to a live customer service representative who asks for credit card, Social Security number, and other personal data under the guise of canceling the order. The Industry Traceback Group traced some of these calls to voice service provider SK Teleco.",
+      "redFlags": [
+        "Unsolicited prerecorded call claiming to be \"from Walmart\" about a purchase you never made",
+        "Caller uses a first name with no way to verify employment, drawn from a pool of more than 50 known aliases",
+        "Urgent pressure to press 1 immediately to \"cancel\" a specific, oddly precise dollar-amount order ($919.45)",
+        "Being asked for a Social Security number, credit card number, or other sensitive personal data to \"cancel\" a purchase",
+        "Call volume is enormous, targeting hundreds of thousands of consumers each week and tens of millions overall"
+      ],
+      "realExamples": [
+        "YouMail, working with the FCC, tracked a phishing robocall campaign in which callers claiming to be from Walmart used a script such as: \"Hi, this is [name] from Walmart, and this is not a telemarketing call. We have detected a pre-authorized purchase of $919.45 for a PlayStation 5 and 3D headset, recently placed through a Walmart account registered to your name and phone number. If you did not authorize this purchase, press 1 to speak with a Walmart representative immediately.\"",
+        "In 2025, the Industry Traceback Group traced several Walmart impersonation calls to voice service provider SK Teleco; after SK Teleco failed to respond to the ITG's traceback requests, the FCC's Enforcement Bureau removed SK Teleco from the agency's Robocall Mitigation Database in June 2026, cutting off its ability to exchange call traffic with other U.S. providers."
+      ],
+      "source": "CBS News, https://www.cbsnews.com/news/walmart-impersonation-scam-robocall-playstation/ ; Broadband Breakfast, https://broadbandbreakfast.com/fcc-cuts-sk-telecos-access-to-u-s-voice-networks/",
+      "spreadPlatforms": [
+        "Phone Calls",
+        "Robocalls"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
