@@ -1,6 +1,6 @@
 {
-  "version": 167,
-  "lastUpdated": "2026-12-24T21:47:05.905Z",
+  "version": 169,
+  "lastUpdated": "2026-12-26T20:41:08.399Z",
   "reports": [
     {
       "id": "1",
@@ -7663,6 +7663,87 @@
       "spreadPlatforms": [
         "Phone Calls",
         "Robocalls"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "199",
+      "slug": "storage-unit-auction-scam",
+      "title": "Storage Unit Auction Scam",
+      "summary": "Scammers exploit the popularity of online storage-unit auctions by posting fake or deliberately staged unit listings that drain buyers' deposits.",
+      "category": "Shopping Scam",
+      "firstReported": "2026-07-22",
+      "relatedScams": [
+        "Fake Rental Listing Scam",
+        "Online Marketplace Buyer Scam",
+        "Fake Online Store Scam"
+      ],
+      "safetyTips": [
+        "Review the auction terms ahead of time before participating in a storage auction as a buyer, since failing to do so could cause you to lose money on unit cost, taxes, auction fees or cleaning deposits",
+        "Scrutinize posted photos carefully for red flags like visible brand-name boxes, suspiciously organized contents, or photos taken from only one angle",
+        "Only work with reputable auction sites, which should take steps to prevent scams by flagging suspicious items, only working with reputable storage companies, or employing technology to prevent shill bidding",
+        "When opening a won unit for the first time, take high-quality photos or videos of everything before opening any sealed boxes",
+        "Report suspicious listings to the local police and the Better Business Bureau if you suspect a storage unit scam"
+      ],
+      "datePublished": "2026-12-26T20:35:27.394Z",
+      "howItWorks": "In this scam, auctioneers post photos of a nonexistent storage unit and, once it's bid upon, ask for a deposit to \"hold\" it, with photos sometimes staged using empty boxes or showing older units that are no longer available. There's also the \"staged unit\" auction scam, which is increasingly prevalent: units are filled with seemingly high-value goods that turn out to be empty boxes or contain different items in order to artificially inflate the price of lots for buyers at auction. Since these lots are almost always sold \"as is,\" there's little recourse for the duped buyer if the contents turn out to be worthless.",
+      "redFlags": [
+        "Being asked to pay a deposit to \"hold\" a unit once it's been bid upon, before the sale is finalized",
+        "An auction listing with photos showing visible brand-name boxes, suspiciously organized contents, or high-value items prominently displayed",
+        "Photos taken from only one angle or viewpoint, or units that look overly clean or too good to be true",
+        "Auctioneers posting pictures of a storage unit that turns out to be nonexistent or no longer available"
+      ],
+      "realExamples": [
+        "Auctioneers post pictures of a nonexistent storage unit and, when it's bid upon, ask for a deposit to \"hold\" it, with photos sometimes staged using empty boxes or showing older units no longer available.",
+        "The \"staged unit\" auction scam involves units filled with seemingly high-value goods that turn out to be empty boxes or contain different items, artificially inflating the price of lots for buyers at auction who then have little recourse since lots are sold \"as is.\""
+      ],
+      "source": "ConsumerAffairs, https://www.consumeraffairs.com/movers/storage-unit-scams.html",
+      "spreadPlatforms": [
+        "Email",
+        "Text Messages",
+        "Social Media",
+        "Online Marketplace/Auction Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "200",
+      "slug": "jugged-operator-gated-bank-vishing-kit-scam",
+      "title": "\"Jugged\" Operator-Gated Bank Vishing Kit Scam",
+      "summary": "A newly documented phishing toolkit called \"Jugged\" lets scammers impersonate ~40 US and UK banks with fake login pages that only appear once a live human \"operator\" approves the victim mid-phone-call, making the scam nearly invisible to security scanners.",
+      "category": "Phone Scam",
+      "firstReported": "2026-12-18",
+      "relatedScams": [
+        "Fake Bank Fraud Alert Scam",
+        "Financial Institution Support Impersonation Account Takeover Scam",
+        "SIM Swap Scam"
+      ],
+      "safetyTips": [
+        "Never reply YES or NO to an unsolicited text about account fraud; instead, contact your bank directly using the number on your card or statement, not any number or link in the message",
+        "Don't read back or type in a one-time passcode, PIN, or full card number to anyone who called you, even if they already seem to know personal details about your account",
+        "Hang up on any unexpected 'fraud alert' call and call your bank back yourself, since caller ID settings on the tools used by scammers could potentially be used to display a bank's phone number",
+        "Use phishing-resistant multi-factor authentication where your bank offers it, since one-time codes read over the phone can be captured and relayed by a live operator"
+      ],
+      "datePublished": "2026-12-26T20:40:25.209Z",
+      "howItWorks": "Criminals buy a Telegram-sold toolkit family called \"Jugged\" that bundles a cloaked bank-login phishing kit, an internet softphone for calls, and a two-way texting tool. Victims first get a text — one of 96 ready-made templates covering 12 US banks — warning of a pending charge, blocked sign-in, changed password, or outgoing transfer, and asking them to reply YES or NO; a reply flags that number for a live follow-up call, possibly from a spoofed number, from someone posing as bank fraud-prevention staff. During the call, the scammer directs the victim to a link that looks like the bank's real site. Instead of showing the fake login page immediately, the site first makes the browser solve a \"Verifying…\" proof-of-work puzzle, then registers the visitor in a live \"operator panel\" and shows a waiting spinner while a human operator decides, in real time, whether to approve showing the phishing page and whether to approve each batch of data (login credentials, one-time passcodes, Social Security numbers, card numbers, PINs) the victim types in. Because the page is blank or shows a harmless decoy unless an operator is actively running a call, automated security scans usually see nothing malicious, and the live human can coach the victim past one-time-passcode and multi-factor prompts in a way that static phishing kits cannot.",
+      "redFlags": [
+        "An unexpected text about a 'pending charge,' blocked sign-in, password change, or outgoing transfer asks you to reply YES or NO",
+        "A follow-up phone call from 'bank fraud prevention' arrives shortly after you reply to such a text, possibly from a spoofed number",
+        "The caller stays on the line and walks you step-by-step through a login page, including reading back a one-time passcode or verification code",
+        "The linked website shows a generic 'Verifying…' or loading spinner before anything else appears, or looks blank/parked when checked later",
+        "You're pressured to act immediately on a reported fraud alert instead of being told to call the number on the back of your card"
+      ],
+      "realExamples": [
+        "The urlscan Threat Research Team found the Jugged kit impersonating customer login portals for Chase, Wells Fargo, Bank of America, USAA, Navy Federal Credit Union, Charles Schwab, TD Bank, Barclays and Santander, among roughly 40 US and UK institutions",
+        "A Schwab-branded phishing subdomain served the live operator-gated kit at 08:18 UTC on December 2, 2026, then switched to a harmless 'domain parked' page about 45 minutes later, evading scanners that checked it afterward",
+        "Researchers found a rebranded two-way SMS tool on the same infrastructure preloaded with 96 bank-alert text templates spanning 12 US financial institutions, each designed to solicit a YES/NO reply that flags the recipient for a live follow-up call"
+      ],
+      "source": "Help Net Security, https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+      "spreadPlatforms": [
+        "Text Messages",
+        "Phone Calls",
+        "Fake Websites",
+        "Telegram"
       ],
       "isAIDiscovered": true
     }
