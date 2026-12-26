@@ -827,6 +827,20 @@
       "entryTitle": "Walmart \"PlayStation 5 Purchase\" Impersonation Robocall Scam",
       "proposedAt": "2026-12-24T21:47:05.905Z",
       "status": "pending"
+    },
+    {
+      "phrase": "pay a deposit to hold",
+      "entryId": "199",
+      "entryTitle": "Storage Unit Auction Scam",
+      "proposedAt": "2026-12-26T20:36:01.529Z",
+      "status": "pending"
+    },
+    {
+      "phrase": "reply yes or no",
+      "entryId": "200",
+      "entryTitle": "\"Jugged\" Operator-Gated Bank Vishing Kit Scam",
+      "proposedAt": "2026-12-26T20:41:08.398Z",
+      "status": "pending"
     }
   ]
 }
