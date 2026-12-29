@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "201",
+    "slug": "fake-card-declined-checkout-payment-harvesting-scam",
+    "title": "Fake \"Card Declined\" Checkout Payment-Harvesting Scam",
+    "summary": "Scammers build convincing fake online stores that falsely tell shoppers their card was \"declined\" at checkout, tricking them into entering multiple credit and debit cards one after another — handing the crooks a full set of valid payment details without ever shipping anything.",
+    "category": "Shopping Scam",
+    "firstReported": "2024-09-25",
+    "relatedScams": [
+      "Fake Online Store Scam",
+      "Online Marketplace Buyer Scam"
+    ],
+    "safetyTips": [
+      "Double-check the exact web address before entering any payment information, since fake sites often use URLs off by just a letter or two from the real retailer",
+      "If a card is declined once on an unfamiliar site, stop and verify the card status directly with your bank rather than entering a second or third card",
+      "Use a credit card instead of a debit card for online purchases so you have stronger fraud protection and can dispute charges",
+      "Monitor bank and card statements closely after any online purchase and report unauthorized charges immediately",
+      "Research unfamiliar online stores through the BBB or BBB Scam Tracker before buying, especially for heavily discounted items"
+    ],
+    "datePublished": "2026-12-29T22:32:18.318Z",
+    "howItWorks": "A scammer sets up a professional-looking storefront, often copying the design and product photos of a real brand, and promotes it with discounted prices or ads. A shopper picks out an item and goes to pay, but at checkout gets a message that the card was declined. Assuming it's a simple error, the shopper tries a second card, and then often a third — each one also comes back \"declined.\" In reality, scammers create fake websites that appear legitimate, and when you attempt to make a purchase, your card is declined, with trying a different card resulting in the same decline, prompting you to try multiple payment methods. The site was never going to process an order at all; its only purpose is to capture full card numbers, expiration dates, and security codes, which the scammer then uses to make fraudulent charges or sells on to other criminals. You are on a fake website, and scammers now have access to all your payment information.",
+    "redFlags": [
+      "A checkout page repeatedly declines every card you try, especially right after you just entered full card details",
+      "A site strongly urges you to try a second or third different payment method instead of suggesting you contact your bank",
+      "The deal/discount seemed unusually good compared to the brand's official site",
+      "A URL that is a near-copy of a real retailer's domain, off by a letter, extra word, or different extension",
+      "No order confirmation email ever arrives even though you \"paid\" multiple times"
+    ],
+    "realExamples": [
+      "BBB-reported case: a fake website copying the official Charlotte Tilbury brand's design collected a shopper's credit card info at checkout, declared the card declined, and had the victim enter a second card as well before the \"purchase\" was abandoned, with no product ever delivered.",
+      "Consumer investigative segment Rossen Reports, citing BBB complaints, described shoppers receiving fraudulent charges on their financial accounts after entering multiple cards following repeated \"card declined\" messages on fake retail websites."
+    ],
+    "source": "KCCI (Rossen Reports), https://www.kcci.com/article/protect-yourself-new-card-declined-scam/62373589",
+    "spreadPlatforms": [
+      "Fake E-commerce Websites",
+      "Social Media Ads",
+      "Search Engine Ads"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Online Store Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Card Declined Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.75,
+    "reasoning": "This is a specific variant of the already-listed \"Fake Online Store Scam\" (fake storefronts harvesting payment info), distinguished only by the \"card declined\" trick to get multiple cards entered, not a wholly new scam category."
+  },
+  "queuedAt": "2026-12-29T22:32:23.617Z"
+}

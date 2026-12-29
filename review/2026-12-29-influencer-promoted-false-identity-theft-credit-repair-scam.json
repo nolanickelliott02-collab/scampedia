@@ -1,0 +1,47 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "202",
+    "slug": "influencer-promoted-false-identity-theft-credit-repair-scam",
+    "title": "Influencer-Promoted False Identity Theft Credit Repair Scam",
+    "summary": "Social media \"credit repair\" influencers are telling followers to wipe out real debts by filing bogus identity theft reports, a tactic federal officials warn is a felony that can land consumers fines or prison time instead of a clean credit report.",
+    "category": "Government Scam",
+    "firstReported": "2026-01-05",
+    "relatedScams": [
+      "Impersonation Credit Repair Scheme (Fake Debt Collector/Creditor)",
+      "Bogus \"Self-Employment Tax Credit\" Scam"
+    ],
+    "safetyTips": [
+      "Never file an identity theft report for a debt you actually owe — it is a federal crime that can result in fines or imprisonment",
+      "Check your credit reports for free every week at the official site run by the three major bureaus rather than following social media shortcuts",
+      "Only dispute information on your credit report that is genuinely inaccurate, and expect legitimate disputes to take the standard 30-to-45-day review window",
+      "Be wary of any credit repair company or influencer who can't explain exactly what claim they are filing on your behalf",
+      "Report influencers or companies pushing illegal credit-repair tricks to the social platform and to consumer protection authorities"
+    ],
+    "datePublished": "2026-12-29T22:36:53.098Z",
+    "howItWorks": "Influencers on TikTok and other platforms, sometimes paid by or affiliated with credit repair companies, promote a \"hack\" in which someone disputes a debt they actually owe by falsely claiming it resulted from identity theft. Because credit bureaus are required to quickly block information reported as fraudulent, filing this false claim can temporarily make an accurate, legitimate debt disappear from a credit report. Some credit repair companies package this as a paid service and file the fraudulent disputes on a client's behalf, sometimes without clearly disclosing that the \"fix\" is actually a false legal claim. In reality, falsely claiming identity theft about a debt a person actually owes is a crime, and the real debt can resurface, be referred to collections, or expose the consumer to prosecution.",
+    "redFlags": [
+      "Social media \"hacks\" promising to erase accurate, legitimate debt from a credit report in days",
+      "Advice to dispute every negative item on a credit report \"even the accurate ones\"",
+      "Offers to sell a \"credit privacy number\" (CPN) as a substitute for your real Social Security number",
+      "Credit repair companies or coaches who file identity theft or fraud disputes on your behalf without fully explaining what is being claimed",
+      "Promises that sound like a guaranteed loophole around normal credit reporting rules"
+    ],
+    "realExamples": [
+      "A TikTok \"credit repair\" influencer with more than 15,000 followers posted a video championing someone filing a false identity theft report, with similar posts across other credit-repair accounts drawing tens of thousands of interactions.",
+      "Federal officials warned in January 2026 that filing a false identity theft report to remove a legitimately owed debt \"may leave you worse off\" and is a crime that could result in a fine, imprisonment, or both."
+    ],
+    "source": "Cleveland.com, \"Viral credit repair 'hack' could be illegal, FTC warned,\" https://www.cleveland.com/news/2026/01/viral-credit-fix-could-land-consumers-in-jail-officials-warn.html",
+    "spreadPlatforms": [
+      "Social Media",
+      "TikTok",
+      "Online Video"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "notFactChecked": true,
+    "reasoning": "Not fact-checked: the site refused our checker (HTTP 403), so this page couldn't be checked: https://www.cleveland.com/news/2026/01/viral-credit-fix-could-land-consumers-in-jail-officials-warn.html. Open the source and check every claim by hand before using this."
+  },
+  "queuedAt": "2026-12-29T22:36:53.603Z"
+}
