@@ -54,8 +54,8 @@ jobs:
           PAGE: ${{ steps.newest.outputs.page }}
           NOTIFY_SECRET: ${{ secrets.SCAMPEDIA_NOTIFY_SECRET }}
         run: |
-          curl -sS --max-time 15 -X POST "https://clever-bravery-production-2d5f.up.railway.app/api/notify-new-scam" \
+          curl -sS --fail-with-body --max-time 15 -X POST "https://clever-bravery-production-2d5f.up.railway.app/api/notify-new-scam" \
             -H "Content-Type: application/json" \
             -H "x-notify-secret: $NOTIFY_SECRET" \
             -d "$(node -e 'console.log(JSON.stringify({title: process.env.DIGEST_MESSAGE, slug: process.env.ENTRY_SLUG, url: "https://scampedia.net/scams/" + process.env.PAGE + ".html"}))')" \
-            || echo "Push notification failed, continuing anyway."
+            || { echo "::error::The push notification request failed (see the answer above). Check whether any devices got it before re-running."; exit 1; }

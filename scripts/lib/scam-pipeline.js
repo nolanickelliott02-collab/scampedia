@@ -271,18 +271,44 @@ async function fetchArchivedCopy(url) {
   }
 }
 
-// Returns { ok, issues, liveUrls, deadUrls, archived }. ok is true only when
-// every cited URL is live (directly or via the archive). archived maps each
+// ftc.gov answers this fetcher with HTTP 404, not 403, for every page: all 117
+// FTC citation checks from 2026-11-13 to 2026-12-28 came back 404, including
+// the FTC's own alerts index, while the pages open normally in a browser. So
+// a 404 from these hosts says nothing about the page. The index is fetched to
+// tell the two apart: if it 404s too, the site is blocking us.
+const BLOCK_PROBES = [
+  { host: /(^|\.)(ftc|militaryconsumer)\.gov$/i, probe: 'https://consumer.ftc.gov/consumer-alerts' },
+];
+const REFUSED_STATUSES = new Set([401, 403, 406, 429, 451]);
+
+async function siteIsBlockingUs(url) {
+  let host;
+  try { host = new URL(url).hostname; } catch { return false; }
+  const entry = BLOCK_PROBES.find(b => b.host.test(host));
+  if (!entry) return false;
+  try {
+    const res = await fetchWithRetry(entry.probe, { method: 'GET', redirect: 'follow', headers: FETCH_HEADERS });
+    return !res.ok;
+  } catch {
+    return false;
+  }
+}
+
+// Returns { ok, issues, liveUrls, deadUrls, blockedUrls, archived }. ok is true
+// only when every cited URL is live (directly or via the archive). blockedUrls
+// is the part of deadUrls where the site refused us, so the page couldn't be
+// checked either way; those never count as live. archived maps each
 // URL that was only reachable through the archive to its archive URL.
 async function verifyCitationUrls(source) {
   const urls = extractCitationUrls(source);
   if (urls.length === 0) {
-    return { ok: false, issues: ['source citation contains no URL at all — a citation must be checkable, not just a claimed organization name'], liveUrls: [], deadUrls: [], archived: {} };
+    return { ok: false, issues: ['source citation contains no URL at all — a citation must be checkable, not just a claimed organization name'], liveUrls: [], deadUrls: [], blockedUrls: [], archived: {} };
   }
 
   const issues = [];
   const liveUrls = [];
   const deadUrls = [];
+  const blockedUrls = [];
   const archived = {};
   for (const url of urls) {
     try {
@@ -292,19 +318,25 @@ async function verifyCitationUrls(source) {
         res = await fetchWithRetry(url, { method: 'GET', redirect: 'follow', headers: FETCH_HEADERS });
       }
       if (res.ok) { liveUrls.push(url); continue; }
-      if ((res.status === 403 || res.status === 406) && await fetchArchivedCopy(url)) {
+      const blocked = REFUSED_STATUSES.has(res.status) || (res.status === 404 && await siteIsBlockingUs(url));
+      if (blocked && await fetchArchivedCopy(url)) {
         archived[url] = archiveUrlFor(url);
         liveUrls.push(url);
         continue;
       }
       deadUrls.push(url);
-      issues.push(`citation URL returned HTTP ${res.status}, not a real page: ${url}`);
+      if (blocked) {
+        blockedUrls.push(url);
+        issues.push(`the site refused our checker (HTTP ${res.status}), so this page couldn't be checked: ${url}`);
+      } else {
+        issues.push(`citation URL returned HTTP ${res.status}, not a real page: ${url}`);
+      }
     } catch (err) {
       deadUrls.push(url);
       issues.push(`citation URL failed to resolve (${err.message}): ${url}`);
     }
   }
-  return { ok: issues.length === 0, issues, liveUrls, deadUrls, archived };
+  return { ok: issues.length === 0, issues, liveUrls, deadUrls, blockedUrls, archived };
 }
 
 // Drops dead URLs from a citation string when others still work — one dead
@@ -464,6 +496,7 @@ async function factCheckClaims(client, newReport, sourceText) {
     `Red flags: ${newReport.redFlags.join(' | ')}`,
     `Safety tips: ${(newReport.safetyTips || []).join(' | ')}`,
     `Real examples: ${newReport.realExamples.join(' | ')}`,
+    `Spreads through: ${(newReport.spreadPlatforms || []).join(' | ')}`,
     `First reported: ${newReport.firstReported}`,
   ].join('\n');
 
@@ -483,6 +516,9 @@ a time, and list each one in checkedClaims. Also mark as unsupported any wording
 source: "often" when it reports one case, a full ban when it is partial, money "lost" when a payment
 was stopped. A claim that sounds true but isn't in the text below is unsupported. General safety
 advice needs no source, but a phone number, address or named agency in it does.
+
+Judge only what the entry says. A detail that is in the source but not in the entry is not a claim:
+don't list it. In "Spreads through", flag a channel the source gives no sign of.
 
 "First reported" is shown to readers as a year only. Accept it if its year matches a date the
 source text itself states (e.g. the alert's own publication date, or the earliest dated incident
@@ -781,6 +817,7 @@ ${JSON.stringify({
     redFlags: newReport.redFlags,
     safetyTips: newReport.safetyTips,
     realExamples: newReport.realExamples,
+    spreadPlatforms: newReport.spreadPlatforms,
     firstReported: newReport.firstReported,
   }, null, 2)}
 
@@ -802,9 +839,10 @@ ${sourceText.slice(0, FACT_CHECK_SOURCE_CHARS)}`;
           redFlags: { type: 'array', items: { type: 'string' } },
           safetyTips: { type: 'array', items: { type: 'string' } },
           realExamples: { type: 'array', items: { type: 'string' } },
+          spreadPlatforms: { type: 'array', items: { type: 'string' } },
           firstReported: { type: 'string' },
         },
-        required: ['summary', 'howItWorks', 'redFlags', 'safetyTips', 'realExamples', 'firstReported'],
+        required: ['summary', 'howItWorks', 'redFlags', 'safetyTips', 'realExamples', 'spreadPlatforms', 'firstReported'],
         additionalProperties: false,
       },
       strict: true,
@@ -824,6 +862,7 @@ ${sourceText.slice(0, FACT_CHECK_SOURCE_CHARS)}`;
     redFlags: toArray(r.redFlags),
     safetyTips: toArray(r.safetyTips),
     realExamples: toArray(r.realExamples),
+    spreadPlatforms: toArray(r.spreadPlatforms).length > 0 ? toArray(r.spreadPlatforms) : newReport.spreadPlatforms,
     firstReported: r.firstReported,
   };
 }
@@ -865,7 +904,10 @@ never attribute a claim to a publication, agency, or report you did not yourself
 sounds plausible. Every specific fact (a statistic, a named method, a dollar figure, what the
 malware/scam can technically do) must come from the text of a source you fetched, not be added for
 color. If your one cited source doesn't support a detail, cut the detail — don't reach for an
-uncited second source to back it up.`;
+uncited second source to back it up. Our checker can't open ftc.gov, consumer.ftc.gov or
+militaryconsumer.gov pages, so an entry citing only those is held instead of joining the review batch:
+prefer a page from another official or established source that you also fetched and that supports the
+entry on its own.`;
 
 function buildScamEntryTool() {
   return {
@@ -896,7 +938,7 @@ function buildScamEntryTool() {
           items: { type: 'string' },
           description: '2-4 short, distinctive phrases (2-6 words, lowercase) that the scam messages or calls themselves use, copied word-for-word from your howItWorks/redFlags/realExamples text, e.g. "unpaid toll", "final notice of disconnection". Only phrases a legitimate message would rarely contain — never generic ones like "your account" or "click here".',
         },
-        firstReported: { type: 'string', description: 'Best-estimate ISO 8601 date this trend was first reported by your sources' },
+        firstReported: { type: 'string', description: 'ISO 8601 date taken from a date your source text states: the earliest dated incident it describes, or its own publication date. Never an estimate.' },
         source: { type: 'string', description: 'Real, specific citation: publication/agency name plus the exact URL you found it at, always including the https:// scheme' },
       },
       required: ['title', 'category', 'summary', 'howItWorks', 'redFlags', 'safetyTips', 'realExamples', 'spreadPlatforms', 'firstReported', 'source', 'scamPhrases', 'relatedScams'],
@@ -1123,6 +1165,18 @@ async function runPipeline({ buildSystemPrompt, alreadyRanToday, extraGates = []
     }
     if (Object.keys(citationCheck.archived).length > 0) {
       console.log('Using Internet Archive copies for bot-blocked citation(s):', Object.keys(citationCheck.archived));
+    }
+    if (!citationCheck.ok && citationCheck.blockedUrls.length > 0) {
+      // The page may be real; we just can't read it. Never publishable from
+      // here (nothing was fact-checked), but don't throw it away either: hold
+      // it for a person, which also stops the bots proposing it again daily.
+      console.error('Cited site refused the checker, holding for a person instead of publishing:', citationCheck.issues);
+      const reviewPath = writeToReviewQueue(botName, newReport, {
+        notFactChecked: true,
+        reasoning: `Not fact-checked: ${citationCheck.issues.join('; ')}. Open the source and check every claim by hand before using this.`,
+      });
+      lastNonWrittenOutcome = { result: 'needs-review', reason: `Source blocked our checker: ${citationCheck.issues.join('; ')}`, reviewPath };
+      continue;
     }
     if (!citationCheck.ok) {
       console.error('Citation verification failed, refusing to write:', citationCheck.issues);

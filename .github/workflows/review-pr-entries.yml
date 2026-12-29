@@ -3,13 +3,18 @@ name: Review entries
 # Keeps the weekly review PR's description listing exactly the entries in
 # its diff (Nick, 2026-11-06). The bots update it themselves after pushing,
 # because pushes made with the workflow token don't start this workflow.
+# It listens for pushes rather than pull_request opened/synchronize: GitHub
+# holds those runs for approval ("Action required", no jobs) when a bot causes
+# them, so every bot update left a stuck run on the PR (found 2026-12-28).
 # This covers what a person does on the PR:
 #   - a push (for example, removing an entry by hand): update the list, then check
 #   - an edit to the description: check only, so a hand-edited list that
 #     no longer matches the diff fails
 on:
+  push:
+    branches: [scampedia/pending-batch]
   pull_request:
-    types: [opened, reopened, synchronize, edited]
+    types: [reopened, edited]
     branches: [main]
 
 permissions:
@@ -23,13 +28,13 @@ concurrency:
 
 jobs:
   entries:
-    if: github.event.pull_request.head.ref == 'scampedia/pending-batch'
+    if: github.event_name == 'push' || github.event.pull_request.head.ref == 'scampedia/pending-batch'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
