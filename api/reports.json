@@ -1,6 +1,6 @@
 {
-  "version": 169,
-  "lastUpdated": "2026-12-26T20:41:08.399Z",
+  "version": 170,
+  "lastUpdated": "2026-12-29T22:34:50.853Z",
   "reports": [
     {
       "id": "1",
@@ -7737,6 +7737,46 @@
         "Phone Calls",
         "Text Messages",
         "Fake Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "201",
+      "slug": "sugar-daddy-sugar-momma-romance-scam",
+      "title": "\"Sugar Daddy/Sugar Momma\" Romance Scam",
+      "summary": "A dating or social media contact offers to become your \"sugar daddy\" or \"sugar momma,\" promising a generous weekly allowance in exchange for affection — but the \"allowance\" is a fake check or reversible transfer, and victims are tricked into sending real money back before the fraud is discovered.",
+      "category": "Romance Scam",
+      "firstReported": "2025-01-23",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "Catfishing Scam",
+        "Mail Theft Check Washing/Check Cooking Scam"
+      ],
+      "safetyTips": [
+        "Know your rights and responsibilities when it comes to using checks — banks may make funds available before the check actually clears, and can recover the money from you if it turns out to be fake",
+        "Research your date first; scammers often steal photos for their profiles, so try a reverse image search, and search online for the person's name, email, or phone number to see what adds up",
+        "Ask specific questions about details given in a profile, since a scammer may stumble over remembering details or making a story fit",
+        "Never send money or sensitive personal information to someone you've never met in person",
+        "Cut off contact if someone asks for financial or personally identifiable information, like your credit card number, bank account number, Social Security number, or other government ID numbers",
+        "Report suspicious offers to BBB Scam Tracker so patterns can be tracked and others can avoid falling victim"
+      ],
+      "datePublished": "2026-12-29T22:34:18.909Z",
+      "howItWorks": "The scam starts with a message through a dating app or social media offering to be your \"sugar momma\" or \"sugar daddy,\" promising to pay a weekly allowance of hundreds or even thousands of dollars just for your affection. The scammer then sends a check or claims to transfer money into the victim's bank account or a peer-to-peer payment service like Cash App, PayPal, or Apple Pay — but tells them to keep most of it as their \"allowance\" and do a small favor in return, such as buying gift cards, paying an outstanding bill, forwarding part of the cash to a \"needy friend,\" or donating to a charity that turns out to be fake. Some victims are also asked to pay back supposed transaction or processing fees, sometimes in Bitcoin. Because the original check or transfer is fake or gets reversed once the bank catches it, the victim is left owing the bank for the full amount they already sent out of their own pocket.",
+      "redFlags": [
+        "A stranger from a dating or social media app offers unconditional cash in exchange for companionship",
+        "You're told to keep most of a deposited check or transfer and do a small favor in return, like sending part of it back",
+        "Request to buy gift cards, pay an outstanding bill, forward money to a 'needy friend,' or donate to a charity that turns out to be fake",
+        "You're asked to pay 'processing' or 'transaction' fees, sometimes specifically in Bitcoin, before receiving funds"
+      ],
+      "realExamples": [
+        "A BBB Scam Tracker victim reported: \"Wanted me to be a sugar baby 'sent' me $1400 said i could keep $500 but to use $900 on gift cards i immediately canceled everything changed passwords hopefully nothing happens further.\"",
+        "A victim described being asked to transfer part of a deposit to the scammer's 'needy friend,' pay an outstanding bill, or donate to a charity that turned out to be fake.",
+        "Another victim reported a scammer who made a deposit but then had the victim's bank account restricted, demanding the victim's Social Security number and ID before 'releasing' verification."
+      ],
+      "source": "Better Business Bureau, https://www.bbb.org/article/scams/24089-bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Social Media"
       ],
       "isAIDiscovered": true
     }
