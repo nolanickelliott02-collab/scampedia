@@ -88,7 +88,7 @@ jobs:
           REASON: ${{ steps.generate.outputs.reason || steps.generate.outputs.error || 'no reason reported' }}
           SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
         run: |
-          curl -sS --max-time 15 -X POST https://api.sendgrid.com/v3/mail/send \
+          curl -sS --fail-with-body --max-time 15 -X POST https://api.sendgrid.com/v3/mail/send \
             -H "Authorization: Bearer $SENDGRID_API_KEY" \
             -H "Content-Type: application/json" \
             -d "$(node -e '
@@ -106,7 +106,7 @@ jobs:
                 }]
               }))
             ')" \
-            || echo "Email alert failed, continuing anyway."
+            || { echo "::error::The alert email was not sent (see SendGrid's answer above). Failing this run so GitHub reports it instead."; exit 1; }
       - name: Save any triage-rejected candidates to the review queue
         # writeToReviewQueue() writes rejected candidates to review/ on this
         # runner's disk; this commits them so they aren't lost when the job
@@ -193,7 +193,7 @@ jobs:
           SENDGRID_API_KEY: ${{ secrets.SENDGRID_API_KEY }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          curl -sS --max-time 15 -X POST https://api.sendgrid.com/v3/mail/send \
+          curl -sS --fail-with-body --max-time 15 -X POST https://api.sendgrid.com/v3/mail/send \
             -H "Authorization: Bearer $SENDGRID_API_KEY" \
             -H "Content-Type: application/json" \
             -d "$(node -e '
@@ -209,4 +209,4 @@ jobs:
                 }]
               }))
             ')" \
-            || echo "Failure alert email failed too — nothing more this job can do."
+            || echo "::error::The failure alert email was not sent (see SendGrid's answer above)."
