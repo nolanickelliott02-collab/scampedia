@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "200",
+    "slug": "outage-triggered-social-media-tech-support-scam",
+    "title": "Outage-Triggered Social Media Tech Support Scam",
+    "summary": "Scammers monitor social media for people complaining about real app or service outages, then pose as official company support to trick frustrated users into handing over verification codes, remote device access, or \"restoration fees.\"",
+    "category": "Tech Scam",
+    "firstReported": "2026-11-24",
+    "relatedScams": [
+      "Tech Support Pop-Up Scam",
+      "Search Parameter Injection Fake Support Number Scam",
+      "Social Media Account Takeover Scam"
+    ],
+    "safetyTips": [
+      "Verify support channels by going directly to the company's official app or typing its website address yourself rather than clicking links in replies",
+      "Keep passwords and verification codes private and never read them back to anyone who contacts you",
+      "Decline requests for remote access from unexpected callers or social media contacts, even during a real outage",
+      "Wait for outages to be resolved through official channels rather than engaging with anyone who contacts you first"
+    ],
+    "datePublished": "2026-12-26T20:36:45.278Z",
+    "howItWorks": "When a popular app or tech platform suffers a real outage, frustrated users often vent on social media. Scammers watch for these complaints and quickly reply using accounts dressed up with a company's logo, offering to help restore access. The same con can also start with an unexpected phone call or a pop-up urging the victim to dial \"tech support\" after an outage. Once the victim engages, the scammer may ask them to read back a one-time verification code, grant remote control of their device, or pay a fee to \"restore access\" — and once that access or code is handed over, the scammer can get into real accounts, steal personal information, or install malware.",
+    "redFlags": [
+      "An account with a company logo replies to your social media complaint within minutes offering to fix things via direct message",
+      "You're asked to read back a one-time verification code to someone claiming to be support staff",
+      "The 'helper' asks for remote access to your device or payment to restore access after an outage",
+      "Contact comes from someone who found you rather than a channel you looked up yourself",
+      "Urgency to act immediately while an outage is still generating public complaints"
+    ],
+    "realExamples": [
+      "BBB describes a scenario where a user posts on social media that an app is down, and minutes later an account with the company's logo replies offering to help restore access",
+      "BBB notes the same scam can begin with an unexpected call or a pop-up instructing the victim to dial 'tech support' following a real outage"
+    ],
+    "source": "Better Business Bureau, https://www.bbb.org/article/scams/44604-bbb-scam-alert-watch-out-for-tech-support-scams-after-an-outage",
+    "spreadPlatforms": [
+      "Social Media",
+      "Phone Calls",
+      "Pop-Up Ads"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Tech Support Pop-Up Scam",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Tech Scam",
+    "suggestedAliases": [
+      "Outage Tech Support Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.6,
+    "reasoning": "This is fundamentally the same tech support impersonation scam already covered by 'Tech Support Pop-Up Scam' (fake support contact leading to remote access/verification code theft/fee payment); the only new wrinkle is the social-media/outage trigger as an additional lure vector, which is a variant rather than a distinct pattern."
+  },
+  "queuedAt": "2026-12-26T20:36:50.052Z"
+}
