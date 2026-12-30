@@ -1,6 +1,6 @@
 {
-  "version": 172,
-  "lastUpdated": "2026-12-30T03:31:02.989Z",
+  "version": 173,
+  "lastUpdated": "2026-12-30T22:36:14.509Z",
   "reports": [
     {
       "id": "1",
@@ -7856,6 +7856,45 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "204",
+      "slug": "aafes-military-exchange-200-e-gift-card-email-scam",
+      "title": "AAFES Military Exchange \"$200 e-Gift Card\" Email Scam",
+      "summary": "Scammers sent emails spoofed to look like they came from ShopMyExchange, the Army and Air Force Exchange Service's online shopping site, offering military shoppers a free $200 e-gift card to steal personal information and computer access.",
+      "category": "Phone Scam",
+      "firstReported": "2026-12-29",
+      "relatedScams": [
+        "Phishing Email Scam",
+        "Gift Card Draining Scam",
+        "Fake Retail Coupon / Promo Code Scam"
+      ],
+      "safetyTips": [
+        "Remember that AAFES e-gift cards are only sent by email when purchased directly through ShopMyExchange.com, never unsolicited",
+        "Don't click links or buttons in unexpected gift card emails; instead go directly to the retailer's official website to check your account",
+        "Verify suspicious emails by contacting the official customer relations channel directly rather than replying to the email or using its links",
+        "Check the full sender email address, not just the display name, for mismatched or unofficial domains",
+        "Report suspected phishing emails to the organization being impersonated so they can warn other customers"
+      ],
+      "datePublished": "2026-12-30T22:35:57.259Z",
+      "howItWorks": "Members of the military community received emails appearing to come from ShopMyExchange, the online shopping benefit site for the Army and Air Force Exchange Service (AAFES, known as \"the Exchange\"), claiming they'd been awarded a free $200 e-gift card. The emails copied official Exchange branding and even included the recipient's name tied to their AAFES account, a secure site that requires military credential authentication to shop, making the message look personalized and legitimate. Victims were urged to click a \"View eGift Card\" button, which could compromise their computer and personal information. AAFES said a bad actor misused a third-party marketing service not affiliated with the Exchange to send the email and copy its branding, rather than breaching Exchange systems directly, though the attacker still had access to account holders' names and email addresses through that outside vendor.",
+      "redFlags": [
+        "Unsolicited email claiming you've won or been awarded a free gift card you didn't purchase",
+        "Sender address doesn't match the official exchange domain (one version came from a 'bloomreach' marketing domain, not an Exchange or .mil address)",
+        "Urgent call-to-action button like \"View eGift Card\" pushing you to click immediately",
+        "Message arrives during a high-traffic shopping season (holidays) when people expect gift card promotions",
+        "Email claims to be from a benefit site that normally only sends gift cards after an actual purchase"
+      ],
+      "realExamples": [
+        "In December 2026, AAFES warned on social media that customers were receiving emails appearing to come from ShopMyExchange offering a free $200 e-gift card, with a \"View eGift Card\" button designed to compromise personal information.",
+        "AAFES spokeswoman Julie Mitchell confirmed the email used real recipient names tied to Exchange shopping accounts, but said a bad actor had misused an unaffiliated third-party marketing company to send it, copying Exchange branding to appear authentic."
+      ],
+      "source": "Military Times, https://www.militarytimes.com/news/2026/12/29/military-exchange-warns-of-new-email-scam/",
+      "spreadPlatforms": [
+        "Email",
+        "Social Media"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
