@@ -1,6 +1,6 @@
 {
-  "version": 170,
-  "lastUpdated": "2026-12-29T22:34:50.853Z",
+  "version": 172,
+  "lastUpdated": "2026-12-30T03:31:02.989Z",
   "reports": [
     {
       "id": "1",
@@ -7779,6 +7779,83 @@
         "Social Media"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "202",
+      "slug": "oauth-consent-phishing-account-takeover-scam",
+      "title": "OAuth Consent Phishing Account Takeover Scam",
+      "summary": "Scammers trick targets into clicking \"Allow\" on a legitimate communication provider's permission screen for a malicious app, granting attackers persistent access to email and files that survives a password change.",
+      "category": "Tech Scam",
+      "firstReported": "2025-12-01",
+      "relatedScams": [
+        "Kali365 Device Code Phishing-as-a-Service Scam",
+        "Phishing Email Scam",
+        "Social Media Account Takeover Scam"
+      ],
+      "safetyTips": [
+        "Increase scrutiny of communications from unfamiliar phone numbers, accounts, or contacts that are not part of a known contact list",
+        "Independently verify the identity of the sender before clicking any links or granting authorization",
+        "Only grant authorization to trusted applications",
+        "If you suspect you've approved a malicious app, go directly into your account's application security settings and invalidate the token — simply changing your password will not remove the access",
+        "Report suspected incidents to your local FBI field office or the Internet Crime Complaint Center (IC3) at www.ic3.gov, and maintain screenshots of the messages"
+      ],
+      "datePublished": "2026-12-30T03:25:56.018Z",
+      "howItWorks": "Instead of stealing a password directly, criminals register a malicious application through legitimate OAuth authorization protocols and give it a trustworthy-sounding name, such as a file-sharing service. Posing as government officials, media, publicly known personalities, or event coordinators/planners, they message a target's personal account directly—often via a commercial messaging app or phishing email—and ask them to access a link under the guise of reviewing a document or verifying their identity through the application. The victim is redirected to a legitimate communication provider permission request screen, so it looks completely legitimate, but when the victim clicks \"Allow,\" they unknowingly grant the attacker's app high-level access to their account data such as email and files. Because access is granted through a token rather than a stolen password, changing the password afterward does nothing to remove the attacker's access—it can only be revoked by the victim invalidating the token in their application security settings.",
+      "redFlags": [
+        "An unsolicited message from someone posing as a government official, media representative, publicly known personality, or event coordinator/planner asking you to access a link, review a document, or verify your identity through a third-party app",
+        "A request arrives via direct message on a commercial messaging app or phishing email from an unfamiliar phone number, account, or contact not on your known contact list",
+        "You're asked to click \"Allow\" or grant permissions on a legitimate communication provider's permission request screen tied to an unfamiliar or malicious application",
+        "The requesting app's name is presented as a trustworthy file-sharing or identity-verification service but is controlled by an unknown actor"
+      ],
+      "realExamples": [
+        "Since late 2025, malicious cyber actors have targeted prominent individuals, their family members, and personal acquaintances by directly messaging personal accounts with malicious links using OAuth consent phishing, impersonating government officials, media, and other publicly known personalities on a commercial messaging application to solicit access to a malicious link under the guise of a file sharing service",
+        "Previous phishing campaigns impersonated event coordinators and planners, sending malicious links to targets under the guise of an event invitation and the need to verify the target's identity through a malicious application under the actor's control",
+        "Once permission is obtained, access can only be revoked by the victim invalidating the token in their application security settings, not by changing the password"
+      ],
+      "source": "FBI/IC3 Public Service Announcement, \"Malicious Cyber Actors Gain Access to Victim Accounts Through Consent Phishing,\" Alert Number I-090126-PSA, https://www.ic3.gov/PSA/2026/PSA260901",
+      "spreadPlatforms": [
+        "Commercial Messaging Apps",
+        "Email"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "203",
+      "slug": "prop-money-facebook-marketplace-payment-scam",
+      "title": "Prop Money Facebook Marketplace Payment Scam",
+      "summary": "Scammers \"buy\" items listed on Facebook Marketplace and other online marketplaces by paying with realistic-looking fake \"prop money\" bills meant for movie productions, then vanish before the seller realizes the cash is counterfeit.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-10-15",
+      "relatedScams": [
+        "Online Marketplace Buyer Scam",
+        "Fake Online Store Scam"
+      ],
+      "safetyTips": [
+        "Meet marketplace buyers at a police station instead of a private location",
+        "Inspect every bill closely for signs it may be prop or novelty money",
+        "Avoid rushing the transaction, and don't let a buyer pressure you to complete it quickly",
+        "Contact your local police department and file a complaint with the Attorney General's Consumer Protection Team if you suspect you've been scammed"
+      ],
+      "datePublished": "2026-12-30T03:30:25.196Z",
+      "howItWorks": "A scammer responds to a listing on Facebook Marketplace or a similar platform and arranges to meet the seller in person to buy the item. At the meetup, the buyer hands over a stack of cash that looks genuine at a glance but is actually \"prop money\" printed for film and TV use and labeled \"For Motion Picture Purposes.\" The seller, often in a rush or not inspecting each bill closely, accepts the fake cash and hands over the merchandise, after which the scammer blocks the seller's contact information immediately after the exchange, leaving the victim with worthless paper instead of payment.",
+      "redFlags": [
+        "Buyer insists on meeting somewhere other than a safe, public location like a police station",
+        "Buyer pressures the seller to hurry through the exchange or rushes the counting of cash",
+        "Buyer blocks or becomes unreachable immediately after the transaction",
+        "Payment is offered in an unusual form, including prop money, wire transfers, prepaid debit or gift cards, or pay apps"
+      ],
+      "realExamples": [
+        "Michigan Attorney General Dana Nessel reissued a consumer alert after numerous social media reports surfaced of Michigan residents being paid with realistic prop money marked \"For Motion Picture Purposes\" for items sold on Facebook Marketplace and similar platforms, with the buyer typically meeting the seller in person, presenting the fake cash, and then blocking the seller immediately after the exchange."
+      ],
+      "source": "Michigan Attorney General, https://www.michigan.gov/ag/news/press-releases/2025/10/15/attorney-general-nessel-reissues-consumer-alert-on-recognizing-scams-following-reports-of-prop-money",
+      "spreadPlatforms": [
+        "Facebook Marketplace",
+        "Social Media",
+        "In-Person Transactions"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
