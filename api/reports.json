@@ -1,6 +1,6 @@
 {
-  "version": 174,
-  "lastUpdated": "2026-12-31T03:39:58.840Z",
+  "version": 175,
+  "lastUpdated": "2026-12-31T22:27:19.278Z",
   "reports": [
     {
       "id": "1",
@@ -7932,6 +7932,40 @@
       ],
       "isAIDiscovered": true,
       "isGovSourced": true
+    },
+    {
+      "id": "206",
+      "slug": "fake-amazon-liquidation-pallet-mystery-box-scam",
+      "title": "Fake Amazon Liquidation Pallet / Mystery Box Scam",
+      "summary": "Scam ads on Facebook promise \"Amazon warehouse return pallets\" or \"mystery boxes\" full of electronics for as little as $1, but the sites are fake storefronts that steal payment and personal data instead of shipping real merchandise.",
+      "category": "Shopping Scam",
+      "firstReported": "2022-11-06",
+      "relatedScams": [
+        "Fake Online Store Scam",
+        "Fake Retail Coupon / Promo Code Scam"
+      ],
+      "safetyTips": [
+        "Be skeptical of Facebook posts claiming Amazon warehouses are giving away pallets of return packages for very low prices like $1",
+        "Only buy liquidation pallets through reputable liquidation companies rather than social media posts or unknown websites",
+        "Look for online reviews and the experiences of other resellers before buying from a liquidation pallet seller",
+        "Consider reputable options such as Liquidation.com, B-Stock (bstocksupply.com), or 888lots.com, or search for a liquidation warehouse near you so you can inspect pallets in person"
+      ],
+      "datePublished": "2026-12-31T22:26:39.749Z",
+      "howItWorks": "Scammers use Facebook posts claiming Amazon warehouses are giving away pallets of return packages for $1 each, listing items like appliances, iPhones, and various kitchen products. These claims are not true, and the posts exist only to steal money or personal and financial information. Victims who respond to these posts are directed to fake Amazon liquidation pallet websites, and the vast majority of sites claiming to sell Amazon liquidation pallets online are scams rather than legitimate sellers.",
+      "redFlags": [
+        "A pallet advertised for as little as $1, far below what a real pallet sale would involve",
+        "The claim that items included are specific desirable goods like appliances, iPhones, and various kitchen products with no real manifest or verification",
+        "Offers found through Facebook posts rather than a reputable liquidation company or marketplace",
+        "The seller's site is not one of the established, reputable liquidation platforms"
+      ],
+      "realExamples": [
+        "A Facebook post promoting an Amazon warehouse pallet sale, claiming pallets of return packages containing appliances, iPhones, and kitchen products were being given away for $1 each, which turned out to be a scam to steal money and personal or financial information."
+      ],
+      "source": "OnlineThreatAlerts, https://www.onlinethreatalerts.com/article/2022/11/6/is-amazon-warehouse-pallet-sale-legit-or-a-scam/",
+      "spreadPlatforms": [
+        "Facebook"
+      ],
+      "isAIDiscovered": true
     }
   ]
 }
