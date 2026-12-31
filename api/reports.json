@@ -1,6 +1,6 @@
 {
-  "version": 173,
-  "lastUpdated": "2026-12-30T22:36:14.509Z",
+  "version": 174,
+  "lastUpdated": "2026-12-31T03:39:58.840Z",
   "reports": [
     {
       "id": "1",
@@ -7895,6 +7895,43 @@
         "Social Media"
       ],
       "isAIDiscovered": true
+    },
+    {
+      "id": "205",
+      "slug": "false-fuel-tax-credit-claims-scam",
+      "title": "False Fuel Tax Credit Claims Scam",
+      "summary": "Promoters, ghost preparers, and social media influencers convince taxpayers who don't qualify to file for the Fuel Tax Credit, a narrow tax break meant only for off-highway business and farming fuel use, generating inflated refund claims that expose victims to IRS penalties and compliance action.",
+      "category": "Government Scam",
+      "firstReported": "2025-02-27",
+      "relatedScams": [
+        "Ghost Tax Preparer Scam",
+        "Offer in Compromise (OIC) Mill Tax Debt Relief Scam"
+      ],
+      "safetyTips": [
+        "Only claim the Fuel Tax Credit if you have genuine off-highway business or farming fuel use, and review the official eligibility rules for Form 4136 on IRS.gov before filing",
+        "Be skeptical of any tax advice encountered on social media promising big refunds or suggesting the IRS is keeping a tax credit secret from you",
+        "Choose a tax professional carefully, and don't trust a preparer who doesn't sign the return, falsifies tax information, or charges fees based on your refund amount",
+        "If you receive an IRS letter questioning a Fuel Tax Credit claim, review the FAQs and next steps the IRS provides rather than ignoring it"
+      ],
+      "datePublished": "2026-12-31T03:39:16.658Z",
+      "howItWorks": "The Fuel Tax Credit is a legitimate tax break claimed on Form 4136, Credit for Federal Tax Paid on Fuels, but it is only available to a narrow group of taxpayers with off-highway business or farming fuel use. Dishonest or uninformed tax preparers, \"ghost\" preparers who won't sign returns, and bad tax advice on social media mislead ordinary taxpayers into believing they are eligible, sometimes charging large upfront fees or fees based on the refund amount. The IRS has warned that misleading social media advice leads to false claims for the fuel tax credit, among other credits, and that this can lead to delayed refunds, audits, or other consequences like fines. Because of concerns about these false claims, the IRS and the Coalition Against Scam and Scheme Threats (CASST) announced 2025 filing season changes, including a new fuel tax credit statement and increased review of claims involving Form 4136.",
+      "redFlags": [
+        "A preparer, promoter, or social media post claims you qualify for a 'secret' or little-known Fuel Tax Credit even though you don't own a farm or operate off-highway business vehicles",
+        "The preparer charges a large upfront fee or a fee based on your refund amount",
+        "Advice comes from a social media post or influencer rather than a licensed tax professional or IRS.gov",
+        "The preparer won't sign the return (a 'ghost preparer')"
+      ],
+      "realExamples": [
+        "The IRS warned taxpayers they may be scam victims if they filed for big refunds, noting that misleading advice leads to false claims for the fuel tax credit, sick and family leave credit, and household employment taxes",
+        "The IRS's 2025 Dirty Dozen list warned about false Fuel Tax Credit claims, cautioning taxpayers to be wary of scammers and noting heightened review of claims involving Form 4136, Credit for Federal Tax Paid on Fuels"
+      ],
+      "source": "IRS, \"News releases for February 2025\" (IR-2025-26, Dirty Dozen tax scams for 2025), https://www.irs.gov/newsroom/news-releases-for-february-2025 ; IRS, \"Recognize tax scams and fraud,\" https://www.irs.gov/help/tax-scams/recognize-tax-scams-and-fraud",
+      "spreadPlatforms": [
+        "Social Media",
+        "Tax Preparers/Promoters"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
     }
   ]
 }
