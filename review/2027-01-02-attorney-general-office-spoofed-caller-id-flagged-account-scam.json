@@ -1,0 +1,53 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "208",
+    "slug": "attorney-general-office-spoofed-caller-id-flagged-account-scam",
+    "title": "Attorney General Office Spoofed Caller ID \"Flagged Account\" Scam",
+    "summary": "Scammers spoof caller ID to display a real state Attorney General's Consumer Protection Division phone number, then falsely claim the victim's accounts have been \"flagged\" and will be shut down unless they pay immediately.",
+    "category": "Government Scam",
+    "firstReported": "2025-06-27",
+    "relatedScams": [
+      "CFPB Imposter Scam",
+      "Phantom Debt Collector Scam"
+    ],
+    "safetyTips": [
+      "Know that a state Department of Attorney General will never call to demand money, charge a fee to resolve a \"flagged account,\" or negotiate credit card debt over the phone",
+      "Hang up on any unsolicited caller claiming to be from a government consumer protection office and contact that office directly using a number you look up yourself",
+      "Never give personal or financial information to an unsolicited caller, even if caller ID shows a legitimate-looking government number",
+      "Report suspected scam calls to your state Attorney General's Consumer Protection Team"
+    ],
+    "datePublished": "2027-01-02T03:21:41.655Z",
+    "howItWorks": "Fraudsters use caller ID spoofing technology to make an incoming call appear to come from a real, legitimate phone number belonging to a state Department of Attorney General's Consumer Protection Division. Once the victim answers, the caller falsely claims the recipient's personal information has been \"flagged\" with credit agencies and warns that their credit cards and bank accounts will soon be shut down unless an immediate payment is made. The goal is to pressure the victim into handing over money or personal/financial information on the spot, out of fear that their accounts are about to be frozen.",
+    "redFlags": [
+      "Caller ID shows a real government Consumer Protection office number, but the call demands immediate payment",
+      "Claims your accounts have been \"flagged\" with credit agencies and will be shut down without quick action",
+      "Pressure to pay immediately over the phone to resolve the supposed problem",
+      "Offers to \"negotiate\" your credit card debt over the phone",
+      "Unsolicited call asking you to provide personal or financial information"
+    ],
+    "realExamples": [
+      "Michigan Attorney General Dana Nessel issued a June 27, 2025 alert describing scammers who spoofed caller ID to show the \"Consumer Protection Division\" using a real phone number connected with the Department, then told victims their information was flagged and accounts would be shut down without immediate payment."
+    ],
+    "source": "Michigan Department of Attorney General, https://www.michigan.gov/ag/news/press-releases/2025/06/27/attorney-general-nessel-warns-of-scam-spoofing-department-of-attorney-general",
+    "spreadPlatforms": [
+      "Phone Calls"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "SSA Imposter Scam Using Real Employee Names and Fake Badges",
+    "novelty": "known-variant",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Government Scam",
+    "suggestedAliases": [],
+    "focusesOnUS": true,
+    "confidence": 0.4,
+    "reasoning": "This is a government-official caller ID spoofing scam demanding immediate payment to avoid account shutdown — essentially the same mechanism already covered by multiple entries in the database such as 'Fake Bank Fraud Alert Scam', 'HHS-OIG Telephone Number Spoofing Scam', and 'CFPB Imposter Scam', which involve spoofed government/agency numbers and urgent threats to pressure victims into paying. The specific agency (state Attorney General) is a minor variant rather than a structurally new pattern."
+  },
+  "queuedAt": "2027-01-02T03:21:49.690Z"
+}
