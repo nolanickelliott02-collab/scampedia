@@ -1,0 +1,47 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "207",
+    "slug": "professional-squatter-forged-lease-home-takeover-scam",
+    "title": "Professional Squatter Forged Lease Home Takeover Scam",
+    "summary": "Organized \"professional squatters\" target vacant or absentee-owned homes, moving in with forged leases, fake deeds, and stolen identities, then use the fraudulent paperwork to stall police and courts while demanding large cash payouts to leave.",
+    "category": "Rental Scam",
+    "firstReported": "2026-07-05",
+    "relatedScams": [
+      "Vacant Land & Seller Impersonation Deed Fraud Scam",
+      "Fake Rental Listing Scam",
+      "Impersonated Real Estate Agent Social Media Rental Scam"
+    ],
+    "safetyTips": [
+      "Physically check on vacant, second, or inherited homes regularly, or hire a licensed property manager to do so",
+      "Keep ownership documents, insurance records, and a clear paper trail readily accessible to quickly disprove a forged lease or deed",
+      "Change locks, monitor mail, and consider security cameras or alarm systems on any unoccupied property",
+      "Report suspected squatting and forged documents to police as a criminal matter, not just a civil landlord-tenant dispute, and push for fraud/identity-theft investigation",
+      "Be wary of negotiating directly or paying cash to get an occupant to leave; involve law enforcement and an attorney instead"
+    ],
+    "datePublished": "2027-01-01T22:33:22.509Z",
+    "howItWorks": "Scammers identify homes that sit empty — second homes, inherited properties, or houses between tenants — and break in or move in without permission. When confronted by police or the owner, they produce a forged lease, a fake deed, or other fraudulent paperwork designed to make the takeover look like a legitimate landlord-tenant dispute rather than a crime, buying time under tenant-protection rules. According to a former LAPD lieutenant and a veteran private investigator who described the scheme to Fox News, some cases go far beyond occupying an empty house and involve identity theft, forged property documents, and extortion-style demands for money, with occupants sometimes refusing to leave unless paid tens of thousands of dollars or more. Investigators say these squatters increasingly coordinate through online forums and social media groups, where self-described \"criminal consultants\" provide step-by-step instructions on how to exploit tenant-protection laws and delay removal, and in some instances the fraud escalates to forged paperwork used to fraudulently transfer title to the property itself.",
+    "redFlags": [
+      "A stranger is found living in or controlling a property the owner never rented or sold to them",
+      "The occupant produces a lease, deed, or notarized document the legitimate owner never signed or has never seen before",
+      "The occupant demands a lump-sum cash payment before they will leave (a \"cash for keys\" style payoff)",
+      "The property was vacant, absentee-owned, or recently inherited and not actively monitored",
+      "Occupants reference online groups, forums, or guides that coach people on how to exploit tenant-protection laws to delay eviction"
+    ],
+    "realExamples": [
+      "A Long Beach case described by an investigator in which squatters occupying a home demanded roughly half a million dollars and fraudulently transferred the title to the house via a quitclaim deed",
+      "Former LAPD Lieutenant Moses Castillo and private investigator Michael Youssef describing a pattern of Los Angeles homeowners being \"held hostage in their own homes\" by occupants using forged leases and fake deeds",
+      "Investigators describing squatters who rely on online forums, social media groups, and so-called \"criminal consultants\" offering instructions on exploiting tenant-protection laws"
+    ],
+    "source": "Fox News, https://www.foxnews.com/us/homeowners-terrorized-pro-squatters-turning-dreams-nightmares-palm-lined-paradise-experts-say",
+    "spreadPlatforms": [
+      "Social Media",
+      "Online Forums"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "reasoning": "Held in review of PR #67 (2027-01-02): rests on two investigators' claims about Los Angeles in one Fox News article, but is written as a proven, widespread pattern. Needs a police, court or government source."
+  },
+  "queuedAt": "2027-01-02T14:00:00.000Z"
+}
