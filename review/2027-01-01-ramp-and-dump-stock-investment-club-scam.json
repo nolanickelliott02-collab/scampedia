@@ -1,0 +1,58 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "207",
+    "slug": "ramp-and-dump-stock-investment-club-scam",
+    "title": "Ramp-and-Dump Stock Investment Club Scam",
+    "summary": "Fraudsters lure US stock investors into fake \"investment clubs\" on social media and messaging apps, then secretly inflate a low-priced stock's price before dumping their shares and leaving members with heavy losses.",
+    "category": "Investment Scam",
+    "firstReported": "2025-07-03",
+    "relatedScams": [
+      "Pump and Dump Scam",
+      "Fake Trading App Scam"
+    ],
+    "safetyTips": [
+      "Be skeptical of unsolicited investment tips or invitations to \"exclusive\" investment clubs received via text, social media ads, or messaging apps",
+      "Verify any brokerage firm or analyst's identity directly through the firm's official website or regulator records before acting on a tip",
+      "Never share personal information or brokerage account access with people you met through an online investment club",
+      "Report suspected investment fraud immediately to the FBI Internet Crime Complaint Center (IC3) at www.ic3.gov"
+    ],
+    "datePublished": "2027-01-01T03:46:28.277Z",
+    "howItWorks": "The scheme, which the FBI calls a \"ramp-and-dump\" stock manipulation, targets US investors through online engagement, often via social media advertisements or messages promoting an \"investment club\" of fellow investors, some of which may be bots or fake accounts, and these promotions typically direct victims to secure messaging apps where the group operates. To appear credible, perpetrators may impersonate legitimate brokerage firms or well-known stock analysts. The criminals secretly control a large volume of a low-priced stock and coordinate efforts to inflate its price (\"ramp up\") by encouraging investment club members to purchase shares over a period of several weeks or months, and once the price is artificially elevated, they sell off (\"dump\") their shares at a profit, leaving unsuspecting investors with significant losses as the stock value collapses.",
+    "redFlags": [
+      "Unsolicited investment tips received via \"accidental\" text messages or social media advertisements linking to online investment clubs, often hosted on secure messaging apps",
+      "Perpetrators impersonating legitimate brokerage firms or well-known stock analysts to appear credible",
+      "Group pressure or coordinated encouragement to buy a specific low-priced stock over several weeks or months",
+      "Anyone requesting personal information, access to your financial accounts, or offering a financial benefit in exchange for sharing information or opening an account"
+    ],
+    "realExamples": [
+      "FBI IC3 reported at least a 300 percent increase in victim complaints referencing ramp-and-dump stock fraud in 2025 compared to 2024",
+      "Scammers promote \"investment club\" groups on secure messaging apps, populated partly by bot or fake accounts, to coordinate buying of a targeted low-priced stock before insiders sell off their shares"
+    ],
+    "source": "FBI Internet Crime Complaint Center (IC3), https://www.ic3.gov/PSA/2025/PSA250703",
+    "spreadPlatforms": [
+      "Social Media",
+      "Text Messages",
+      "Messaging Apps (e.g. WhatsApp, Telegram, Signal)"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Pump and Dump Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "high",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Investment Scam",
+    "suggestedAliases": [
+      "Ramp-and-Dump Stock Fraud",
+      "Investment Club Fraud"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.75,
+    "reasoning": "This is essentially a modernized version of the classic \"Pump and Dump Scam\" already in the database—artificially inflating a low-priced stock before insiders sell off shares—just rebranded by the FBI as 'ramp-and-dump' and delivered via social media/messaging app 'investment clubs'. While the delivery mechanism (fake investment clubs on secure messaging apps, bot accounts, impersonated analysts) is a notable twist, the core fraud mechanic is identical to the existing Pump and Dump Scam entry."
+  },
+  "queuedAt": "2027-01-01T03:46:35.244Z"
+}

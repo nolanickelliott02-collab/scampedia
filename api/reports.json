@@ -1,6 +1,6 @@
 {
-  "version": 169,
-  "lastUpdated": "2026-12-26T20:41:08.399Z",
+  "version": 176,
+  "lastUpdated": "2027-01-01T22:33:59.178Z",
   "reports": [
     {
       "id": "1",
@@ -7737,6 +7737,235 @@
         "Phone Calls",
         "Text Messages",
         "Fake Websites"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "201",
+      "slug": "sugar-daddy-sugar-momma-romance-scam",
+      "title": "\"Sugar Daddy/Sugar Momma\" Romance Scam",
+      "summary": "A dating or social media contact offers to become your \"sugar daddy\" or \"sugar momma,\" promising a generous weekly allowance in exchange for affection — but the \"allowance\" is a fake check or reversible transfer, and victims are tricked into sending real money back before the fraud is discovered.",
+      "category": "Romance Scam",
+      "firstReported": "2021-04-19",
+      "relatedScams": [
+        "Romance / Military Scam",
+        "Catfishing Scam",
+        "Mail Theft Check Washing/Check Cooking Scam"
+      ],
+      "safetyTips": [
+        "Know your rights and responsibilities when it comes to using checks — banks may make funds available before the check actually clears, and can recover the money from you if it turns out to be fake",
+        "Research your date first; scammers often steal photos for their profiles, so try a reverse image search, and search online for the person's name, email, or phone number to see what adds up",
+        "Ask specific questions about details given in a profile, since a scammer may stumble over remembering details or making a story fit",
+        "Never send money or sensitive personal information to someone you've never met in person",
+        "Cut off contact if someone asks for financial or personally identifiable information, like your credit card number, bank account number, Social Security number, or other government ID numbers",
+        "Report suspicious offers to BBB Scam Tracker so patterns can be tracked and others can avoid falling victim"
+      ],
+      "datePublished": "2026-12-29T22:34:18.909Z",
+      "howItWorks": "The scam starts with a message through a dating app or social media offering to be your \"sugar momma\" or \"sugar daddy,\" promising to pay a weekly allowance of hundreds or even thousands of dollars just for your affection. The scammer then sends a check or claims to transfer money into the victim's bank account or a peer-to-peer payment service like Cash App, PayPal, or Apple Pay — but tells them to keep most of it as their \"allowance\" and do a small favor in return, such as buying gift cards, paying an outstanding bill, forwarding part of the cash to a \"needy friend,\" or donating to a charity that turns out to be fake. Some victims are also asked to pay back supposed transaction or processing fees, sometimes in Bitcoin. Because the original check or transfer is fake or gets reversed once the bank catches it, the victim is left owing the bank for the full amount they already sent out of their own pocket.",
+      "redFlags": [
+        "A stranger from a dating or social media app offers unconditional cash in exchange for companionship",
+        "You're told to keep most of a deposited check or transfer and do a small favor in return, like sending part of it back",
+        "Request to buy gift cards, pay an outstanding bill, forward money to a 'needy friend,' or donate to a charity that turns out to be fake",
+        "You're asked to pay 'processing' or 'transaction' fees, sometimes specifically in Bitcoin, before receiving funds"
+      ],
+      "realExamples": [
+        "One person told BBB Scam Tracker that a scammer \"sent\" them $1,400, said they could keep $500, and told them to spend $900 on gift cards. They cancelled everything and changed their passwords.",
+        "A victim described being asked to transfer part of a deposit to the scammer's 'needy friend,' pay an outstanding bill, or donate to a charity that turned out to be fake.",
+        "Another victim reported a scammer who made a deposit but then had the victim's bank account restricted, demanding the victim's Social Security number and ID before 'releasing' verification."
+      ],
+      "source": "Better Business Bureau, https://www.bbb.org/article/scams/24089-bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma ; BBB Serving Wisconsin via Urban Milwaukee (April 2021), https://urbanmilwaukee.com/pressrelease/bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma/",
+      "spreadPlatforms": [
+        "Dating Apps",
+        "Social Media"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "202",
+      "slug": "oauth-consent-phishing-account-takeover-scam",
+      "title": "OAuth Consent Phishing Account Takeover Scam",
+      "summary": "Scammers trick targets into clicking \"Allow\" on a legitimate communication provider's permission screen for a malicious app, granting attackers persistent access to email and files that survives a password change.",
+      "category": "Tech Scam",
+      "firstReported": "2025-12-01",
+      "relatedScams": [
+        "Kali365 Device Code Phishing-as-a-Service Scam",
+        "Phishing Email Scam",
+        "Social Media Account Takeover Scam"
+      ],
+      "safetyTips": [
+        "Increase scrutiny of communications from unfamiliar phone numbers, accounts, or contacts that are not part of a known contact list",
+        "Independently verify the identity of the sender before clicking any links or granting authorization",
+        "Only grant authorization to trusted applications",
+        "If you suspect you've approved a malicious app, go directly into your account's application security settings and invalidate the token — simply changing your password will not remove the access",
+        "Report suspected incidents to your local FBI field office or the Internet Crime Complaint Center (IC3) at www.ic3.gov, and maintain screenshots of the messages"
+      ],
+      "datePublished": "2026-12-30T03:25:56.018Z",
+      "howItWorks": "Instead of stealing a password directly, criminals register a malicious application through legitimate OAuth authorization protocols and give it a trustworthy-sounding name, such as a file-sharing service. Posing as government officials, media, publicly known personalities, or event coordinators/planners, they message a target's personal account directly—often via a commercial messaging app or phishing email—and ask them to access a link under the guise of reviewing a document or verifying their identity through the application. The victim is redirected to a legitimate communication provider permission request screen, so it looks completely legitimate, but when the victim clicks \"Allow,\" they unknowingly grant the attacker's app high-level access to their account data such as email and files. Because access is granted through a token rather than a stolen password, changing the password afterward does nothing to remove the attacker's access—it can only be revoked by the victim invalidating the token in their application security settings.",
+      "redFlags": [
+        "An unsolicited message from someone posing as a government official, media representative, publicly known personality, or event coordinator/planner asking you to access a link, review a document, or verify your identity through a third-party app",
+        "A request arrives via direct message on a commercial messaging app or phishing email from an unfamiliar phone number, account, or contact not on your known contact list",
+        "You're asked to click \"Allow\" or grant permissions on a legitimate communication provider's permission request screen tied to an unfamiliar or malicious application",
+        "The requesting app's name is presented as a trustworthy file-sharing or identity-verification service but is controlled by an unknown actor"
+      ],
+      "realExamples": [
+        "Since late 2025, malicious cyber actors have targeted prominent individuals, their family members, and personal acquaintances by directly messaging personal accounts with malicious links using OAuth consent phishing, impersonating government officials, media, and other publicly known personalities on a commercial messaging application to solicit access to a malicious link under the guise of a file sharing service",
+        "Previous phishing campaigns impersonated event coordinators and planners, sending malicious links to targets under the guise of an event invitation and the need to verify the target's identity through a malicious application under the actor's control",
+        "Once permission is obtained, access can only be revoked by the victim invalidating the token in their application security settings, not by changing the password"
+      ],
+      "source": "FBI/IC3 Public Service Announcement, \"Malicious Cyber Actors Gain Access to Victim Accounts Through Consent Phishing,\" Alert Number I-090126-PSA, https://www.ic3.gov/PSA/2026/PSA260901",
+      "spreadPlatforms": [
+        "Commercial Messaging Apps",
+        "Email"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "203",
+      "slug": "prop-money-facebook-marketplace-payment-scam",
+      "title": "Prop Money Facebook Marketplace Payment Scam",
+      "summary": "Scammers \"buy\" items listed on Facebook Marketplace and other online marketplaces by paying with realistic-looking fake \"prop money\" bills meant for movie productions, then vanish before the seller realizes the cash is counterfeit.",
+      "category": "Shopping Scam",
+      "firstReported": "2025-10-15",
+      "relatedScams": [
+        "Online Marketplace Buyer Scam",
+        "Fake Online Store Scam"
+      ],
+      "safetyTips": [
+        "Meet marketplace buyers at a police station instead of a private location",
+        "Inspect every bill closely for signs it may be prop or novelty money",
+        "Avoid rushing the transaction, and don't let a buyer pressure you to complete it quickly",
+        "Contact your local police department and file a complaint with the Attorney General's Consumer Protection Team if you suspect you've been scammed"
+      ],
+      "datePublished": "2026-12-30T03:30:25.196Z",
+      "howItWorks": "A scammer responds to a listing on Facebook Marketplace or a similar platform and arranges to meet the seller in person to buy the item. At the meetup, the buyer hands over a stack of cash that looks genuine at a glance but is actually \"prop money\" printed for film and TV use and labeled \"For Motion Picture Purposes.\" The seller, often in a rush or not inspecting each bill closely, accepts the fake cash and hands over the merchandise, after which the scammer blocks the seller's contact information immediately after the exchange, leaving the victim with worthless paper instead of payment.",
+      "redFlags": [
+        "Buyer insists on meeting somewhere other than a safe, public location like a police station",
+        "Buyer pressures the seller to hurry through the exchange or rushes the counting of cash",
+        "Buyer blocks or becomes unreachable immediately after the transaction",
+        "Payment is offered in an unusual form, including prop money, wire transfers, prepaid debit or gift cards, or pay apps"
+      ],
+      "realExamples": [
+        "Michigan Attorney General Dana Nessel reissued a consumer alert after numerous social media reports surfaced of Michigan residents being paid with realistic prop money marked \"For Motion Picture Purposes\" for items sold on Facebook Marketplace and similar platforms, with the buyer typically meeting the seller in person, presenting the fake cash, and then blocking the seller immediately after the exchange. Her office said it had not yet received direct consumer complaints, but knew of multiple reports involving sellers across Michigan."
+      ],
+      "source": "Michigan Attorney General, https://www.michigan.gov/ag/news/press-releases/2025/10/15/attorney-general-nessel-reissues-consumer-alert-on-recognizing-scams-following-reports-of-prop-money",
+      "spreadPlatforms": [
+        "Facebook Marketplace",
+        "Social Media",
+        "In-Person Transactions"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "204",
+      "slug": "aafes-military-exchange-200-e-gift-card-email-scam",
+      "title": "AAFES Military Exchange \"$200 e-Gift Card\" Email Scam",
+      "summary": "Scammers sent emails spoofed to look like they came from ShopMyExchange, the Army and Air Force Exchange Service's online shopping site, offering military shoppers a free $200 e-gift card to steal personal information and computer access.",
+      "category": "Tech Scam",
+      "firstReported": "2026-12-29",
+      "relatedScams": [
+        "Phishing Email Scam",
+        "Gift Card Draining Scam",
+        "Fake Retail Coupon / Promo Code Scam"
+      ],
+      "safetyTips": [
+        "Remember that AAFES e-gift cards are only sent by email when purchased directly through ShopMyExchange.com, never unsolicited",
+        "Don't click links or buttons in unexpected gift card emails; instead go directly to the retailer's official website to check your account",
+        "Verify suspicious emails by contacting the official customer relations channel directly rather than replying to the email or using its links",
+        "Check the full sender email address, not just the display name, for mismatched or unofficial domains",
+        "Report suspected phishing emails to the organization being impersonated so they can warn other customers"
+      ],
+      "datePublished": "2026-12-30T22:35:57.259Z",
+      "howItWorks": "Members of the military community received emails appearing to come from ShopMyExchange, the online shopping benefit site for the Army and Air Force Exchange Service (AAFES, known as \"the Exchange\"), claiming they'd been awarded a free $200 e-gift card. The emails copied official Exchange branding and even included the recipient's name tied to their AAFES account, a secure site that requires military credential authentication to shop, making the message look personalized and legitimate. Victims were urged to click a \"View eGift Card\" button, which could compromise their computer and personal information. AAFES said a bad actor misused an outside marketing service, one not affiliated with the Exchange, to send the email, and that it has no evidence its own systems or data were affected. The report doesn't say how the sender got people's names and email addresses, and it mentions no confirmed victims.",
+      "redFlags": [
+        "Unsolicited email claiming you've won or been awarded a free gift card you didn't purchase",
+        "Sender address doesn't match the official exchange domain (one version came from a 'bloomreach' marketing domain, not an Exchange or .mil address)",
+        "Urgent call-to-action button like \"View eGift Card\" pushing you to click immediately",
+        "Message arrives during a high-traffic shopping season (holidays) when people expect gift card promotions",
+        "Email claims to be from a benefit site that normally only sends gift cards after an actual purchase"
+      ],
+      "realExamples": [
+        "In December 2026, AAFES warned on social media that customers were receiving emails appearing to come from ShopMyExchange offering a free $200 e-gift card, with a \"View eGift Card\" button designed to compromise personal information.",
+        "AAFES spokeswoman Julie Mitchell confirmed the email used real recipient names tied to Exchange shopping accounts, but said a bad actor had misused an unaffiliated third-party marketing company to send it, copying Exchange branding to appear authentic."
+      ],
+      "source": "Military Times, https://www.militarytimes.com/news/2026/12/29/military-exchange-warns-of-new-email-scam/",
+      "spreadPlatforms": [
+        "Email"
+      ],
+      "isAIDiscovered": true
+    },
+    {
+      "id": "205",
+      "slug": "false-fuel-tax-credit-claims-scam",
+      "title": "False Fuel Tax Credit Claims Scam",
+      "summary": "Promoters, ghost preparers, and social media influencers convince taxpayers who don't qualify to file for the Fuel Tax Credit, a narrow tax break meant only for off-highway business and farming fuel use, generating inflated refund claims that expose victims to IRS penalties and compliance action.",
+      "category": "Government Scam",
+      "firstReported": "2025-02-27",
+      "relatedScams": [
+        "Ghost Tax Preparer Scam",
+        "Offer in Compromise (OIC) Mill Tax Debt Relief Scam"
+      ],
+      "safetyTips": [
+        "Only claim the Fuel Tax Credit if you have genuine off-highway business or farming fuel use, and review the official eligibility rules for Form 4136 on IRS.gov before filing",
+        "Be skeptical of any tax advice encountered on social media promising big refunds or suggesting the IRS is keeping a tax credit secret from you",
+        "Choose a tax professional carefully, and don't trust a preparer who doesn't sign the return, falsifies tax information, or charges fees based on your refund amount",
+        "If you receive an IRS letter questioning a Fuel Tax Credit claim, review the FAQs and next steps the IRS provides rather than ignoring it"
+      ],
+      "datePublished": "2026-12-31T03:39:16.658Z",
+      "howItWorks": "The Fuel Tax Credit is a legitimate tax break claimed on Form 4136, Credit for Federal Tax Paid on Fuels, but it is only available to a narrow group of taxpayers with off-highway business or farming fuel use. Dishonest or uninformed tax preparers, \"ghost\" preparers who won't sign returns, and bad tax advice on social media mislead ordinary taxpayers into believing they are eligible, sometimes charging large upfront fees or fees based on the refund amount. The IRS has warned that misleading social media advice leads to false claims for the fuel tax credit, among other credits, and that this can lead to delayed refunds, audits, or other consequences like fines. Because of concerns about these false claims, the IRS and the Coalition Against Scam and Scheme Threats (CASST) announced 2025 filing season changes, including a new fuel tax credit statement and increased review of claims involving Form 4136.",
+      "redFlags": [
+        "A preparer, promoter, or social media post claims you qualify for a 'secret' or little-known Fuel Tax Credit even though you don't own a farm or operate off-highway business vehicles",
+        "The preparer charges a large upfront fee or a fee based on your refund amount",
+        "Advice comes from a social media post or influencer rather than a licensed tax professional or IRS.gov",
+        "The preparer won't sign the return (a 'ghost preparer')"
+      ],
+      "realExamples": [
+        "The IRS warned taxpayers they may be scam victims if they filed for big refunds, noting that misleading advice leads to false claims for the fuel tax credit, sick and family leave credit, and household employment taxes",
+        "The IRS's 2025 Dirty Dozen list warned about false Fuel Tax Credit claims, cautioning taxpayers to be wary of scammers and noting heightened review of claims involving Form 4136, Credit for Federal Tax Paid on Fuels"
+      ],
+      "source": "IRS, \"News releases for February 2025\" (IR-2025-26, Dirty Dozen tax scams for 2025), https://www.irs.gov/newsroom/news-releases-for-february-2025 ; IRS, \"Recognize tax scams and fraud,\" https://www.irs.gov/help/tax-scams/recognize-tax-scams-and-fraud",
+      "spreadPlatforms": [
+        "Social Media",
+        "Tax Preparers/Promoters"
+      ],
+      "isAIDiscovered": true,
+      "isGovSourced": true
+    },
+    {
+      "id": "206",
+      "slug": "fake-amazon-return-pallet-scam",
+      "title": "Fake Amazon Return Pallet Scam",
+      "summary": "Facebook posts and ads offer pallets of Amazon returns or lost packages for as little as $1. They lead to fake pages that ask for personal and payment details or send people to harmful sites.",
+      "category": "Shopping Scam",
+      "firstReported": "2022-08-18",
+      "relatedScams": [
+        "Fake Online Store Scam",
+        "Fake Retail Coupon / Promo Code Scam"
+      ],
+      "safetyTips": [
+        "Don't fill in forms or click links in posts offering Amazon packages for $1",
+        "Check that a pallet seller lists a real address, phone number and email, and verify them before paying",
+        "Search the company name with the word \"scam\" and check its BBB record",
+        "If you entered card details, tell your bank right away and watch your statements"
+      ],
+      "datePublished": "2026-12-31T22:26:39.749Z",
+      "howItWorks": "Facebook posts claim Amazon warehouses are clearing out returned or lost packages for $1, with items such as iPhones, appliances and kitchen products. The links don't go to Amazon. Snopes found they led to a form asking for personal and financial information, and PolitiFact found links that led to malware. Malwarebytes describes similar pallet ads on social media where the seller takes the money and ships nothing, or uses a fake website to collect card details. Real companies do resell returned goods by the pallet, which makes the offer easier to believe.",
+      "redFlags": [
+        "A pallet or box of brand-name goods for as little as $1",
+        "A Facebook post or sponsored ad that links to a site that isn't Amazon's",
+        "A form that asks for personal or card details to claim a package",
+        "A seller who won't say what is in the pallet, or pushes you to act now",
+        "Payment methods that give you no buyer protection"
+      ],
+      "realExamples": [
+        "In August 2022, PolitiFact checked Facebook posts offering unclaimed Amazon packages for $1. One link triggered a Google warning that the site was deceptive.",
+        "The same month, Snopes found Facebook posts offering pallets of lost Amazon packages for $1 each and concluded they were a scam."
+      ],
+      "source": "Snopes, https://www.snopes.com/fact-check/amazon-lost-packages-pallets/ ; PolitiFact, https://www.politifact.com/factchecks/2022/aug/18/facebook-posts/dont-fall-amazon-sale-scam-social-media/ ; Malwarebytes, https://www.malwarebytes.com/blog/news/2024/12/pallet-liquidation-scams-and-how-to-recognize-them",
+      "spreadPlatforms": [
+        "Facebook",
+        "Social Media Ads"
       ],
       "isAIDiscovered": true
     }

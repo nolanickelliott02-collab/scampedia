@@ -1,0 +1,62 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "201",
+    "slug": "ai-trading-bot-guaranteed-returns-investment-scam",
+    "title": "AI Trading Bot \"Guaranteed Returns\" Investment Scam",
+    "summary": "Fraudsters tout automated AI-powered \"trading bots,\" algorithms, or crypto-asset trading schemes that supposedly guarantee huge, risk-free returns, then disappear with investors' money in what is often an old-fashioned Ponzi scheme dressed up in AI branding.",
+    "category": "Investment Scam",
+    "firstReported": "2024-01-26",
+    "relatedScams": [
+      "Fake Trading App Scam",
+      "Crypto Investment Scam",
+      "Ponzi Scheme"
+    ],
+    "safetyTips": [
+      "Remember that AI technology cannot reliably predict the future or sudden market changes, no matter what a platform claims",
+      "Research the background and registration of any trading company or trader before sending money, and verify through official regulator databases",
+      "Be skeptical of investment tips from social media influencers or people you have only interacted with online",
+      "Never send cryptocurrency to a trading platform or bot seller based solely on promised guaranteed returns",
+      "Report suspected investment fraud to the CFTC and the FBI's Internet Crime Complaint Center (IC3)"
+    ],
+    "datePublished": "2026-12-29T04:41:58.258Z",
+    "howItWorks": "Scammers exploit public excitement about artificial intelligence by marketing \"proprietary\" trading bots, trade-signal algorithms, or crypto-arbitrage programs that they claim can use AI to predict market movements and generate unreasonably high or guaranteed returns, sometimes for an investment as small as $100 in bitcoin with \"no trading experience required.\" In reality, little or no actual trading occurs; the operation instead functions as a Ponzi scheme, paying early \"returns\" using money collected from newer investors while operators quietly siphon funds for themselves. Promotion often spreads through social media influencers and online strangers who vouch for the platform's results, and operators sometimes create fake customer account dashboards showing fabricated profits to keep victims from withdrawing or asking questions until the scheme collapses.",
+    "redFlags": [
+      "Claims that an AI-created algorithm or bot can generate huge, guaranteed, or above-average returns regardless of market conditions",
+      "Social media influencers or strangers you only know online pushing a specific trading bot or platform",
+      "Pressure to deposit cryptocurrency quickly with promises that no trading experience is required",
+      "Account dashboards showing steadily rising profits but difficulty or delays when trying to withdraw funds",
+      "Vague or unverifiable claims about the company's trading history, registration, or physical location"
+    ],
+    "realExamples": [
+      "The CFTC advisory cites Mirror Trading International, which told investors it used a proprietary bitcoin 'bot' trading program promising large, consistent returns for deposits as small as $100 in bitcoin with no trading experience required, but operated as a Ponzi scheme with little actual trading and ultimately cost customers nearly 30,000 bitcoins, worth about $1.7 billion at the time.",
+      "The CFTC states it has alleged several defendants defrauded customers by operating or marketing commodity pools and 'investment programs' that promised regular, above-average returns through the use of AI, when the promises were false."
+    ],
+    "source": "Commodity Futures Trading Commission (CFTC), \"CFTC Customer Advisory Cautions the Public to Beware of Artificial Intelligence Scams\" / Customer Advisory: AI Won't Turn Trading Bots into Money Machines, https://www.cftc.gov/PressRoom/PressReleases/8854-24",
+    "spreadPlatforms": [
+      "Social Media",
+      "Messaging Apps",
+      "Cryptocurrency Platforms",
+      "Online Trading Websites"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Crypto Investment Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "medium",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Investment Scam",
+    "suggestedAliases": [
+      "AI Trading Bot Scam",
+      "Guaranteed Returns Trading Algorithm Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.5,
+    "reasoning": "This is essentially a Ponzi scheme dressed in AI/crypto trading branding, closely overlapping with existing 'Crypto Investment Scam', 'Ponzi Scheme', and 'Fake Trading App Scam' entries already in the database; the AI angle is a marketing twist rather than a fundamentally new mechanism. The core fraud mechanics (fake dashboards, referral bonuses, guaranteed returns, Ponzi payouts) mirror those already catalogued patterns."
+  },
+  "queuedAt": "2026-12-29T04:42:03.345Z"
+}

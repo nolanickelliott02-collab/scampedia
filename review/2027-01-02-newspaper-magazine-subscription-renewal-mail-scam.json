@@ -1,0 +1,57 @@
+{
+  "botName": "gov-scam-scan",
+  "candidate": {
+    "id": "208",
+    "slug": "newspaper-magazine-subscription-renewal-mail-scam",
+    "title": "Newspaper & Magazine Subscription Renewal Mail Scam",
+    "summary": "Scammers mail official-looking \"renewal notices\" or invoices for newspaper and magazine subscriptions that did not come from the real publisher, tricking consumers — especially seniors — into overpaying or paying for subscriptions that are never properly fulfilled.",
+    "category": "Shopping Scam",
+    "firstReported": "2014-10-31",
+    "relatedScams": [
+      "Mail Theft Check Washing/Check Cooking Scam"
+    ],
+    "safetyTips": [
+      "Never pay a subscription renewal notice received by mail without first verifying it directly with the publisher using contact information printed in the publication or on its official website",
+      "Compare the rate being offered to the price listed directly on the publisher's own site before paying anything",
+      "Be skeptical of any notice using terms like 'Notice of Renewal,' 'New Order,' or a 'Control Number' — legitimate publishers rarely use this language",
+      "Seniors should check with a trusted family member before paying any unexpected subscription bill",
+      "Report deceptive renewal notices to your state Attorney General's office and to the publication being impersonated"
+    ],
+    "datePublished": "2027-01-02T03:20:23.559Z",
+    "howItWorks": "Consumers receive a mailed notice designed to look like a legitimate bill, invoice, or renewal reminder from their local newspaper or a major national magazine. The mailing uses official-sounding language and imagery to appear authentic even though it was never authorized by the publication it claims to represent. Victims who pay are often charged far more than the real subscription price — in one documented case, more than double what the publisher charged directly — with the scam company pocketing the difference or, in other cases, simply keeping the money without ever providing the subscription. The scheme can operate at large scale for years, with one ring of companies mailing millions of unauthorized notices impersonating numerous well-known publications before being shut down by law enforcement.",
+    "redFlags": [
+      "Unsolicited mailed invoice or 'renewal notice' for a newspaper or magazine subscription you don't recall authorizing",
+      "Official-looking but meaningless details like a 'Control Number' meant to simulate legitimacy",
+      "Urgent language pushing you to act now to 'lock in' a low rate",
+      "The company name on the notice doesn't match the actual publisher's name",
+      "Request to mail a check or payment to a company you don't recognize instead of the publisher directly"
+    ],
+    "realExamples": [
+      "California's Attorney General issued a 2014 consumer alert after residents statewide received deceptive mailings claiming to be bills, invoices, or renewal notices for newspaper subscriptions, warning that seniors were especially targeted",
+      "New York's Attorney General won more than $16 million in restitution, penalties, and costs in a State Supreme Court case against Orbital Publishing Group and related New York and Oregon companies, which for three years mailed unauthorized, misleading subscription notices appearing to come from publications including Consumer Reports, The Economist, Forbes, National Geographic, The New York Times, The New Yorker, Newsweek, Time, The Wall Street Journal, and The Washington Post, affecting more than 68,000 New York residents",
+      "Other state Attorneys General, including Texas and Minnesota, separately sued Oregon-based companies over similar alleged nationwide newspaper and magazine subscription renewal schemes"
+    ],
+    "source": "New York Attorney General, https://ag.ny.gov/press-release/2019/ag-james-wins-more-16-million-magazine-and-newspaper-subscription-scam-lawsuit ; California Attorney General, https://oag.ca.gov/news/press-releases/consumer-alert-california-newspaper-subscription-scam",
+    "spreadPlatforms": [
+      "Postal Mail"
+    ],
+    "isAIDiscovered": true,
+    "isGovSourced": true
+  },
+  "triage": {
+    "isDistinctPattern": false,
+    "duplicateOf": "Fake Invoice & Subscription Renewal Scam",
+    "novelty": "known-variant",
+    "severity": "high",
+    "urgency": "low",
+    "sourceCredibility": "government-agency",
+    "suggestedCategory": "Shopping Scam",
+    "suggestedAliases": [
+      "Magazine Subscription Mail Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.85,
+    "reasoning": "This is a specific mail-based version of fake invoice/renewal notices for newspapers and magazines, which overlaps substantially with the existing 'Fake Invoice & Subscription Renewal Scam' entry already in the database; the core mechanism (unauthorized renewal notices designed to look official, inflated pricing) is the same pattern, just via postal mail rather than other channels."
+  },
+  "queuedAt": "2027-01-02T03:20:29.058Z"
+}

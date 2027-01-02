@@ -1,0 +1,48 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "207",
+    "slug": "bait-and-switch-missing-child-teen-facebook-post-scam",
+    "title": "Bait-and-Switch Missing Child/Teen Facebook Post Scam",
+    "summary": "Scammers post emotional \"missing teen\" or \"missing child\" stories on Facebook using real photos of children who were actually found safe long ago, then secretly edit the viral post into a fake rental ad or prize survey once it has racked up thousands of shares.",
+    "category": "Rental Scam",
+    "firstReported": "2022-12-15",
+    "relatedScams": [
+      "Fake Rental Listing Scam",
+      "Social Media Account Takeover Scam",
+      "Lost Pet \"Fake Finder\" & Recovery Service Scam"
+    ],
+    "safetyTips": [
+      "Before sharing a missing-person post, search the child's name or photo online to confirm whether it's tied to a current, verified case",
+      "Rely on official sources like local police departments, Amber Alert systems, or news outlets instead of unverified Facebook posts for missing-person information",
+      "Revisit posts you've shared after a few days; if the content has changed to an ad, rental listing, or survey, report and unshare it",
+      "Avoid clicking links or filling out surveys attached to viral missing-person or lost-pet posts, since they can be used to harvest personal information",
+      "Report suspicious bait-and-switch posts to Facebook and warn friends who may have already shared them"
+    ],
+    "datePublished": "2026-12-31T22:29:12.313Z",
+    "howItWorks": "A scammer creates or hijacks a Facebook post claiming a local teen, child, or even a pet is missing, often using a real photo taken from an old, already-resolved missing-person case, and begs people to share it. A Facebook post asking for help finding a missing teen might actually be a real estate rental scam, with scammers waiting for widespread sharing by well-meaning users, then changing the original post into a fake rental ad. Once the post has gone viral in local community groups, the post flips from the missing-person plea into a real estate ad, or in other versions, into a deceptive rental ad or a survey link promising a guaranteed cash prize, per a Connecticut BBB warning describing how after users share the post, a scammer changes the original post to a deceptive rental ad or a link that points to a survey that \"guarantees\" a cash prize. Investigators who tracked one such post found that the \"missing teen\" had actually been found safe and sound in another part of the country weeks earlier, and after a couple of days the post had transformed into a real estate ad for a local rental at a ridiculously cheap rent. The scammers benefit from the enormous reach and trust built by the original emotional post, then use it to push fraudulent rental listings, surveys that harvest personal data, or pay-per-click ad traffic, as one analysis of a similar viral \"missing girl\" post explained scammers aim to generate revenue through pay-per-click advertising on websites linked to the post, after first using the fake tragedy to accumulate a massive number of likes, comments, and shares on a Facebook page in a short time.",
+    "redFlags": [
+      "Urgent plea to find a missing teen, child, or pet that circulates mainly through demands to 'share, share, share' rather than official police or news channels",
+      "The same photo and wording appear attached to different names, cities, or dates when searched online",
+      "A previously emotional post later reappears, edited, as a real estate rental listing, prize survey, or ad unrelated to the original story",
+      "No link to an actual police report, Amber Alert, or local news coverage of the disappearance",
+      "The post originates from a page or profile with little history, created recently or with an unrelated past name"
+    ],
+    "realExamples": [
+      "A Connecticut BBB warning described lost-pet and missing-child Facebook posts being edited into deceptive rental ads or cash-prize survey links after going viral",
+      "A scam investigator documented a viral 'missing teen' Facebook post that, days after mass sharing, was edited into a real estate ad advertising a rental at an unrealistically low price",
+      "Lead Stories fact-checks found multiple 'missing teen' posts (including ones using real missing-person cases and photos from different states) that later flipped into bait-and-switch real estate ads"
+    ],
+    "source": "ConsumerAffairs, https://www.consumeraffairs.com/news/that-missing-teen-facebook-post-could-be-a-new-scam-051225.html",
+    "spreadPlatforms": [
+      "Social Media",
+      "Facebook Groups"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "notFactChecked": true,
+    "reasoning": "Not fact-checked: the site refused our checker (HTTP 403), so this page couldn't be checked: https://www.consumeraffairs.com/news/that-missing-teen-facebook-post-could-be-a-new-scam-051225.html. Open the source and check every claim by hand before using this."
+  },
+  "queuedAt": "2026-12-31T22:29:13.725Z"
+}

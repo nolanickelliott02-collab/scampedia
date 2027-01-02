@@ -1,0 +1,58 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "205",
+    "slug": "fake-toys-for-tots-donation-bin-impersonator-scam",
+    "title": "Fake Toys for Tots Donation Bin & Impersonator Scam",
+    "summary": "Scammers place unauthorized donation bins mimicking Toys for Tots or pose as program volunteers/ambassadors to steal toy and cash donations meant for children in need during the holidays.",
+    "category": "Charity Scam",
+    "firstReported": "2024-12-12",
+    "relatedScams": [
+      "Fake Charity / Disaster Relief Scam",
+      "Fake \"Shop to Support\" Animal Shelter TikTok Charity Scam"
+    ],
+    "safetyTips": [
+      "Check the official Toys for Tots website or local chapter's social media for the current list of approved drop-off locations before donating toys",
+      "Donate directly through verified retail partners or the official online donation portal rather than an unfamiliar bin",
+      "Ask any in-person or phone solicitor for identification and confirm their legitimacy with the local Toys for Tots coordinator before handing over toys or money",
+      "Report suspicious bins, callers, or self-described \"ambassadors\" to the local Toys for Tots coordinator or police"
+    ],
+    "datePublished": "2026-12-30T22:39:02.120Z",
+    "howItWorks": "Fraudsters exploit the trust built by the Marine Corps Reserve's Toys for Tots program in one of two ways: they either set up collection boxes bearing the Toys for Tots train logo at locations that were never approved by the local coordinator, or they show up in person (sometimes wearing branded apparel) or call local businesses claiming to be official volunteers or \"ambassadors\" asking for toy or cash donations. Because the real program is widely known and trusted, business owners and donors often hand over toys or money without verifying the person's identity or checking whether the bin is on the official approved list, and the donations never reach children in need.",
+    "redFlags": [
+      "A donation bin displaying the Toys for Tots or Marine Corps Reserve logo at a location not on the organization's official approved drop-off list",
+      "A solicitor collecting toys or cash in person or by phone who cannot produce official identification or a verifiable connection to the local Toys for Tots coordinator",
+      "Unsolicited phone calls to local businesses asking for donations on behalf of Toys for Tots",
+      "Someone wearing branded Toys for Tots/Toys 4 Tots apparel but acting independently of any listed collection event or site"
+    ],
+    "realExamples": [
+      "In Huntersville, North Carolina, a man impersonating a Toys 4 Tots volunteer and wearing a Toys 4 Tots hoodie took at least 150 donated toys from a dentist's office in December 2024, prompting the organization to alert drop-off locations.",
+      "In Glenn and Butte counties, California, Toys for Tots warned in December 2025 that unauthorized donation bins bearing the Toys for Tots or Marine Corps Reserve train logo had appeared at locations not on its approved list, diverting donated toys away from children.",
+      "In Bowie County, Texas, the sheriff's office warned in October 2025 that a woman was falsely posing as a Toys for Tots \"ambassador\" to solicit donations.",
+      "In San Angelo, Texas, Toys for Tots officials reported scammers calling local businesses asking for donations on the program's behalf and stealing toys directly out of public donation bins."
+    ],
+    "source": "WSOC-TV, https://www.wsoctv.com/news/local/toys-4-tots-alerts-drop-off-locations-after-impersonator-steals-toys/RLEHKURODNFQXARHLYYLZQ4SMI/",
+    "spreadPlatforms": [
+      "In-Person",
+      "Phone Calls",
+      "Social Media"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "new",
+    "severity": "medium",
+    "urgency": "medium",
+    "sourceCredibility": "established-outlet",
+    "suggestedCategory": "Charity Scam",
+    "suggestedAliases": [
+      "Toys 4 Tots Impersonation Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "The source describes a specific real incident of a person impersonating a Toys 4 Tots volunteer to steal donated toys from a business, which is a distinct pattern from the existing 'Fake Charity / Disaster Relief Scam' and 'Tap-to-Pay Charity Donation Scam' entries since it targets a specific well-known program with impersonation of personnel/vehicles rather than general disaster relief solicitation or contactless payment fraud. However, the source only documents the impersonator/pickup scenario (not unauthorized donation bins) and is a single local news report, so some candidate claims (e.g., fake bins with logos) are not fully substantiated in this specific source excerpt."
+  },
+  "queuedAt": "2026-12-30T22:39:10.131Z"
+}

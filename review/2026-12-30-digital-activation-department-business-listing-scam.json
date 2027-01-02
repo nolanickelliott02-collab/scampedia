@@ -1,0 +1,61 @@
+{
+  "botName": "daily-scam-entry",
+  "candidate": {
+    "id": "205",
+    "slug": "digital-activation-department-business-listing-scam",
+    "title": "\"Digital Activation Department\" Business Listing Scam",
+    "summary": "Scammers cold-call small business owners claiming to be from a \"Digital Activation Department,\" \"Voice Activation Department,\" or similar-sounding office, warning that the business isn't showing up on Google or other search platforms and must be \"activated\" or \"verified\" — usually for a fee.",
+    "category": "Phone Scam",
+    "firstReported": "2024-12-06",
+    "relatedScams": [
+      "Google Business Profile Hijacking & Verification Scam",
+      "Auto Warranty Robocall Scam",
+      "Wangiri / One-Ring Callback Scam"
+    ],
+    "safetyTips": [
+      "Hang up and check your business listing directly by logging into your Google Business Profile, Apple Business Connect, or other platform account yourself rather than through the caller",
+      "Never give payment information, account passwords, or a verbal \"yes\" confirmation to an unsolicited caller claiming your listing needs activation",
+      "Remember that claiming, verifying, and managing a Google Business Profile or similar listing is always free",
+      "Register business and personal numbers with call-blocking apps and the National Do Not Call Registry, and report persistent numbers to the BBB Scam Tracker",
+      "Train employees who answer business phones to be skeptical of unsolicited 'listing' or 'activation' calls and to escalate them rather than answer confirmation questions"
+    ],
+    "datePublished": "2026-12-30T22:37:21.179Z",
+    "howItWorks": "A business owner or employee receives a call, often several times a day from different, frequently spoofed phone numbers, from someone claiming to represent a \"Digital Activation Department,\" \"Voice Activation Department,\" or a similarly official-sounding but nonexistent office. The caller says the business is not appearing on Google, Apple Maps, Amazon, or other search/voice-search platforms and asks a series of yes/no questions to confirm the listener owns the business, sometimes seemingly trying to get the target to say \"yes\" out loud for a recording. If the target stays on the line, the caller eventually explains that a paid \"activation,\" \"verification,\" or discounted listing package is required to keep the business visible online, and pushes for a credit card number to complete it. In reality, claiming and managing a free Google Business Profile (or similar listing) takes only a few minutes directly through the platform, and the legitimate companies never make unsolicited calls demanding payment to keep a listing active.",
+    "redFlags": [
+      "Unsolicited call claiming your business listing is missing, inactive, or about to be removed from Google/search engines",
+      "Caller uses a vague departmental name (\"Digital/Voice Activation Department\") instead of identifying a specific company",
+      "Repeated calls throughout the day from different, often spoofed, phone numbers",
+      "Caller asks leading yes/no questions seemingly designed to get you to say \"yes\" on a recorded line",
+      "Request for a credit card number or immediate payment to \"activate,\" \"verify,\" or renew a business listing",
+      "Caller hangs up abruptly if you ask for identifying details like a callback number or company address"
+    ],
+    "realExamples": [
+      "A Massachusetts business owner reported to BBB Scam Tracker in October 2025 that a caller said the business wasn't \"validated on google\" and identified as being from \"digital activation department/RMS,\" fishing for a \"yes\" answer before hanging up",
+      "A New York target reported in November 2025 receiving repeated daily calls from a caller claiming to be from the \"Digital Activation Department\" saying the business wasn't available on major search engines and platforms, and asking for phone number and email",
+      "Another New York report from January 2026 described near-daily calls from random numbers from a self-described \"Digital Activation Department,\" where callers quickly hang up if taken off-script and eventually hand the call to a \"closer\"",
+      "A robocall blocked in December 2024 and logged by call-screening service Nomorobo featured a caller identifying themselves as being \"from the digital activation department\" in a scripted business voice-listing pitch"
+    ],
+    "source": "BBB Scam Tracker, https://www.bbb.org/scamtracker/lookupscam/1116911",
+    "spreadPlatforms": [
+      "Phone Calls",
+      "Robocalls"
+    ],
+    "isAIDiscovered": true
+  },
+  "triage": {
+    "isDistinctPattern": true,
+    "duplicateOf": null,
+    "novelty": "known-variant",
+    "severity": "low",
+    "urgency": "medium",
+    "sourceCredibility": "other",
+    "suggestedCategory": "Phone Scam",
+    "suggestedAliases": [
+      "Voice Activation Department Scam"
+    ],
+    "focusesOnUS": true,
+    "confidence": 0.55,
+    "reasoning": "This is closely related to the existing \"Google Business Profile Hijacking & Verification Scam\" (fake listing verification/activation calls), but the source text here is a single thin BBB Scam Tracker report describing a repeated cold-call pretext ('Digital Activation Department') rather than a hijacking of an existing listing; it's plausibly a variant of that known pattern rather than a wholly new one. Source is a single unverified victim-submitted report with minimal detail, so confidence in it being genuinely distinct and well-founded is moderate."
+  },
+  "queuedAt": "2026-12-30T22:37:26.806Z"
+}
