@@ -7746,7 +7746,7 @@
       "title": "\"Sugar Daddy/Sugar Momma\" Romance Scam",
       "summary": "A dating or social media contact offers to become your \"sugar daddy\" or \"sugar momma,\" promising a generous weekly allowance in exchange for affection — but the \"allowance\" is a fake check or reversible transfer, and victims are tricked into sending real money back before the fraud is discovered.",
       "category": "Romance Scam",
-      "firstReported": "2025-01-23",
+      "firstReported": "2021-04-19",
       "relatedScams": [
         "Romance / Military Scam",
         "Catfishing Scam",
@@ -7769,11 +7769,11 @@
         "You're asked to pay 'processing' or 'transaction' fees, sometimes specifically in Bitcoin, before receiving funds"
       ],
       "realExamples": [
-        "A BBB Scam Tracker victim reported: \"Wanted me to be a sugar baby 'sent' me $1400 said i could keep $500 but to use $900 on gift cards i immediately canceled everything changed passwords hopefully nothing happens further.\"",
+        "One person told BBB Scam Tracker that a scammer \"sent\" them $1,400, said they could keep $500, and told them to spend $900 on gift cards. They cancelled everything and changed their passwords.",
         "A victim described being asked to transfer part of a deposit to the scammer's 'needy friend,' pay an outstanding bill, or donate to a charity that turned out to be fake.",
         "Another victim reported a scammer who made a deposit but then had the victim's bank account restricted, demanding the victim's Social Security number and ID before 'releasing' verification."
       ],
-      "source": "Better Business Bureau, https://www.bbb.org/article/scams/24089-bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma",
+      "source": "Better Business Bureau, https://www.bbb.org/article/scams/24089-bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma ; BBB Serving Wisconsin via Urban Milwaukee (April 2021), https://urbanmilwaukee.com/pressrelease/bbb-scam-alert-romance-scam-dupes-daters-with-the-promise-of-a-sugar-momma/",
       "spreadPlatforms": [
         "Dating Apps",
         "Social Media"
@@ -7846,7 +7846,7 @@
         "Payment is offered in an unusual form, including prop money, wire transfers, prepaid debit or gift cards, or pay apps"
       ],
       "realExamples": [
-        "Michigan Attorney General Dana Nessel reissued a consumer alert after numerous social media reports surfaced of Michigan residents being paid with realistic prop money marked \"For Motion Picture Purposes\" for items sold on Facebook Marketplace and similar platforms, with the buyer typically meeting the seller in person, presenting the fake cash, and then blocking the seller immediately after the exchange."
+        "Michigan Attorney General Dana Nessel reissued a consumer alert after numerous social media reports surfaced of Michigan residents being paid with realistic prop money marked \"For Motion Picture Purposes\" for items sold on Facebook Marketplace and similar platforms, with the buyer typically meeting the seller in person, presenting the fake cash, and then blocking the seller immediately after the exchange. Her office said it had not yet received direct consumer complaints, but knew of multiple reports involving sellers across Michigan."
       ],
       "source": "Michigan Attorney General, https://www.michigan.gov/ag/news/press-releases/2025/10/15/attorney-general-nessel-reissues-consumer-alert-on-recognizing-scams-following-reports-of-prop-money",
       "spreadPlatforms": [
@@ -7862,7 +7862,7 @@
       "slug": "aafes-military-exchange-200-e-gift-card-email-scam",
       "title": "AAFES Military Exchange \"$200 e-Gift Card\" Email Scam",
       "summary": "Scammers sent emails spoofed to look like they came from ShopMyExchange, the Army and Air Force Exchange Service's online shopping site, offering military shoppers a free $200 e-gift card to steal personal information and computer access.",
-      "category": "Phone Scam",
+      "category": "Tech Scam",
       "firstReported": "2026-12-29",
       "relatedScams": [
         "Phishing Email Scam",
@@ -7877,7 +7877,7 @@
         "Report suspected phishing emails to the organization being impersonated so they can warn other customers"
       ],
       "datePublished": "2026-12-30T22:35:57.259Z",
-      "howItWorks": "Members of the military community received emails appearing to come from ShopMyExchange, the online shopping benefit site for the Army and Air Force Exchange Service (AAFES, known as \"the Exchange\"), claiming they'd been awarded a free $200 e-gift card. The emails copied official Exchange branding and even included the recipient's name tied to their AAFES account, a secure site that requires military credential authentication to shop, making the message look personalized and legitimate. Victims were urged to click a \"View eGift Card\" button, which could compromise their computer and personal information. AAFES said a bad actor misused a third-party marketing service not affiliated with the Exchange to send the email and copy its branding, rather than breaching Exchange systems directly, though the attacker still had access to account holders' names and email addresses through that outside vendor.",
+      "howItWorks": "Members of the military community received emails appearing to come from ShopMyExchange, the online shopping benefit site for the Army and Air Force Exchange Service (AAFES, known as \"the Exchange\"), claiming they'd been awarded a free $200 e-gift card. The emails copied official Exchange branding and even included the recipient's name tied to their AAFES account, a secure site that requires military credential authentication to shop, making the message look personalized and legitimate. Victims were urged to click a \"View eGift Card\" button, which could compromise their computer and personal information. AAFES said a bad actor misused an outside marketing service, one not affiliated with the Exchange, to send the email, and that it has no evidence its own systems or data were affected. The report doesn't say how the sender got people's names and email addresses, and it mentions no confirmed victims.",
       "redFlags": [
         "Unsolicited email claiming you've won or been awarded a free gift card you didn't purchase",
         "Sender address doesn't match the official exchange domain (one version came from a 'bloomreach' marketing domain, not an Exchange or .mil address)",
@@ -7891,8 +7891,7 @@
       ],
       "source": "Military Times, https://www.militarytimes.com/news/2026/12/29/military-exchange-warns-of-new-email-scam/",
       "spreadPlatforms": [
-        "Email",
-        "Social Media"
+        "Email"
       ],
       "isAIDiscovered": true
     },
@@ -7935,75 +7934,38 @@
     },
     {
       "id": "206",
-      "slug": "fake-amazon-liquidation-pallet-mystery-box-scam",
-      "title": "Fake Amazon Liquidation Pallet / Mystery Box Scam",
-      "summary": "Scam ads on Facebook promise \"Amazon warehouse return pallets\" or \"mystery boxes\" full of electronics for as little as $1, but the sites are fake storefronts that steal payment and personal data instead of shipping real merchandise.",
+      "slug": "fake-amazon-return-pallet-scam",
+      "title": "Fake Amazon Return Pallet Scam",
+      "summary": "Facebook posts and ads offer pallets of Amazon returns or lost packages for as little as $1. They lead to fake pages that ask for personal and payment details or send people to harmful sites.",
       "category": "Shopping Scam",
-      "firstReported": "2022-11-06",
+      "firstReported": "2022-08-18",
       "relatedScams": [
         "Fake Online Store Scam",
         "Fake Retail Coupon / Promo Code Scam"
       ],
       "safetyTips": [
-        "Be skeptical of Facebook posts claiming Amazon warehouses are giving away pallets of return packages for very low prices like $1",
-        "Only buy liquidation pallets through reputable liquidation companies rather than social media posts or unknown websites",
-        "Look for online reviews and the experiences of other resellers before buying from a liquidation pallet seller",
-        "Consider reputable options such as Liquidation.com, B-Stock (bstocksupply.com), or 888lots.com, or search for a liquidation warehouse near you so you can inspect pallets in person"
+        "Don't fill in forms or click links in posts offering Amazon packages for $1",
+        "Check that a pallet seller lists a real address, phone number and email, and verify them before paying",
+        "Search the company name with the word \"scam\" and check its BBB record",
+        "If you entered card details, tell your bank right away and watch your statements"
       ],
       "datePublished": "2026-12-31T22:26:39.749Z",
-      "howItWorks": "Scammers use Facebook posts claiming Amazon warehouses are giving away pallets of return packages for $1 each, listing items like appliances, iPhones, and various kitchen products. These claims are not true, and the posts exist only to steal money or personal and financial information. Victims who respond to these posts are directed to fake Amazon liquidation pallet websites, and the vast majority of sites claiming to sell Amazon liquidation pallets online are scams rather than legitimate sellers.",
+      "howItWorks": "Facebook posts claim Amazon warehouses are clearing out returned or lost packages for $1, with items such as iPhones, appliances and kitchen products. The links don't go to Amazon. Snopes found they led to a form asking for personal and financial information, and PolitiFact found links that led to malware. Malwarebytes describes similar pallet ads on social media where the seller takes the money and ships nothing, or uses a fake website to collect card details. Real companies do resell returned goods by the pallet, which makes the offer easier to believe.",
       "redFlags": [
-        "A pallet advertised for as little as $1, far below what a real pallet sale would involve",
-        "The claim that items included are specific desirable goods like appliances, iPhones, and various kitchen products with no real manifest or verification",
-        "Offers found through Facebook posts rather than a reputable liquidation company or marketplace",
-        "The seller's site is not one of the established, reputable liquidation platforms"
+        "A pallet or box of brand-name goods for as little as $1",
+        "A Facebook post or sponsored ad that links to a site that isn't Amazon's",
+        "A form that asks for personal or card details to claim a package",
+        "A seller who won't say what is in the pallet, or pushes you to act now",
+        "Payment methods that give you no buyer protection"
       ],
       "realExamples": [
-        "A Facebook post promoting an Amazon warehouse pallet sale, claiming pallets of return packages containing appliances, iPhones, and kitchen products were being given away for $1 each, which turned out to be a scam to steal money and personal or financial information."
+        "In August 2022, PolitiFact checked Facebook posts offering unclaimed Amazon packages for $1. One link triggered a Google warning that the site was deceptive.",
+        "The same month, Snopes found Facebook posts offering pallets of lost Amazon packages for $1 each and concluded they were a scam."
       ],
-      "source": "OnlineThreatAlerts, https://www.onlinethreatalerts.com/article/2022/11/6/is-amazon-warehouse-pallet-sale-legit-or-a-scam/",
+      "source": "Snopes, https://www.snopes.com/fact-check/amazon-lost-packages-pallets/ ; PolitiFact, https://www.politifact.com/factchecks/2022/aug/18/facebook-posts/dont-fall-amazon-sale-scam-social-media/ ; Malwarebytes, https://www.malwarebytes.com/blog/news/2024/12/pallet-liquidation-scams-and-how-to-recognize-them",
       "spreadPlatforms": [
-        "Facebook"
-      ],
-      "isAIDiscovered": true
-    },
-    {
-      "id": "207",
-      "slug": "professional-squatter-forged-lease-home-takeover-scam",
-      "title": "Professional Squatter Forged Lease Home Takeover Scam",
-      "summary": "Organized \"professional squatters\" target vacant or absentee-owned homes, moving in with forged leases, fake deeds, and stolen identities, then use the fraudulent paperwork to stall police and courts while demanding large cash payouts to leave.",
-      "category": "Rental Scam",
-      "firstReported": "2026-07-05",
-      "relatedScams": [
-        "Vacant Land & Seller Impersonation Deed Fraud Scam",
-        "Fake Rental Listing Scam",
-        "Impersonated Real Estate Agent Social Media Rental Scam"
-      ],
-      "safetyTips": [
-        "Physically check on vacant, second, or inherited homes regularly, or hire a licensed property manager to do so",
-        "Keep ownership documents, insurance records, and a clear paper trail readily accessible to quickly disprove a forged lease or deed",
-        "Change locks, monitor mail, and consider security cameras or alarm systems on any unoccupied property",
-        "Report suspected squatting and forged documents to police as a criminal matter, not just a civil landlord-tenant dispute, and push for fraud/identity-theft investigation",
-        "Be wary of negotiating directly or paying cash to get an occupant to leave; involve law enforcement and an attorney instead"
-      ],
-      "datePublished": "2027-01-01T22:33:22.509Z",
-      "howItWorks": "Scammers identify homes that sit empty — second homes, inherited properties, or houses between tenants — and break in or move in without permission. When confronted by police or the owner, they produce a forged lease, a fake deed, or other fraudulent paperwork designed to make the takeover look like a legitimate landlord-tenant dispute rather than a crime, buying time under tenant-protection rules. According to a former LAPD lieutenant and a veteran private investigator who described the scheme to Fox News, some cases go far beyond occupying an empty house and involve identity theft, forged property documents, and extortion-style demands for money, with occupants sometimes refusing to leave unless paid tens of thousands of dollars or more. Investigators say these squatters increasingly coordinate through online forums and social media groups, where self-described \"criminal consultants\" provide step-by-step instructions on how to exploit tenant-protection laws and delay removal, and in some instances the fraud escalates to forged paperwork used to fraudulently transfer title to the property itself.",
-      "redFlags": [
-        "A stranger is found living in or controlling a property the owner never rented or sold to them",
-        "The occupant produces a lease, deed, or notarized document the legitimate owner never signed or has never seen before",
-        "The occupant demands a lump-sum cash payment before they will leave (a \"cash for keys\" style payoff)",
-        "The property was vacant, absentee-owned, or recently inherited and not actively monitored",
-        "Occupants reference online groups, forums, or guides that coach people on how to exploit tenant-protection laws to delay eviction"
-      ],
-      "realExamples": [
-        "A Long Beach case described by an investigator in which squatters occupying a home demanded roughly half a million dollars and fraudulently transferred the title to the house via a quitclaim deed",
-        "Former LAPD Lieutenant Moses Castillo and private investigator Michael Youssef describing a pattern of Los Angeles homeowners being \"held hostage in their own homes\" by occupants using forged leases and fake deeds",
-        "Investigators describing squatters who rely on online forums, social media groups, and so-called \"criminal consultants\" offering instructions on exploiting tenant-protection laws"
-      ],
-      "source": "Fox News, https://www.foxnews.com/us/homeowners-terrorized-pro-squatters-turning-dreams-nightmares-palm-lined-paradise-experts-say",
-      "spreadPlatforms": [
-        "Social Media",
-        "Online Forums"
+        "Facebook",
+        "Social Media Ads"
       ],
       "isAIDiscovered": true
     }
